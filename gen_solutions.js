@@ -21,7 +21,7 @@ const OUT = WORKERS > 1 ? __dirname + `/sols_out_w${WORKER}.json` : BASE_OUT;
 const LOG = WORKERS > 1 ? __dirname + `/gen_sol_w${WORKER}.log` : __dirname + "/gen_sol.log";
 const FAILS = __dirname + `/sols_fails_w${WORKER}.json`;
 const PER_LEVEL_TIMEOUT_MS = 1800000;
-const FULL_BUDGET = 60000000;
+const FULL_BUDGET = 6000000;
 const FULL_DEADLINE_MS = 1200000;
 const T0 = Date.now();
 
@@ -62,7 +62,7 @@ async function eatLegGen(gen, clone, list, depth, state, aborted) {
   const snap0 = clone._makeSnapshot();
   if (depth === 0 && state.sortMode !== "long") {
     state.calls++;
-    const seg = await clone.findSolutionPathAsync(4000000, { requiredFruits: list }, aborted);
+    const seg = await clone.findSolutionPathAsync(1500000, { requiredFruits: list }, aborted);
     if (aborted()) return null;
     if (seg && gen._replayDirs(clone, seg) && fruitsEaten(clone, list)) return seg;
     clone._loadSnapshotInto(clone, snap0);
@@ -71,7 +71,7 @@ async function eatLegGen(gen, clone, list, depth, state, aborted) {
   for (const f of list) {
     if (state.calls > 600 || aborted()) break;
     state.calls++;
-    const seg = await clone.findSolutionPathAsync(1200000, { targetFruit: { x: f.x, y: f.y, z: f.z } }, aborted);
+    const seg = await clone.findSolutionPathAsync(800000, { targetFruit: { x: f.x, y: f.y, z: f.z } }, aborted);
     if (seg) cands.push({ seg, f });
   }
   cands.sort((a, b) => state.sortMode === "long" ? b.seg.length - a.seg.length : a.seg.length - b.seg.length);
@@ -265,7 +265,7 @@ async function solveLevel(lvl) {
         if (leg.endCell) {
           const he = clone.snake[0];
           if (!(he.x === leg.endCell.x && he.y === leg.endCell.y && he.z === leg.endCell.z)) {
-            const segEnd = await clone.findSolutionPathAsync(1500000, { endCell: leg.endCell, forbidBalloonIds: leg.forbid }, abortedLegs);
+            const segEnd = await clone.findSolutionPathAsync(1000000, { endCell: leg.endCell, forbidBalloonIds: leg.forbid }, abortedLegs);
             if (!segEnd || aborted()) { ok = false; break; }
             if (!src._replayDirs(clone, segEnd)) { ok = false; break; }
             route.push(...segEnd);
@@ -280,8 +280,8 @@ async function solveLevel(lvl) {
       const exit = lvl.exit;
       if (!exit) continue;
       const remAll = (clone.fruits || []).filter(f => !f.collected).map(f => ({ x: f.x, y: f.y, z: zOf(f) }));
-      let segF = await clone.findSolutionPathAsync(2500000, { requiredFruits: remAll, endCell: { x: exit.x, y: exit.y, z: zOf(exit) } }, abortedLegs);
-      if (!segF && !aborted()) segF = await clone.findSolutionPathAsync(2500000, { endCell: { x: exit.x, y: exit.y, z: zOf(exit) }, requireAllFruits: true }, abortedLegs);
+      let segF = await clone.findSolutionPathAsync(1500000, { requiredFruits: remAll, endCell: { x: exit.x, y: exit.y, z: zOf(exit) } }, abortedLegs);
+      if (!segF && !aborted()) segF = await clone.findSolutionPathAsync(1500000, { endCell: { x: exit.x, y: exit.y, z: zOf(exit) }, requireAllFruits: true }, abortedLegs);
       if (!segF || aborted()) continue;
       if (!src._replayDirs(clone, segF)) continue;
       route.push(...segF);

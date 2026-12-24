@@ -1,0 +1,31 @@
+name: Guia (rutas)
+
+on:
+  workflow_dispatch:
+
+jobs:
+  gen:
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    strategy:
+      fail-fast: false
+      matrix:
+        shard: [0, 1, 2]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Generar shard ${{ matrix.shard }}
+        run: node --max-old-space-size=12288 gen_solutions.js --worker ${{ matrix.shard }} --workers 3
+        continue-on-error: true
+      - name: Subir checkpoint
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: shard-${{ matrix.shard }}
+          path: |
+            sols_out_w${{ matrix.shard }}.json
+            sols_fails_w${{ matrix.shard }}.json
+            gen_sol_w${{ matrix.shard }}.log
+          if-no-files-found: ignore

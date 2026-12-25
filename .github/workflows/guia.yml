@@ -17,7 +17,7 @@ jobs:
         with:
           node-version: 22
       - name: Generar shard ${{ matrix.shard }}
-        run: node --max-old-space-size=12288 gen_solutions.js --worker ${{ matrix.shard }} --workers 3
+        run: GEN_MEM_LIMIT_MB=10200 node --max-old-space-size=12288 gen_solutions.js --worker ${{ matrix.shard }} --workers 3
         continue-on-error: true
       - name: Subir checkpoint
         if: always()

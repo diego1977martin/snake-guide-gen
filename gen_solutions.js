@@ -21,6 +21,10 @@ const OUT = WORKERS > 1 ? __dirname + `/sols_out_w${WORKER}.json` : BASE_OUT;
 const LOG = WORKERS > 1 ? __dirname + `/gen_sol_w${WORKER}.log` : __dirname + "/gen_sol.log";
 const FAILS = __dirname + `/sols_fails_w${WORKER}.json`;
 const PER_LEVEL_TIMEOUT_MS = 1800000;
+// Guardia de memoria: cortar la búsqueda antes de que el proceso muera por
+// OOM. Al cortar, el nivel queda registrado y el proceso sigue con el
+// siguiente (no se pierden los datos ya guardados). Ajustable por entorno.
+const MEM_LIMIT_BYTES = (Number(process.env.GEN_MEM_LIMIT_MB || 5200)) * 1024 * 1024;
 const FULL_BUDGET = 6000000;
 const FULL_DEADLINE_MS = 1200000;
 const T0 = Date.now();
@@ -222,7 +226,21 @@ function buildVariants(lvl, startCell) {
 
 async function solveLevel(lvl) {
   const flag = { stop: false };
-  const aborted = () => flag.stop;
+  let memHit = false;
+  await new Promise((r) => setTimeout(r, 25));
+  let heapStart = 0;
+  try { heapStart = process.memoryUsage().heapUsed; } catch (e) { /* sin datos */ }
+  const memExceeded = () => {
+    try {
+      const h = process.memoryUsage().heapUsed;
+      return h > MEM_LIMIT_BYTES && h > heapStart + 256 * 1024 * 1024;
+    } catch (e) { return false; }
+  };
+  const aborted = () => {
+    if (flag.stop) return true;
+    if (memExceeded()) { memHit = true; return true; }
+    return false;
+  };
   const timer = setTimeout(() => { flag.stop = true; }, PER_LEVEL_TIMEOUT_MS);
   const legsDeadline = Date.now() + 900000;
   const abortedLegs = () => aborted() || Date.now() > legsDeadline;
@@ -242,7 +260,7 @@ async function solveLevel(lvl) {
         return finishRoute(lvl, srcF, segFull);
       }
     }
-    if (aborted()) { clearTimeout(timer); return { ok: false, reason: "timeout" }; }
+    if (aborted()) { clearTimeout(timer); return { ok: false, reason: memHit ? "OOM memoria cortada (heap)" : "timeout" }; }
   }
   try {
     for (const sortMode of ["short", "long"]) {
@@ -310,7 +328,7 @@ async function solveLevel(lvl) {
     } catch (e) { /* cae al fallo final */ }
   }
   clearTimeout(timer);
-  return { ok: false, reason: flag.stop ? "timeout" : "sin ruta en variantes ni completo" };
+  return { ok: false, reason: memHit ? "OOM memoria cortada (heap)" : (flag.stop ? "timeout" : "sin ruta en variantes ni completo") };
 }
 
 function finishRoute(lvl, src, route) {
@@ -342,7 +360,24 @@ async function main() {
     try { fails = JSON.parse(fs.readFileSync(FAILS, "utf8")); } catch (e) { fails = {}; }
   }
   let done = 0, failed = 0, skipped = 0;
-  for (let id = from; id <= to; id++) {
+  const ids = [];
+  for (let id = from; id <= to; id++) ids.push(id);
+  if (WORKERS > 1) {
+    // Orden aleatorio por shard: cosecha niveles fáciles de todo el rango
+    // antes de chocar con los duros que cortan por memoria.
+    let seed = (WORKER + 1) * 2654435761 >>> 0;
+    const rnd = () => {
+      seed ^= seed << 13; seed >>>= 0;
+      seed ^= seed >> 17;
+      seed ^= seed << 5; seed >>>= 0;
+      return seed / 4294967296;
+    };
+    for (let i = ids.length - 1; i > 0; i--) {
+      const j = Math.floor(rnd() * (i + 1));
+      const t = ids[i]; ids[i] = ids[j]; ids[j] = t;
+    }
+  }
+  for (const id of ids) {
     if (WORKERS > 1 && (id % WORKERS) !== WORKER) { skipped++; continue; }
     if (sols[String(id)] || base[String(id)] || fails[String(id)]) { skipped++; continue; }
     const lvl = ALL0.find(l => l.id === id);

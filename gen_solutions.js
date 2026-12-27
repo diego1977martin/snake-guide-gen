@@ -20,13 +20,13 @@ const BASE_OUT = __dirname + "/sols_out.json";
 const OUT = WORKERS > 1 ? __dirname + `/sols_out_w${WORKER}.json` : BASE_OUT;
 const LOG = WORKERS > 1 ? __dirname + `/gen_sol_w${WORKER}.log` : __dirname + "/gen_sol.log";
 const FAILS = __dirname + `/sols_fails_w${WORKER}.json`;
-const PER_LEVEL_TIMEOUT_MS = 2700000; // 45 min por nivel (tanda reforzada)
+const PER_LEVEL_TIMEOUT_MS = 4500000; // 75 min por nivel (tanda profunda)
 // Guardia de memoria: cortar la búsqueda antes de que el proceso muera por
 // OOM. Al cortar, el nivel queda registrado y el proceso sigue con el
 // siguiente (no se pierden los datos ya guardados). Ajustable por entorno.
 const MEM_LIMIT_BYTES = (Number(process.env.GEN_MEM_LIMIT_MB || 5200)) * 1024 * 1024;
-const FULL_BUDGET = 10000000;
-const FULL_DEADLINE_MS = 1500000;
+const FULL_BUDGET = 18000000;
+const FULL_DEADLINE_MS = 2400000;
 const T0 = Date.now();
 
 function log(msg) {
@@ -66,7 +66,7 @@ async function eatLegGen(gen, clone, list, depth, state, aborted) {
   const snap0 = clone._makeSnapshot();
   if (depth === 0 && state.sortMode !== "long") {
     state.calls++;
-    const seg = await clone.findSolutionPathAsync(2500000, { requiredFruits: list }, aborted);
+    const seg = await clone.findSolutionPathAsync(4000000, { requiredFruits: list }, aborted);
     if (aborted()) return null;
     if (seg && gen._replayDirs(clone, seg) && fruitsEaten(clone, list)) return seg;
     clone._loadSnapshotInto(clone, snap0);
@@ -75,7 +75,7 @@ async function eatLegGen(gen, clone, list, depth, state, aborted) {
   for (const f of list) {
     if (state.calls > 900 || aborted()) break;
     state.calls++;
-    const seg = await clone.findSolutionPathAsync(1200000, { targetFruit: { x: f.x, y: f.y, z: f.z } }, aborted);
+    const seg = await clone.findSolutionPathAsync(2000000, { targetFruit: { x: f.x, y: f.y, z: f.z } }, aborted);
     if (seg) cands.push({ seg, f });
   }
   cands.sort((a, b) => state.sortMode === "long" ? b.seg.length - a.seg.length : a.seg.length - b.seg.length);
@@ -242,7 +242,7 @@ async function solveLevel(lvl) {
     return false;
   };
   const timer = setTimeout(() => { flag.stop = true; }, PER_LEVEL_TIMEOUT_MS);
-  const legsDeadline = Date.now() + 1200000; // 20 min de tramos
+  const legsDeadline = Date.now() + 2100000; // 35 min de tramos
   const abortedLegs = () => aborted() || Date.now() > legsDeadline;
   const { clone: cloneS } = freshCloneOf(lvl);
   const startHead = cloneS.snake[0] ? { x: cloneS.snake[0].x, y: cloneS.snake[0].y, z: zOf(cloneS.snake[0]) } : null;
@@ -283,7 +283,7 @@ async function solveLevel(lvl) {
         if (leg.endCell) {
           const he = clone.snake[0];
           if (!(he.x === leg.endCell.x && he.y === leg.endCell.y && he.z === leg.endCell.z)) {
-            const segEnd = await clone.findSolutionPathAsync(1800000, { endCell: leg.endCell, forbidBalloonIds: leg.forbid }, abortedLegs);
+            const segEnd = await clone.findSolutionPathAsync(3000000, { endCell: leg.endCell, forbidBalloonIds: leg.forbid }, abortedLegs);
             if (!segEnd || aborted()) { ok = false; break; }
             if (!src._replayDirs(clone, segEnd)) { ok = false; break; }
             route.push(...segEnd);
@@ -298,8 +298,8 @@ async function solveLevel(lvl) {
       const exit = lvl.exit;
       if (!exit) continue;
       const remAll = (clone.fruits || []).filter(f => !f.collected).map(f => ({ x: f.x, y: f.y, z: zOf(f) }));
-      let segF = await clone.findSolutionPathAsync(2500000, { requiredFruits: remAll, endCell: { x: exit.x, y: exit.y, z: zOf(exit) } }, abortedLegs);
-      if (!segF && !aborted()) segF = await clone.findSolutionPathAsync(2500000, { endCell: { x: exit.x, y: exit.y, z: zOf(exit) }, requireAllFruits: true }, abortedLegs);
+      let segF = await clone.findSolutionPathAsync(4000000, { requiredFruits: remAll, endCell: { x: exit.x, y: exit.y, z: zOf(exit) } }, abortedLegs);
+      if (!segF && !aborted()) segF = await clone.findSolutionPathAsync(4000000, { endCell: { x: exit.x, y: exit.y, z: zOf(exit) }, requireAllFruits: true }, abortedLegs);
       if (!segF || aborted()) continue;
       if (!src._replayDirs(clone, segF)) continue;
       route.push(...segF);

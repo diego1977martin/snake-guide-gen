@@ -10,14 +10,14 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        shard: [0, 1, 2]
+        shard: [0, 1, 2, 3, 4, 5, 6, 7, 8]
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
         with:
           node-version: 22
       - name: Generar shard ${{ matrix.shard }}
-        run: GEN_MEM_LIMIT_MB=12100 node --max-old-space-size=13312 gen_solutions.js --worker ${{ matrix.shard }} --workers 3
+        run: GEN_MEM_LIMIT_MB=12100 node --max-old-space-size=13312 gen_solutions.js --worker ${{ matrix.shard }} --workers 9
         continue-on-error: true
       - name: Subir checkpoint
         if: always()

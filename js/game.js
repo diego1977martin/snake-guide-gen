@@ -244,7 +244,9 @@ class SnakePuzzleGame {
             baseMax = par + extra;
         }
         if (this.difficulty === 'medio') {
-            return baseMax + Math.max(6, Math.ceil(par * 0.35));
+            // Medio más amable: el par y las estrellas no cambian, pero el
+            // juego perdona muchos más pasos antes de perder.
+            return baseMax + Math.max(15, Math.ceil(par * 0.60));
         }
         return baseMax;
     }

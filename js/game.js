@@ -232,9 +232,9 @@ class SnakePuzzleGame {
         if (!this.currentLevel) return 20;
         // Modo Fácil: sin límite de movimientos
         if (this.difficulty === 'facil') return Infinity;
-        // Piso que se cae: sin limite de movimientos (cuenta el camino
-        // disenado completo, no un presupuesto de pasos).
-        if (this.currentLevel.crumble && this.currentLevel.crumble.length) return Infinity;
+        // Con el par recalibrado a la ruta real, los niveles de piso que se
+        // cae comparten el mismo presupuesto de pasos (difícil/medio muestran
+        // el RESTAN con números; fácil sigue sin límite, arriba).
         const par = this.currentLevel.par || 10;
         let baseMax;
         if (typeof this.currentLevel.maxMoves === 'number' && this.currentLevel.maxMoves > 0) {

@@ -2675,26 +2675,79 @@ class SnakePuzzleGame {
         })();
         if (!clone) return null;
         const keyOf = (sn) => (sn || []).map(p => p.x + "," + p.y + "," + (p.z !== undefined ? p.z : 1)).join(";") + "|" + (sn && sn[0] && sn[0].dir ? sn[0].dir.x + "," + sn[0].dir.y : "");
+        const bodyOf = (sn) => (sn || []).map(p => p.x + "," + p.y + "," + (p.z !== undefined ? p.z : 1)).join(";");
+        const headOf = (sn) => { const h = sn && sn[0]; return h ? h.x + "," + h.y + "," + (h.z !== undefined ? h.z : 1) + "|" + (h.dir ? h.dir.x + "," + h.dir.y : "") + "|" + (sn.length || 0) : ""; };
         const targetKey = keyOf(this.snake);
+        const targetBody = bodyOf(this.snake);
+        const targetHead = headOf(this.snake);
         const matches = [];
+        const bodyMatches = [];
+        const headMatches = [];
+        const states = [];
+        const snapState = () => { const h = clone.snake[0]; states.push({ x: h.x, y: h.y, z: h.z !== undefined ? h.z : 1, len: clone.snake.length }); };
+        snapState();
         if (keyOf(clone.snake) === targetKey) matches.push(0);
+        if (bodyOf(clone.snake) === targetBody) bodyMatches.push(0);
+        if (headOf(clone.snake) === targetHead) headMatches.push(0);
         for (let i = 0; i < dirs.length; i++) {
             if (aborted()) return null;
             if (!this._replayDirs(clone, [dirs[i]])) break;
+            snapState();
             if (keyOf(clone.snake) === targetKey) matches.push(i + 1);
+            else if (bodyOf(clone.snake) === targetBody) bodyMatches.push(i + 1);
+            if (headOf(clone.snake) === targetHead) headMatches.push(i + 1);
             if (i % 40 === 39) await new Promise((res) => setTimeout(res, 0));
         }
         // La misma configuracion del cuerpo puede repetirse en otro punto de
         // la ruta con distinto estado oculto (frutas, bloques, teclas). Se
         // valida cada sufijo candidato desde el estado actual del jugador y
-        // se devuelve el primero que gana sin chocar.
-        for (const matchIdx of matches) {
-            if (matchIdx >= dirs.length) continue;
+        // se devuelve el primero que gana sin chocar. Si el jugador se desvió
+        // un paso de la ruta (tope perdido, giro extra), se prueban también
+        // los puntos con el mismo cuerpo (distinta dirección) y luego los de
+        // misma cabeza y largo, para no caer en la búsqueda larga de respaldo.
+        const tried = new Set();
+        const validate = (matchIdx) => {
+            if (matchIdx >= dirs.length || tried.has(matchIdx)) return null;
+            tried.add(matchIdx);
             const suffix = dirs.slice(matchIdx);
             const clone2 = this._cloneForGuided();
-            if (!clone2) return null;
-            if (aborted()) return null;
-            if (this._replayDirs(clone2, suffix) && (clone2.isLevelWon || clone2.isEnteringPortal)) return suffix;
+            if (!clone2 || aborted()) return null;
+            return (this._replayDirs(clone2, suffix) && (clone2.isLevelWon || clone2.isEnteringPortal)) ? suffix : null;
+        };
+        for (const matchIdx of matches) { const s = validate(matchIdx); if (s) return s; }
+        for (const matchIdx of bodyMatches) { const s = validate(matchIdx); if (s) return s; }
+        for (const matchIdx of headMatches) {
+            if (tried.size >= 12) break;
+            const s = validate(matchIdx); if (s) return s;
+        }
+        // Recupero por reencuentro: si el jugador se desvió de la ruta, se
+        // busca un camino corto hasta una casilla de la ruta guardada (misma
+        // cabeza por piso y mismo largo) y se sigue por el sufijo desde ahí.
+        // Es mucho más rápido que la búsqueda general de respaldo.
+        const pHead = this.snake[0];
+        if (pHead) {
+            const pz = pHead.z !== undefined ? pHead.z : 1;
+            const pLen = this.snake.length;
+            const cands = [];
+            for (let idx = 0; idx < states.length && idx < dirs.length; idx++) {
+                const st = states[idx];
+                if (st.len === pLen && st.z === pz && !tried.has(idx)) cands.push({ idx, d: Math.abs(st.x - pHead.x) + Math.abs(st.y - pHead.y) });
+            }
+            cands.sort((a, b) => a.d - b.d);
+            let tries = 0;
+            for (const cand of cands) {
+                if (aborted()) return null;
+                if (tries >= 4) break;
+                tried.add(cand.idx); tries++;
+                const st = states[cand.idx];
+                const clone3 = this._cloneForGuided();
+                if (!clone3) return null;
+                const seg = await clone3.findSolutionPathAsync(120000, { endCell: { x: st.x, y: st.y, z: st.z } }, aborted);
+                if (!seg || aborted()) continue;
+                const combined = [...seg, ...dirs.slice(cand.idx)];
+                const clone4 = this._cloneForGuided();
+                if (clone4 && this._replayDirs(clone4, combined) && (clone4.isLevelWon || clone4.isEnteringPortal)) return combined;
+            }
         }
         return null;
     }
@@ -2731,6 +2784,7 @@ class SnakePuzzleGame {
             this._hintMoves === this.moves - 1 &&
             this.dir && this.hint.dir &&
             this.dir.x === this.hint.dir.x && this.dir.y === this.hint.dir.y &&
+            this.hint.target && this.snake[0] && this.snake[0].x === this.hint.target.x && this.snake[0].y === this.hint.target.y &&
             !this._portalStraightDir) {
             const rest = this.hint.totalPath.slice(1);
             const nextMove = rest[0];
@@ -2753,7 +2807,11 @@ class SnakePuzzleGame {
         const token = (this._hintToken = (this._hintToken || 0) + 1);
         const movesAtStart = this.moves;
         const levelAtStart = this.currentLevelIndex;
-        this.hint = { searching: true, message: 'Buscando pista…' };
+        // Mientras recalcula se conserva la última flecha visible (antes la
+        // flecha desaparecía toda la búsqueda, que en el teléfono se siente
+        // como una pérdida definitiva de la guía).
+        const prevHint = this.hint;
+        this.hint = (prevHint && prevHint.dir && prevHint.totalPath) ? { ...prevHint, searching: true } : { searching: true, message: 'Buscando pista…' };
         if (this.onStateChange) this.onStateChange();
         const aborted = () => this._hintToken !== token || !this.hintActive ||
             this.moves !== movesAtStart || this.currentLevelIndex !== levelAtStart;

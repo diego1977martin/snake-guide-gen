@@ -2659,25 +2659,44 @@ class SnakePuzzleGame {
         const lvl = this.currentLevel;
         if (!lvl || !lvl.sol || typeof lvl.sol !== "string" || !lvl.sol.length) return null;
         const dirs = [...lvl.sol].map(ch => ch === "R" ? { x: 1, y: 0 } : ch === "L" ? { x: -1, y: 0 } : ch === "D" ? { x: 0, y: 1 } : { x: 0, y: -1 });
-        const clone = this._cloneForGuided();
+        // Clon fresco desde el inicio del nivel: hay que reproducir la ruta
+        // guardada desde cero para ubicar donde esta el jugador. (El clon
+        // guiado copia el estado actual y rompe el matching a mitad de ruta.)
+        const clone = (() => {
+            const c = new SnakePuzzleGame();
+            c.difficulty = this.difficulty;
+            c.saveProgress = () => {};
+            c.saveMidState = () => {};
+            const savedLevels = window.LEVELS;
+            try { window.LEVELS = [lvl]; c.loadLevel(0); } finally { window.LEVELS = savedLevels; }
+            c.hintActive = false; c.hint = null;
+            c.onStateChange = null; c.onGameOver = null; c.onCheckpointRestore = null; c.onLevelWin = null;
+            return c;
+        })();
         if (!clone) return null;
-        const keyOf = (sn) => (sn || []).map(p => p.x + "," + p.y + "," + (p.z !== undefined ? p.z : 1)).join(";");
+        const keyOf = (sn) => (sn || []).map(p => p.x + "," + p.y + "," + (p.z !== undefined ? p.z : 1)).join(";") + "|" + (sn && sn[0] && sn[0].dir ? sn[0].dir.x + "," + sn[0].dir.y : "");
         const targetKey = keyOf(this.snake);
-        let matchIdx = -1;
-        if (keyOf(clone.snake) === targetKey) matchIdx = 0;
+        const matches = [];
+        if (keyOf(clone.snake) === targetKey) matches.push(0);
         for (let i = 0; i < dirs.length; i++) {
             if (aborted()) return null;
             if (!this._replayDirs(clone, [dirs[i]])) break;
-            if (keyOf(clone.snake) === targetKey) matchIdx = i + 1;
+            if (keyOf(clone.snake) === targetKey) matches.push(i + 1);
             if (i % 40 === 39) await new Promise((res) => setTimeout(res, 0));
         }
-        if (matchIdx < 0 || matchIdx >= dirs.length) return null;
-        const suffix = dirs.slice(matchIdx);
-        const clone2 = this._cloneForGuided();
-        if (!clone2) return null;
-        const pm2 = clone2.moves;
-        if (!this._replayDirs(clone2, [suffix[0]]) || (clone2.moves === pm2 && !clone2.isBalloonFlying)) return null;
-        return suffix;
+        // La misma configuracion del cuerpo puede repetirse en otro punto de
+        // la ruta con distinto estado oculto (frutas, bloques, teclas). Se
+        // valida cada sufijo candidato desde el estado actual del jugador y
+        // se devuelve el primero que gana sin chocar.
+        for (const matchIdx of matches) {
+            if (matchIdx >= dirs.length) continue;
+            const suffix = dirs.slice(matchIdx);
+            const clone2 = this._cloneForGuided();
+            if (!clone2) return null;
+            if (aborted()) return null;
+            if (this._replayDirs(clone2, suffix) && (clone2.isLevelWon || clone2.isEnteringPortal)) return suffix;
+        }
+        return null;
     }
 
     async _findFloorHintPath(aborted) {

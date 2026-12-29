@@ -236,7 +236,8 @@ window.LEVELS = [
     "cracked": [],
     "hazards": [],
     "difficulty": 1,
-    "score": 45.1
+    "score": 45.1,
+    "sol": "LLLLULUURRRD"
   },
   {
     "id": 2,
@@ -381,7 +382,8 @@ window.LEVELS = [
     "cracked": [],
     "hazards": [],
     "difficulty": 1,
-    "score": 47.1
+    "score": 47.1,
+    "sol": "ULLLDDDRURR"
   },
   {
     "id": 3,
@@ -578,7 +580,8 @@ window.LEVELS = [
     "cracked": [],
     "hazards": [],
     "difficulty": 1,
-    "score": 48.7
+    "score": 48.7,
+    "sol": "DDLUUUUULLD"
   },
   {
     "id": 4,
@@ -777,7 +780,8 @@ window.LEVELS = [
     "cracked": [],
     "hazards": [],
     "difficulty": 1,
-    "score": 56.8
+    "score": 56.8,
+    "sol": "RDDDLDDLLLL"
   },
   {
     "id": 5,
@@ -944,7 +948,8 @@ window.LEVELS = [
     "cracked": [],
     "hazards": [],
     "difficulty": 1,
-    "score": 60.1
+    "score": 60.1,
+    "sol": "LLDDDDRRDRRURUULLD"
   },
   {
     "id": 6,
@@ -1169,7 +1174,8 @@ window.LEVELS = [
     "cracked": [],
     "hazards": [],
     "difficulty": 1,
-    "score": 63.6
+    "score": 63.6,
+    "sol": "RRRRULUUUULLLL"
   },
   {
     "id": 7,
@@ -1452,7 +1458,8 @@ window.LEVELS = [
         "x": 6,
         "y": 5
       }
-    ]
+    ],
+    "sol": "LDLULRDLDDRR"
   },
   {
     "id": 8,
@@ -1697,7 +1704,8 @@ window.LEVELS = [
         "x": 5,
         "y": 5
       }
-    ]
+    ],
+    "sol": "UURRRRLLLDLDRDRRULL"
   },
   {
     "id": 9,
@@ -1971,7 +1979,8 @@ window.LEVELS = [
         "x": 1,
         "y": 5
       }
-    ]
+    ],
+    "sol": "LRDDRRRRRDDDLUULULUDDRDLLLUURDLLDD"
   },
   {
     "id": 10,
@@ -2148,7 +2157,8 @@ window.LEVELS = [
     "cracked": [],
     "hazards": [],
     "difficulty": 1,
-    "score": 74.3
+    "score": 74.3,
+    "sol": "LDDLLUULLDDDDD"
   },
   {
     "id": 11,
@@ -2502,7 +2512,8 @@ window.LEVELS = [
         "x": 7,
         "y": 6
       }
-    ]
+    ],
+    "sol": "LLDDRUULURRR"
   },
   {
     "id": 12,
@@ -2679,7 +2690,8 @@ window.LEVELS = [
     "cracked": [],
     "hazards": [],
     "difficulty": 1,
-    "score": 79.9
+    "score": 79.9,
+    "sol": "DRRRRUURRRRRRU"
   },
   {
     "id": 13,
@@ -2991,7 +3003,8 @@ window.LEVELS = [
     "cracked": [],
     "hazards": [],
     "difficulty": 1,
-    "score": 83.6
+    "score": 83.6,
+    "sol": "URUULDDLLUURUURRD"
   },
   {
     "id": 14,
@@ -3203,7 +3216,8 @@ window.LEVELS = [
     "cracked": [],
     "hazards": [],
     "difficulty": 1,
-    "score": 86.5
+    "score": 86.5,
+    "sol": "RDRRRUULLURULDDRURRUURRDDDLDRDLL"
   },
   {
     "id": 15,
@@ -3612,7 +3626,8 @@ window.LEVELS = [
         "x": 3,
         "y": 6
       }
-    ]
+    ],
+    "sol": "RRDDDLLURDRRDLDRDDRD"
   },
   {
     "id": 16,
@@ -4024,7 +4039,8 @@ window.LEVELS = [
         "x": 7,
         "y": 6
       }
-    ]
+    ],
+    "sol": "RLDRRULDDRRRULUURDLDLLLU"
   },
   {
     "id": 17,
@@ -4276,7 +4292,8 @@ window.LEVELS = [
     "cracked": [],
     "hazards": [],
     "difficulty": 1,
-    "score": 94.8
+    "score": 94.8,
+    "sol": "LDULLLDRRULULUUURRDDDRRURUULLL"
   },
   {
     "id": 18,
@@ -5063,7 +5080,8 @@ window.LEVELS = [
         "init": 0,
         "color": "#c084fc"
       }
-    ]
+    ],
+    "sol": "DRRULDRULLULDRULLULDLUURDDRUURRRRDDDDDURURRRUULLDLLDDRRUUURRDDDDDDRULLLLLD"
   },
   {
     "id": 19,
@@ -6000,7 +6018,8 @@ window.LEVELS = [
         "init": 2,
         "color": "#c084fc"
       }
-    ]
+    ],
+    "sol": "RRDDRRUURDLDLUDRRRRUDDRRRUURDDDDLLLDRRDRRRDDDDLLDRRRRRULLLLULDDRRRRUUURDDRDDRDLL"
   },
   {
     "id": 20,
@@ -6771,7 +6790,8 @@ window.LEVELS = [
         "init": 0,
         "color": "#c084fc"
       }
-    ]
+    ],
+    "sol": "RRUUURRRRDRRDRUULDDLDDRRDRRDRUULLDRDDDDRRRRRRRRUULLULURURDD"
   },
   {
     "id": 21,
@@ -7556,7 +7576,8 @@ window.LEVELS = [
         "init": 0,
         "color": "#c084fc"
       }
-    ]
+    ],
+    "sol": "LLLULUURDLUULURULLDDRRURRDRRULULDDRRDDDLURURRULLLLDRRRRRDDRRUUU"
   },
   {
     "id": 22,
@@ -8393,7 +8414,8 @@ window.LEVELS = [
         "init": 1,
         "color": "#c084fc"
       }
-    ]
+    ],
+    "sol": "DLLUUURRULLLLDDDLUULURDDDRUULURRRRRDDLDRDDLLLLLLDDRULDDRRR"
   },
   {
     "id": 23,
@@ -9309,7 +9331,8 @@ window.LEVELS = [
         "init": 2,
         "color": "#c084fc"
       }
-    ]
+    ],
+    "sol": "RURRRDRDLLLLLRDDDRDDLDRRULURRDRDRRRDDRUURRDDDDDRDDLLLUU"
   },
   {
     "id": 24,
@@ -10071,7 +10094,8 @@ window.LEVELS = [
         "init": 3,
         "color": "#c084fc"
       }
-    ]
+    ],
+    "sol": "RDRRUDRDRRULDRRDRURDDRRRDDDRUULDDDDLLLURRRDRRRUUURDRRULLDLDDRRUURRDDDDLL"
   },
   {
     "id": 25,
@@ -10860,7 +10884,8 @@ window.LEVELS = [
         "init": 0,
         "color": "#c084fc"
       }
-    ]
+    ],
+    "sol": "DDDUULLLDDLUUUURRRULULLRDRRRURDDLUULLLDDDLDRDRRRRRDLLUUURUUULLLDDDDRRRRULLDDL"
   },
   {
     "id": 26,
@@ -11566,7 +11591,8 @@ window.LEVELS = [
         6,
         1
       ]
-    ]
+    ],
+    "sol": "LURULUUUULLDDLLUURRRRDDDDDDURURDDLURULLDLDLLUUUURDDRUURDRURL"
   },
   {
     "id": 27,
@@ -12305,7 +12331,8 @@ window.LEVELS = [
         "init": 1,
         "color": "#c084fc"
       }
-    ]
+    ],
+    "sol": "LRDRDDLURDDRDLDRRRRRRRDRDDDLLLDLUUUUURRRRDDDDDUULLDDLDRRRUUUURRDDDDDLLU"
   },
   {
     "id": 28,
@@ -13127,7 +13154,8 @@ window.LEVELS = [
         "init": 3,
         "color": "#c084fc"
       }
-    ]
+    ],
+    "sol": "LRRDDDLLDRRRRUUURDRDDDDDRRRRURUURDDLUURDDLLLDDDRRRLDDDRRRRDDLDLLLDDRRRRDLLLL"
   },
   {
     "id": 29,
@@ -13989,7 +14017,8 @@ window.LEVELS = [
         "init": 1,
         "color": "#c084fc"
       }
-    ]
+    ],
+    "sol": "LUUULUURULDLDLLUURRRRRDRDDDLDLUUUURRDDDLDLUUUURRDDDLDLUUUURRDDDLLUUUULLLLDDDDDRRRRRRLUUULDLLLDDRRRRURUULURUU"
   },
   {
     "id": 30,
@@ -14667,7 +14696,8 @@ window.LEVELS = [
         6,
         1
       ]
-    ]
+    ],
+    "sol": "LLDDULDLLLLURURDRUULLLURRRRDRUULLLDDDRUURRUDRDDLDLLLUUULLDDR"
   },
   {
     "id": 31,
@@ -15476,7 +15506,8 @@ window.LEVELS = [
         "init": 3,
         "color": "#c084fc"
       }
-    ]
+    ],
+    "sol": "LDDRRRUURDDDDLLLDRRDRDRDDDLDRRRRRURUUUULLLLLLDRDDRDDRRRRRRRRDDDLDLLLUUUURRDDDLLUU"
   },
   {
     "id": 32,
@@ -16449,7 +16480,8 @@ window.LEVELS = [
         "init": 0,
         "color": "#c084fc"
       }
-    ]
+    ],
+    "sol": "RRRDDDRRRDRRDRUULDDLDDRRRDRRURRRDLLLLDDDDRRRRLURDDLUUULLLDLLULUURRDRU"
   },
   {
     "id": 33,
@@ -17310,7 +17342,8 @@ window.LEVELS = [
         "init": 3,
         "color": "#c084fc"
       }
-    ]
+    ],
+    "sol": "UUUUUURRDLULUURDLUULURULLDRURRDRDDLDRRDRRRRDRDLLDDDDRULLDLUUUUU"
   },
   {
     "id": 34,
@@ -18095,7 +18128,8 @@ window.LEVELS = [
         "init": 2,
         "color": "#c084fc"
       }
-    ]
+    ],
+    "sol": "DDDDRLLUUURRULLLLDDDLUULURDRRRULLLLDRRRURRRDDDDDDLLUUUUUURRDDRRRRU"
   },
   {
     "id": 35,
@@ -18910,7 +18944,8 @@ window.LEVELS = [
         1,
         6
       ]
-    ]
+    ],
+    "sol": "LDRDDDRDRUULUURDRDDRRUULURRDDDDDLLULDLLLUURRRLLLDLLULDLDDRRRR"
   },
   {
     "id": 36,
@@ -19675,7 +19710,8 @@ window.LEVELS = [
         "init": 2,
         "color": "#c084fc"
       }
-    ]
+    ],
+    "sol": "RULUDRDDRURULLDRRRDRURDDDDDRRURRUULDDRUULLLLDDDDRDRRRRRDLLLLLUURRRRRULLDRDDRULD"
   },
   {
     "id": 37,
@@ -20646,7 +20682,8 @@ window.LEVELS = [
         "init": 1,
         "color": "#c084fc"
       }
-    ]
+    ],
+    "sol": "UUUULLLDDLUUUURRRULLULDRRDDLUURRDLDDRDRRRUURLLLULDRRUUUULLLDDLDDD"
   },
   {
     "id": 38,
@@ -21351,7 +21388,8 @@ window.LEVELS = [
         1,
         6
       ]
-    ]
+    ],
+    "sol": "URRDRULLLDLUURRUUUUULLLDRDRDDDDRDUUUULULDLULLLDRDLDRRRRURDDDLULDLULLDLLDDR"
   },
   {
     "id": 39,
@@ -22381,7 +22419,8 @@ window.LEVELS = [
         "init": 1,
         "color": "#c084fc"
       }
-    ]
+    ],
+    "sol": "RDLDLLLURUUUURRRDRDRRDLDLUURDDDRDLDRRDRRRRULLLDRRRRRULLLDDDLUUURRRRDLLLLDDRURULLDDDDRRRRDDLLLDLURUURUUULDDDRULULU"
   },
   {
     "id": 40,
@@ -23414,7 +23453,8 @@ window.LEVELS = [
         "init": 0,
         "color": "#c084fc"
       }
-    ]
+    ],
+    "sol": "LLURRRDDDLLDRRRRUUURDDRDDRRURDDLDDDRRRRRRRURUULLURRRRDLLURRDLLLLLLLLUU"
   },
   {
     "id": 41,
@@ -24051,7 +24091,8 @@ window.LEVELS = [
         1,
         6
       ]
-    ]
+    ],
+    "sol": "LDDDRRRUULUUUULDDDDLUUURUULLLLLLDDDRUURRRDLLDDRURDDLLLLD"
   },
   {
     "id": 42,
@@ -25007,7 +25048,7 @@ window.LEVELS = [
         "x": 5,
         "y": 3,
         "z": 4,
-        "init": 2,
+        "init": 0,
         "color": "#38bdf8"
       },
       {
@@ -25023,10 +25064,11 @@ window.LEVELS = [
         "x": 2,
         "y": 1,
         "z": 4,
-        "init": 1,
+        "init": 0,
         "color": "#c084fc"
       }
-    ]
+    ],
+    "sol": "UULLULDRULLULDLUUDDRDRRUURRRDDDDUULLLLDLLLLRUURRLLDRDD"
   },
   {
     "id": 43,
@@ -25812,7 +25854,8 @@ window.LEVELS = [
         "init": 3,
         "color": "#c084fc"
       }
-    ]
+    ],
+    "sol": "DRDDRRRURULDDLLDDDDRRRRRRRRRDDLLLLUULDDRUURRRRDDLLLLULDDRURDDDRRRDDLUUULLLLLLDRRU"
   },
   {
     "id": 44,
@@ -26634,7 +26677,8 @@ window.LEVELS = [
         "init": 2,
         "color": "#c084fc"
       }
-    ]
+    ],
+    "sol": "LUUURRRDDRURURDDLDDRDDDDRRULLDRDRUURRRRDDUUURRDRRDDDDDRUUUUU"
   },
   {
     "id": 45,
@@ -27453,7 +27497,8 @@ window.LEVELS = [
         1,
         1
       ]
-    ]
+    ],
+    "sol": "RRRRRRUURUULURUUUUULLDRDLDDRDLLLLLURRRUUULDDLLURULUULLDDRR"
   },
   {
     "id": 46,
@@ -28324,7 +28369,8 @@ window.LEVELS = [
         "init": 0,
         "color": "#c084fc"
       }
-    ]
+    ],
+    "sol": "DRDDRRRRRURUUUURDDDDDDLURUUUULDDDLDLLLLLUURDLDDDLURRUUUULUURRDLDDDDLLLLLLUUULLUUURULLLDDDLULURRURRRRDLLDDLLUULLURRRDLLDLUURRRDLLDDDLDRRRRULLLLUUURRRDDDDLLULUURRURRRRDDDDD"
   },
   {
     "id": 47,
@@ -29275,7 +29321,8 @@ window.LEVELS = [
         "init": 0,
         "color": "#c084fc"
       }
-    ]
+    ],
+    "sol": "UURURRDRDDDDLDRUURRDRDDDRRRDDLLDRRRRRRRURUUUULLULLDDRRDLLULLLDRRDRRRDDDDD"
   },
   {
     "id": 48,
@@ -30296,7 +30343,8 @@ window.LEVELS = [
         "init": 0,
         "color": "#c084fc"
       }
-    ]
+    ],
+    "sol": "UUDDDRDRUDRRRDRRRDDRRRRRRDDDDLLDRRDLLDDLLURRRUULUU"
   },
   {
     "id": 49,
@@ -31139,7 +31187,8 @@ window.LEVELS = [
         "init": 3,
         "color": "#c084fc"
       }
-    ]
+    ],
+    "sol": "DUULLLDDLUURRRUULLLUUDRRULLDRRURDDRRRDDDLLUUUUUULLLLDRRRRRULLLLDDDDDDRR"
   },
   {
     "id": 50,
@@ -32193,7 +32242,8 @@ window.LEVELS = [
         "init": 2,
         "color": "#c084fc"
       }
-    ]
+    ],
+    "sol": "LUUURDDLLULLLDLURURUULLDRDDLUURRDDDDRRRRLLLLLLLDRDRRRDLLDRRRRRRR"
   },
   {
     "id": 51,
@@ -33037,7 +33087,8 @@ window.LEVELS = [
         "init": 2,
         "color": "#c084fc"
       }
-    ]
+    ],
+    "sol": "LRDDRDLURDDRDLDRRDRRULLDRRURRDDRRDDDLDDLULUURUULDRRRRUUULDLDDRUDDDRRULUUU"
   },
   {
     "id": 52,
@@ -34021,7 +34072,8 @@ window.LEVELS = [
         "init": 3,
         "color": "#c084fc"
       }
-    ]
+    ],
+    "sol": "LLRRDDDLDLURRUURRDRRDDDDRDDDRRRULLLDRRRRRLLLDRRDDLDLRRRRDUURRRDRDLLL"
   },
   {
     "id": 53,
@@ -34103,7 +34155,7 @@ window.LEVELS = [
       },
       {
         "x": 3,
-        "y": 5,
+        "y": 3,
         "z": 4
       }
     ],
@@ -35009,7 +35061,7 @@ window.LEVELS = [
         "x": 2,
         "y": 3,
         "z": 4,
-        "init": 2,
+        "init": 0,
         "color": "#38bdf8"
       },
       {
@@ -35028,7 +35080,8 @@ window.LEVELS = [
         "init": 0,
         "color": "#c084fc"
       }
-    ]
+    ],
+    "sol": "RDDRRUUULUURULDLDLLUURRRDRDLDRRRDDUUULLLLDDLDDDLDLDLUUURRDDRDDRRRRURDRRULLDLLLUU"
   },
   {
     "id": 54,
@@ -35847,7 +35900,8 @@ window.LEVELS = [
         "init": 0,
         "color": "#c084fc"
       }
-    ]
+    ],
+    "sol": "DRUURRRRRRULLLLLLDLLUULLLDRRRULUULLLLDDLUURDRRURRRDDDLLLLURULLLDDRRRDDRRRULLLLLLLDRRUUURDRRRRDDD"
   },
   {
     "id": 55,
@@ -36769,7 +36823,8 @@ window.LEVELS = [
         "init": 3,
         "color": "#c084fc"
       }
-    ]
+    ],
+    "sol": "LURURRUULLLDDRRRUURDDLLLDDRDRDRRDDLUURRRRDDLDLDDLLUURRDDRUUULDDDRRRRLLDDRRRRUULDUUUULLDDRUU"
   },
   {
     "id": 56,
@@ -37829,7 +37884,8 @@ window.LEVELS = [
         "init": 0,
         "color": "#c084fc"
       }
-    ]
+    ],
+    "sol": "RUUUUURRRRRDRRURDDLULDDRDRRDDLUURDDDLUURDDDLDRRRRRRUURLLLLLDRRURRDDDDDDDL"
   },
   {
     "id": 57,
@@ -38783,7 +38839,8 @@ window.LEVELS = [
         "init": 2,
         "color": "#c084fc"
       }
-    ]
+    ],
+    "sol": "RRRDRRRRRRDDDDDDDLULLLUUULULLLDRDRLUUULUUULLRRRDRRDRUULLLLDLDDLDDRRRRRRRDDRRRUUUUURRR"
   },
   {
     "id": 58,
@@ -39665,7 +39722,8 @@ window.LEVELS = [
         "init": 0,
         "color": "#c084fc"
       }
-    ]
+    ],
+    "sol": "DLLUUUURRDLULDDDLLLUUULDRURRDDDDDRRURDDDRRUUULLLLDDLDLLLUUURRDDLURRDDDLLU"
   },
   {
     "id": 59,
@@ -40682,7 +40740,8 @@ window.LEVELS = [
         "init": 1,
         "color": "#c084fc"
       }
-    ]
+    ],
+    "sol": "LURUUURRDRRRDDDDDLDRURURRDDRDRDRRURURDDDDDDRDDDRRRUUULDDDRRRRRUUUULUUULLLDULLLLDDDD"
   },
   {
     "id": 60,
@@ -41717,7 +41776,8 @@ window.LEVELS = [
         "init": 3,
         "color": "#c084fc"
       }
-    ]
+    ],
+    "sol": "LURRRDRRDRRULUUURUURULLDDDDDDLLLDLLDRDDRURULLDRRRDRURDDRRRRRRDDDLLLDLLLDRRRRRRDDRDRRDDDLLLULRRUUUUURURDRUUULLLD"
   },
   {
     "id": 61,
@@ -41779,7 +41839,7 @@ window.LEVELS = [
       },
       {
         "x": 3,
-        "y": 6,
+        "y": 5,
         "z": 3
       },
       {
@@ -42581,7 +42641,8 @@ window.LEVELS = [
         "init": 2,
         "color": "#c084fc"
       }
-    ]
+    ],
+    "sol": "URUUULLLDLURRRUULLULUDDDRRRURUULDDRRRDDDUULDUUULDRRUULLLUURRDRDLDR"
   },
   {
     "id": 62,
@@ -43404,7 +43465,8 @@ window.LEVELS = [
         "init": 1,
         "color": "#c084fc"
       }
-    ]
+    ],
+    "sol": "LLLLULLDLURURUULLRRRRDLLLLDDDDRRRRRRDRUULLDLLDDRDRRUUUUUL"
   },
   {
     "id": 63,
@@ -44215,7 +44277,8 @@ window.LEVELS = [
         "init": 1,
         "color": "#c084fc"
       }
-    ]
+    ],
+    "sol": "ULLDDDDRRRDDDLUURDDDDDRRRRDLLDDDDRRURURRRDDLDDDRDLDLDRRU"
   },
   {
     "id": 64,
@@ -45042,7 +45105,8 @@ window.LEVELS = [
         "init": 2,
         "color": "#c084fc"
       }
-    ]
+    ],
+    "sol": "UURRURULRRDDDLLDRRUUURRDDRDRDDDDDRRRRURUUUURDDDDDULLUULRUURRRRRDDDRR"
   },
   {
     "id": 65,
@@ -45853,7 +45917,8 @@ window.LEVELS = [
         "init": 0,
         "color": "#c084fc"
       }
-    ]
+    ],
+    "sol": "RURDLDRRRUUUUUULUUUURULLDDLULURRRDDDDDRUUUUULLLDRRDDRURRDDDLUUU"
   },
   {
     "id": 66,
@@ -46681,7 +46746,8 @@ window.LEVELS = [
         "init": 3,
         "color": "#c084fc"
       }
-    ]
+    ],
+    "sol": "ULULLDRDRDDDLLUUUUURRDDDDDRRDRRULUULULLDDRDRRUULULLLDDLUURRDDDRUUURRDRDDLLLUUURRDRDDLLLUUURRRDDDLLLUULURRRRDDDDDRUUU"
   },
   {
     "id": 67,
@@ -47511,7 +47577,8 @@ window.LEVELS = [
         "init": 3,
         "color": "#c084fc"
       }
-    ]
+    ],
+    "sol": "LLUUURDLLLDLDRDDRRRUURDDDDLLLDRRDRRRRRRRDDDDLLDLLLLUUUUURRRRRRDDDDDUULUUL"
   },
   {
     "id": 68,
@@ -48370,7 +48437,8 @@ window.LEVELS = [
         "init": 1,
         "color": "#c084fc"
       }
-    ]
+    ],
+    "sol": "LDDRRRDRRURDDLULDDRDRDDDDDRURUUURURRRDDDDDRRRUULDRRRDRRRUULLLDLUUU"
   },
   {
     "id": 69,
@@ -49207,7 +49275,8 @@ window.LEVELS = [
         "init": 2,
         "color": "#c084fc"
       }
-    ]
+    ],
+    "sol": "DLDLLLDRLUUULUUULLDDDDDRRRUUUURURRDDDDDULURRRRULDRDDDRRD"
   },
   {
     "id": 70,
@@ -50046,7 +50115,8 @@ window.LEVELS = [
         "init": 2,
         "color": "#c084fc"
       }
-    ]
+    ],
+    "sol": "ULLUUURRULLDDDLLUUULLRRRDDLULLDDDDRRRRRRULDLLDLLLDLLLLULDLDRRRDRRRU"
   },
   {
     "id": 71,
@@ -50947,7 +51017,8 @@ window.LEVELS = [
         "init": 3,
         "color": "#c084fc"
       }
-    ]
+    ],
+    "sol": "LULULLLURDDDDDLDRRUURRDDRRRDRDLLLLDDRDRRUUULLLDDRDRRRRRDURRDDDDDLULLUURDLLUUU"
   },
   {
     "id": 72,
@@ -51786,7 +51857,8 @@ window.LEVELS = [
         "init": 3,
         "color": "#c084fc"
       }
-    ]
+    ],
+    "sol": "DDDRDRDRURULLUULUULDRDDRURULLDRRRDRURDDDDRRURULLDLDRRURULLDLDRRURULLDLDDRURURRULLLDDRDLLUUURRDRDLLLURURDRDLLLUURRRRDLLLLDDRURRRRRDDDUURRDDDLLUUUUURRRDRDLLLUUU"
   },
   {
     "id": 73,
@@ -52639,7 +52711,8 @@ window.LEVELS = [
         "init": 0,
         "color": "#c084fc"
       }
-    ]
+    ],
+    "sol": "RUUULLLDDLUUUURRRULLULDDDDDRURDRRUUULUURRRDDDLLULUURRRDDDDDRRDURRRRRRUURUULLLDDLLDDD"
   },
   {
     "id": 74,
@@ -53532,7 +53605,8 @@ window.LEVELS = [
         "init": 1,
         "color": "#c084fc"
       }
-    ]
+    ],
+    "sol": "DDLLLULLDLURURUULLDDDRUULURRRRRRDDDDDULULUUURURDDDLDRDD"
   },
   {
     "id": 75,
@@ -54443,7 +54517,8 @@ window.LEVELS = [
         "init": 0,
         "color": "#c084fc"
       }
-    ]
+    ],
+    "sol": "DLRDDRDLURDDDDRRDDRDDDLUUUURURRRRDRDDDDLDDDLDDLLLLLUULLLDDDRRRDDRUUUUULDDLD"
   },
   {
     "id": 76,
@@ -55289,7 +55364,8 @@ window.LEVELS = [
         "init": 3,
         "color": "#c084fc"
       }
-    ]
+    ],
+    "sol": "LRRDDDLLDRRRRUUURDRDDRRDRURRRDDLLUURRDDDDDDDRRDRRUUUURDLDDDLUULLDDRUUU"
   },
   {
     "id": 77,
@@ -56187,7 +56263,8 @@ window.LEVELS = [
         "init": 1,
         "color": "#c084fc"
       }
-    ]
+    ],
+    "sol": "URRUURUUUULUURULDDLULLUDDDDRDRRUUUUURRRDDDDDULUURRDLULDDDRRRRULDL"
   },
   {
     "id": 78,
@@ -57022,7 +57099,8 @@ window.LEVELS = [
         "init": 2,
         "color": "#c084fc"
       }
-    ]
+    ],
+    "sol": "RULLLULLLUUDDDRRRRUUULLLLDDDDDRRRUUURUULLLLDDDRRDDRRRRRDDRRUULLDDLDRRRRDLDLDDRRUUULLLLLL"
   },
   {
     "id": 79,
@@ -57882,7 +57960,8 @@ window.LEVELS = [
         "init": 0,
         "color": "#c084fc"
       }
-    ]
+    ],
+    "sol": "LDDRRRRUULDRDLLLDDRDDRRDDDRRUULURRRRRDDDDDUDLURDLDRRRRRRRRURDDDDD"
   },
   {
     "id": 80,
@@ -57949,7 +58028,7 @@ window.LEVELS = [
       },
       {
         "x": 5,
-        "y": 4,
+        "y": 5,
         "z": 3
       },
       {
@@ -58816,7 +58895,8 @@ window.LEVELS = [
         "init": 2,
         "color": "#c084fc"
       }
-    ]
+    ],
+    "sol": "DRRRDDRRURULDLDDRDRRRRDDDDDLLLUUUUURRRDDRRRDDDDDDRRRUUURRRRULLDDDDDDDDLLLLUULLLLDDDRRDDD"
   },
   {
     "id": 81,
@@ -59962,7 +60042,8 @@ window.LEVELS = [
         "init": 3,
         "color": "#c084fc"
       }
-    ]
+    ],
+    "sol": "RRRRULLLUDDDDDRUUUURDDULLULLURURRDDLLLDDRRURUURULLLLULURRRDDLULLDDDDRRRRRRUUUDDRRRDLDDDLLLDDDLUUUUUR"
   },
   {
     "id": 82,
@@ -61071,7 +61152,8 @@ window.LEVELS = [
         "init": 1,
         "color": "#c084fc"
       }
-    ]
+    ],
+    "sol": "UUUULULUULLDDRDLUUUULULDDDDDRRRRRULUUUURRDDDDDRDDRRULUURDULLLLLLDDDRRUU"
   },
   {
     "id": 83,
@@ -62192,7 +62274,8 @@ window.LEVELS = [
         "init": 1,
         "color": "#c084fc"
       }
-    ]
+    ],
+    "sol": "DDRDRRDDLLULDRRRRDRDDDDDDRRRUUURURURDDDDDDDLLLULUURRRRRRRDDLDDDRUULUULLDRD"
   },
   {
     "id": 84,
@@ -63106,7 +63189,8 @@ window.LEVELS = [
         1,
         6
       ]
-    ]
+    ],
+    "sol": "LLLULLLDDDDDRUUUURRRRRDLDDRDDLULUULULDDDRDLLLRRRUURRDRDRURDRULLUURULRDRDRRULLLDLDDD"
   },
   {
     "id": 85,
@@ -64021,7 +64105,8 @@ window.LEVELS = [
         1,
         6
       ]
-    ]
+    ],
+    "sol": "RRRRUUURRRUURULULLDDDLDDDDLLLURRDDLLUURRULLDLLLUURDRURRURUULDLDLLLURULLDDDDDLDDDDLDDDLLLURRRDDRDUUURURDDLUUU"
   },
   {
     "id": 86,
@@ -65021,7 +65106,8 @@ window.LEVELS = [
         7,
         1
       ]
-    ]
+    ],
+    "sol": "UULLDLLURRRDDLLDDDDDLLUURURRUULDLLLLLUURDRRRURULLDLULULUURDRDRUURRDLDRRUUUURRULLDRRDDLDLLDDDR"
   },
   {
     "id": 87,
@@ -65062,8 +65148,8 @@ window.LEVELS = [
         "z": 1
       },
       {
-        "x": 2,
-        "y": 8,
+        "x": 0,
+        "y": 7,
         "z": 0
       },
       {
@@ -65499,7 +65585,7 @@ window.LEVELS = [
         "y1": 5,
         "z1": 4,
         "x2": 4,
-        "y2": 1,
+        "y2": 2,
         "z2": 1
       }
     ],
@@ -66274,7 +66360,8 @@ window.LEVELS = [
         "init": 2,
         "color": "#c084fc"
       }
-    ]
+    ],
+    "sol": "LDRDRRDDLLULDRRRRDRDDDDRRURUURRRDDDRDDRDDRRLUUUUURRDDDRRRUULLLLULURRUURRDD"
   },
   {
     "id": 88,
@@ -67450,7 +67537,8 @@ window.LEVELS = [
         "init": 1,
         "color": "#c084fc"
       }
-    ]
+    ],
+    "sol": "DRRRRDDLLLDDDRRURLURDRUULLLRDDRDDRURUULLDDDLLUURURRURDDDDRDRDDDDDRRRRRUUUURRULLLLLLLDDRRDRDDRRRRURDLLUURRDDLDRRRURDLLUUUULDRDLD"
   },
   {
     "id": 89,
@@ -68629,7 +68717,8 @@ window.LEVELS = [
         "init": 3,
         "color": "#c084fc"
       }
-    ]
+    ],
+    "sol": "DLLLLLDRRDDRUUUUURURDLLLUUURDRDRUUULULLLLUDDDRRRUUULLLDDDRRRURRDDDRRLULULURRUULLLDRLULLLUURRRRRD"
   },
   {
     "id": 90,
@@ -69551,7 +69640,8 @@ window.LEVELS = [
         7,
         1
       ]
-    ]
+    ],
+    "sol": "LURRULDLLLLLURRUULDLUURURRDRDLDDRURURULURUUDLLDRUUURDURRDDDDDLLLLLLULDUURDURRULL"
   },
   {
     "id": 91,
@@ -70683,7 +70773,8 @@ window.LEVELS = [
         "init": 3,
         "color": "#c084fc"
       }
-    ]
+    ],
+    "sol": "DDRDRRDDLLULDRRRRDRDRDRDRRUURRRDDDLDDRDDLLLLLLURRRRRRDDDLLDLLLUURURDDLLLULLUURU"
   },
   {
     "id": 92,
@@ -71984,7 +72075,8 @@ window.LEVELS = [
         "init": 1,
         "color": "#c084fc"
       }
-    ]
+    ],
+    "sol": "RDRRRUUUULURRRDLDDDDLLLLLRDDRDDRURUULLDDDLLUURURRURDDDDRDRDDDDRUURURULLDLDDDDRRRRRRRRRUUUULLULLDRULURRRDDLULRURRRRRURURRRUUUU"
   },
   {
     "id": 93,
@@ -73038,7 +73130,8 @@ window.LEVELS = [
         1,
         1
       ]
-    ]
+    ],
+    "sol": "UURRRRDDLULULLLDLLDDRRUULUULLDDRDRRRRDRRLLLLLLURRRRRRULLLLLLURRRRRRULLLLLLURRRRRRULLLLLLRRRUURDRURURRDRULULLDLLDLU"
   },
   {
     "id": 94,
@@ -74166,7 +74259,8 @@ window.LEVELS = [
         "init": 0,
         "color": "#c084fc"
       }
-    ]
+    ],
+    "sol": "RRUURRURRRRDDLDDDLLLLURRURRRRDLLDDDUUULLLDRDRDLLLLUUUULURRRDDRRRRDLLLDLLLLUUUURRRDDDDDLLULUUUURRRDDRDDLDLLULUUUURRRRRRRDDDDDLDLLLDDRDRLLUUURDRRDDLRUUUR"
   },
   {
     "id": 95,
@@ -75176,7 +75270,8 @@ window.LEVELS = [
         8,
         6
       ]
-    ]
+    ],
+    "sol": "RULLLLDRRRUURURRDRRDDLLDDDDDRUUUUURDRURDRRURDDLLLLDLDDRURURDDRURDRRRRRDDRRRRUURDDLUULDLDRRULLDLLLLLLUU"
   },
   {
     "id": 96,
@@ -76400,7 +76495,8 @@ window.LEVELS = [
         "init": 2,
         "color": "#c084fc"
       }
-    ]
+    ],
+    "sol": "DRDRDDRRUULURDDDDRDRRDDRDRRDDLUULULUURRRRRDRDDDDLULLLLDDLLDRRUUUUULLDDRRDDDDDLLURR"
   },
   {
     "id": 97,
@@ -76695,11 +76791,6 @@ window.LEVELS = [
       {
         "x": 0,
         "y": 5,
-        "z": 4
-      },
-      {
-        "x": 5,
-        "y": 0,
         "z": 4
       }
     ],
@@ -77583,7 +77674,8 @@ window.LEVELS = [
         "init": 0,
         "color": "#c084fc"
       }
-    ]
+    ],
+    "sol": "RDDULLULUURRDRULLLLULURRRRDRRULLLLLDDDDDRRRRRRLLLUULLDLDLDRRDDDRUUURRRUULLLLLULURRRRRDDLLLLDRRURURRR"
   },
   {
     "id": 98,
@@ -78827,7 +78919,8 @@ window.LEVELS = [
         "init": 1,
         "color": "#c084fc"
       }
-    ]
+    ],
+    "sol": "RLUULULLDDRDLUUUULULDRRULLDRRURRRRDRDDDDRRDDDLLURRDLLLURULDDRDLDRDDLLUR"
   },
   {
     "id": 99,
@@ -80084,7 +80177,8 @@ window.LEVELS = [
         "init": 3,
         "color": "#c084fc"
       }
-    ]
+    ],
+    "sol": "UUDRRRDDLULULDDDRDRRRRDDDDDDRRURULUULURRRRDDRRDDDRDDRRULUUURRRRRURUULULDDRRDLDDLDLDLLLDDDRU"
   },
   {
     "id": 100,
@@ -81165,7 +81259,8 @@ window.LEVELS = [
         8,
         7
       ]
-    ]
+    ],
+    "sol": "RDDDRRRUULLURRRDRDRUURDDDDLLULDLDLLULDDRRRRURDRURDRRRDDRRULUUUULLLURRRRUURRRDDDLDLULDLLUR"
   },
   {
     "id": 101,
@@ -81835,7 +81930,8 @@ window.LEVELS = [
         1,
         6
       ]
-    ]
+    ],
+    "sol": "URULLLDDDDRDLUUUULULLDRDLLULULDDRDRRRRDDLULDLULDLRRUURURUUU"
   },
   {
     "id": 102,
@@ -82728,7 +82824,8 @@ window.LEVELS = [
         "init": 2,
         "color": "#c084fc"
       }
-    ]
+    ],
+    "sol": "RLULUULLDDRDLUUUULULRRRRRDDRRUULLLLDDDLLLURRRUURRRRDDDDDDDDRRRDLLLUULUURRRRRRD"
   },
   {
     "id": 103,
@@ -83405,7 +83502,8 @@ window.LEVELS = [
         7,
         1
       ]
-    ]
+    ],
+    "sol": "RDDLLLLLUURRRRRDRRDLLLDRRULLURRRDDRDLLUULLDRDLDRRRRDRRULURUULLURRDRRRRUULDRULU"
   },
   {
     "id": 104,
@@ -84175,7 +84273,8 @@ window.LEVELS = [
         7,
         7
       ]
-    ]
+    ],
+    "sol": "DDDDRURDRRUUULLLLLDDDRDLDDDDDRRULUUURURURRRDLDRDLDLUULDLDRDRDRURDRRD"
   },
   {
     "id": 105,
@@ -84954,7 +85053,8 @@ window.LEVELS = [
         1,
         1
       ]
-    ]
+    ],
+    "sol": "DDDLLDDDRRRRDDLUULLLDDRRUULLUUUUUURLLLLLLURRRRRRULLLLLLURRRRRRULLLLLLURRRRRRULLLLLLR"
   },
   {
     "id": 106,
@@ -85637,7 +85737,8 @@ window.LEVELS = [
         7,
         1
       ]
-    ]
+    ],
+    "sol": "RRURRRDDLLLLDDLUURRDRRRDDLUUUULDDDDLULDLLULUURULURRDDDRRUULURRRRRDRRURDDDRULUUU"
   },
   {
     "id": 107,
@@ -86383,7 +86484,8 @@ window.LEVELS = [
         7,
         7
       ]
-    ]
+    ],
+    "sol": "ULLLDLLUUUUUUURURRRRDDDDLLULLDDRRRDDDRDLDRDLDRRDLLDRRRURDRUULURULLLURURDRURDDDDDDLUUULUUU"
   },
   {
     "id": 108,
@@ -87287,7 +87389,8 @@ window.LEVELS = [
         "init": 2,
         "color": "#c084fc"
       }
-    ]
+    ],
+    "sol": "DRDRDDRRUULURDDDRDDRDDRUURRRDRRDRUULLDRDRDDDRUULLDDLDDRURRDRUURURRUR"
   },
   {
     "id": 109,
@@ -88051,7 +88154,8 @@ window.LEVELS = [
         7,
         1
       ]
-    ]
+    ],
+    "sol": "RRRRUURDDLDLLLLDDDRRRRRRUUUUULLDDLDDULDLUUURRUULDLULDDDDDLLLURRULURUULDLUURRRRRRRRRRUULLUUU"
   },
   {
     "id": 110,
@@ -88826,7 +88930,8 @@ window.LEVELS = [
         1,
         1
       ]
-    ]
+    ],
+    "sol": "RUUULLDDDDDLLLDRRULUURRRULLLLLLURRRRRRULLLLLLURRRRRRULLLLLLURRRRRRULLLLLLRDDLDDD"
   },
   {
     "id": 111,
@@ -89737,7 +89842,8 @@ window.LEVELS = [
         "init": 2,
         "color": "#c084fc"
       }
-    ]
+    ],
+    "sol": "LLLDRRDRDDLLULDRRRRDRDRDDDDDLUUURRRRDDDLLLUUULDDDRRRRRRRRULLLDDRDDRRRRDLURRDRDDR"
   },
   {
     "id": 112,
@@ -90448,7 +90554,8 @@ window.LEVELS = [
         7,
         1
       ]
-    ]
+    ],
+    "sol": "DDLLLDLLLLURURRRRDLDLLURDDLDRDLDRRRURDRRUUULDLULDLUUURDRURRLLLLURRRURDDD"
   },
   {
     "id": 113,
@@ -91347,7 +91454,8 @@ window.LEVELS = [
         "init": 2,
         "color": "#c084fc"
       }
-    ]
+    ],
+    "sol": "LULLULUURRDRULLLLULURRRDRDLLDDLDRRRRRRLURURURRRRRRDDDDDDDLLLLLLLLLURRUU"
   },
   {
     "id": 114,
@@ -92087,7 +92195,8 @@ window.LEVELS = [
         1,
         1
       ]
-    ]
+    ],
+    "sol": "RDDLDDLLLUURUUUULLDDDLLDDRRRDRRRRRUUUULDLULDLULDLLUURRRURRDRRULURULLDLULDLULDLUDDRDDDRRRUUULDDDRRRRRRULUULLLLLDLLULU"
   },
   {
     "id": 115,
@@ -92887,7 +92996,8 @@ window.LEVELS = [
         8,
         7
       ]
-    ]
+    ],
+    "sol": "LLUURRDDRDRDLLDRDRRRRDRDLLLUULLLLUUUUUDDDDDDRRULURRRUULLDLUUURDRRURDDRUURDDDDDLULDLDRRRRDDDDDD"
   },
   {
     "id": 116,
@@ -93790,7 +93900,8 @@ window.LEVELS = [
         "init": 0,
         "color": "#c084fc"
       }
-    ]
+    ],
+    "sol": "RRDRRURDDLDRDRDRRRRRDLLURRDLLLDDLDDRRRRRRRRDDRDLLDDRRULLDDRRURRRRDRUUUU"
   },
   {
     "id": 117,
@@ -94691,7 +94802,8 @@ window.LEVELS = [
         "init": 3,
         "color": "#c084fc"
       }
-    ]
+    ],
+    "sol": "UULULLULUURRDRULLLLULUDRRDDRRRUUURRDDDDDLLDDDDLLLUURRULUULDDDDDRRRRDRRRRU"
   },
   {
     "id": 118,
@@ -95660,7 +95772,8 @@ window.LEVELS = [
         "init": 3,
         "color": "#c084fc"
       }
-    ]
+    ],
+    "sol": "LLUULULLDDRDLUUULUULRRRRRRRDDDLUUURDDLLDRRDDULUURUUULLLLURULDDRRRRDDDDRRUL"
   },
   {
     "id": 119,
@@ -96641,7 +96754,8 @@ window.LEVELS = [
         "init": 0,
         "color": "#c084fc"
       }
-    ]
+    ],
+    "sol": "LDDRULUUUULDDLURUULLLDDDLDDRRRUUUURRRDDDLULULDDDRDRRRRDDRRRDDDDLLLUUUUURRRRRRRDDDDDDDDL"
   },
   {
     "id": 120,
@@ -97483,7 +97597,8 @@ window.LEVELS = [
         8,
         7
       ]
-    ]
+    ],
+    "sol": "RRDDRRUULLDDDLLLLLLUURRRDDLLLLURURRRRRRDLDRRUURRDRURDRDLLDRRDLDLULUULDLLLDDDRUURDRDRRRRLLLLDLLLLUUU"
   },
   {
     "id": 121,
@@ -98527,7 +98642,8 @@ window.LEVELS = [
         "init": 0,
         "color": "#c084fc"
       }
-    ]
+    ],
+    "sol": "LUUUUUUUURRRDDLDDRDDLLULLULLURURRDDLLLDDRRURUURULLLLULURRRRDDLDDDLLLUUUURURRDRDRDDRDRDDDDLUUULLUUURRRDDLDL"
   },
   {
     "id": 122,
@@ -99578,7 +99694,8 @@ window.LEVELS = [
         "init": 1,
         "color": "#c084fc"
       }
-    ]
+    ],
+    "sol": "URUUURDLULLDDDLLLUURRUULUULULULDDDRRUUURRDDLDLLDLUUUULULDRRDRDDLDLLUUUURRDRDRRRRDDLURRRDLDL"
   },
   {
     "id": 123,
@@ -100488,7 +100605,8 @@ window.LEVELS = [
         8,
         7
       ]
-    ]
+    ],
+    "sol": "LLDDLLUURRUUUURRRRDDLDLDDDRDDLLLUDRURDDLDLDRRURURDDLDLLLDRRRRURDRUULUUURURDDLDRDDDD"
   },
   {
     "id": 124,
@@ -101529,7 +101647,8 @@ window.LEVELS = [
         "init": 3,
         "color": "#c084fc"
       }
-    ]
+    ],
+    "sol": "LLDRDRDDLDDRRDDDRRRULULURRRRDDDDRDDDDDRUUUURRRDDRRRDDDLLLDDDLDRDRRRULLLUURUURRD"
   },
   {
     "id": 125,
@@ -102594,7 +102713,8 @@ window.LEVELS = [
         "init": 1,
         "color": "#c084fc"
       }
-    ]
+    ],
+    "sol": "LULLLUURDRDRUUULULLLULDRDRDRRUUURRDRDDDDDDDDLLLDDDDRRRURRURRRDDRUUUUUUUULLLLL"
   },
   {
     "id": 126,
@@ -103593,7 +103713,8 @@ window.LEVELS = [
         "init": 0,
         "color": "#c084fc"
       }
-    ]
+    ],
+    "sol": "LLULLDLUUULUULDDDRUUURRRRRRDDDDDRUURRRRDDLLLLLLUULLUUULUURURRRRRR"
   },
   {
     "id": 127,
@@ -104691,7 +104812,8 @@ window.LEVELS = [
         "init": 3,
         "color": "#c084fc"
       }
-    ]
+    ],
+    "sol": "ULLDRDRRDDLLUURULDDLDRRRRDRDDDDRDDRRURUURULLDLLLDDRDRRRUURRRDDURURRURRULLDDDLUUULDDLDRDRRR"
   },
   {
     "id": 128,
@@ -105753,7 +105875,8 @@ window.LEVELS = [
         "init": 2,
         "color": "#c084fc"
       }
-    ]
+    ],
+    "sol": "LULLLDLDDDLLDDDDRRUULLLUURRUUURRDDRRRRUUURDDRRUURDDDDRDRRDRURRRRRDDDDLLDLLLLLUUUUURRRRRRRDDDDDDLDRDDDRDDLLL"
   },
   {
     "id": 129,
@@ -106795,7 +106918,8 @@ window.LEVELS = [
         "init": 2,
         "color": "#c084fc"
       }
-    ]
+    ],
+    "sol": "ULULLUURDRDRUUUULLLLULDDDDRDRRRUUUUURRDRDDDDDLDRRRDLDDDDLURRURURUULDLLULUUULL"
   },
   {
     "id": 130,
@@ -107878,7 +108002,8 @@ window.LEVELS = [
         "init": 3,
         "color": "#c084fc"
       }
-    ]
+    ],
+    "sol": "LUUUUURURRDDDRRULLLLLDRDDUUULLLDRDRDLLLULUUULUDRURRRDLLDDDRDRRRRRULLD"
   },
   {
     "id": 131,
@@ -108416,7 +108541,7 @@ window.LEVELS = [
         "x1": 7,
         "y1": 5,
         "z1": 4,
-        "x2": 1,
+        "x2": 4,
         "y2": 3,
         "z2": 1
       }
@@ -108934,7 +109059,8 @@ window.LEVELS = [
         "init": 3,
         "color": "#c084fc"
       }
-    ]
+    ],
+    "sol": "UDRDRRDDLLULDRRRRDRDRRRRRRDDDRUUULLLLLLLDRDLDDDRRRRRRRDLDDRRDRUUUURRRUUULLLDDDRRDDRRUULLLLLLLL"
   },
   {
     "id": 132,
@@ -109994,7 +110120,8 @@ window.LEVELS = [
         "init": 3,
         "color": "#c084fc"
       }
-    ]
+    ],
+    "sol": "URRDRDLLDRRDRRUUUUURRRDDLLLLLLLRDDRDDRURUULLDDDLLUURURRURDDDDRDRDDDRRURUURRDDRURDDDDLLDDLLLLLDDDRRRRUUUULURRRRD"
   },
   {
     "id": 133,
@@ -111012,7 +111139,8 @@ window.LEVELS = [
         "init": 3,
         "color": "#c084fc"
       }
-    ]
+    ],
+    "sol": "UULULLUURRDRULLLLULUDRDDRUUULDLDRRUURRRDDDDDRRRRURURRURUULUUULLDDDLLLDRRRDRRUURDDDDDLLLLL"
   },
   {
     "id": 134,
@@ -112072,7 +112200,8 @@ window.LEVELS = [
         "init": 2,
         "color": "#c084fc"
       }
-    ]
+    ],
+    "sol": "UURRRRDLDLLDRDDRRUULUURRRRDRRDLULURURDUUULLLDRDRDLLLULUUUULDDDDDRRRUURURRRDDDD"
   },
   {
     "id": 135,
@@ -113089,7 +113218,8 @@ window.LEVELS = [
         8,
         8
       ]
-    ]
+    ],
+    "sol": "DDDLLLLLDDRDRRDLURULLDRRDLULLDLUUUURRRRDDLDLDDRURRRDRDLLULDLDRDLLDDDRRRRRRUULLDLLURURURDRUUUURDDDDDDDD"
   },
   {
     "id": 136,
@@ -114184,7 +114314,8 @@ window.LEVELS = [
         9,
         8
       ]
-    ]
+    ],
+    "sol": "LUUULLUURRDDRRRRRULLDDDLUUULURURRRDDLLLDLDDDDDDDDDRURDRRRURURUULLLDDLUULDDLUUUUURRDLDRRURDRRULURRDDDDDDLDRD"
   },
   {
     "id": 137,
@@ -115294,7 +115425,8 @@ window.LEVELS = [
         "init": 3,
         "color": "#c084fc"
       }
-    ]
+    ],
+    "sol": "UULDLLLULLLDRDRRDDDRUUURULLULLUUURDRDRDLLLURRRRULLLULLUDDRUURDDDRRURRDDDRDLLDLLLUUURDRDRRULLDDLLDLDDRRRRURRUUU"
   },
   {
     "id": 138,
@@ -116378,7 +116510,8 @@ window.LEVELS = [
         1,
         1
       ]
-    ]
+    ],
+    "sol": "DLLLLULDDDLDRRDDLLLLDRRUUURUULLLDDRURDRRUURRRUUULDLLULUURULURURDDDDRURULUURULLLLLLDRDLDRDLDDRDLLLURULURULURULULDLLU"
   },
   {
     "id": 139,
@@ -117506,7 +117639,8 @@ window.LEVELS = [
         "init": 0,
         "color": "#c084fc"
       }
-    ]
+    ],
+    "sol": "DDDLUUULLULURDRURRDDDRDDRDRRRRDDRRDDLDLLLLUURURRDDRDRRRLLLLDDRUURDRDRRRRRRRUU"
   },
   {
     "id": 140,
@@ -118648,7 +118782,8 @@ window.LEVELS = [
         "init": 3,
         "color": "#38bdf8"
       }
-    ]
+    ],
+    "sol": "DDDLURRRRULLURUUULULULDDDRRURRDDLDDDLUURDDDLDDDRRRULULURRRDRDDDRDRRRDRDLLLLDDDRRRRRRRD"
   },
   {
     "id": 141,
@@ -119908,7 +120043,8 @@ window.LEVELS = [
         "init": 2,
         "color": "#38bdf8"
       }
-    ]
+    ],
+    "sol": "DULLUURRULLLLULURRRDDLLLDDRDRRRRRRRLUURRLLLDDDRRDD"
   },
   {
     "id": 142,
@@ -121057,10 +121193,11 @@ window.LEVELS = [
         "x": 5,
         "y": 4,
         "z": 4,
-        "init": 1,
+        "init": 0,
         "color": "#38bdf8"
       }
-    ]
+    ],
+    "sol": "URDRRUULULLDLUUURULLULRRRRRRRDDDDLDRRRDRURRRDLDLDDLDLUULLLDLDLDRDD"
   },
   {
     "id": 143,
@@ -121131,7 +121268,7 @@ window.LEVELS = [
         "z": 1
       },
       {
-        "x": 2,
+        "x": 3,
         "y": 5,
         "z": 3
       },
@@ -122280,7 +122417,8 @@ window.LEVELS = [
         "init": 2,
         "color": "#38bdf8"
       }
-    ]
+    ],
+    "sol": "RDRDRDDLURRRDDRDDDDDRDRRRUUUUURRRDDDDDUUULLDDDDLLDRUUURRRDDLLRR"
   },
   {
     "id": 144,
@@ -123533,7 +123671,8 @@ window.LEVELS = [
         "init": 0,
         "color": "#38bdf8"
       }
-    ]
+    ],
+    "sol": "ULUURUUURDDDRRULUURRRDDDDRDDDDDDRRRRUUUURDRRDDDLLDDLDDDDRULLURRRRUL"
   },
   {
     "id": 145,
@@ -124823,7 +124962,8 @@ window.LEVELS = [
         "init": 2,
         "color": "#38bdf8"
       }
-    ]
+    ],
+    "sol": "LLLULUURDDRRUUULULLLULDDDDDRRRRRUUUULURRDRDDDDURDLLLLDDRURRDRDLLLUUULLU"
   },
   {
     "id": 146,
@@ -126042,7 +126182,8 @@ window.LEVELS = [
         "init": 1,
         "color": "#38bdf8"
       }
-    ]
+    ],
+    "sol": "ULLLDRRLULLDLUUURULLULDDDDDRRRRRUULURRRDDDRRRRRURUULLLDLLDLLLDDDRDDD"
   },
   {
     "id": 147,
@@ -127266,7 +127407,8 @@ window.LEVELS = [
         "init": 0,
         "color": "#38bdf8"
       }
-    ]
+    ],
+    "sol": "DDRDDLDRRRDRRDRRRRDLLULLDDRUURDDDDDRRRRRLDRDLLLLLLLLUUURUUULLURRRDDRDD"
   },
   {
     "id": 148,
@@ -128473,7 +128615,8 @@ window.LEVELS = [
         8,
         8
       ]
-    ]
+    ],
+    "sol": "LLLUURRURRULULLULLDDDRDRDDDDRRUUURRDRRURDDLDLDLUULULDDRDLDDDRUURDDRRRUULURRUUUURDDDDDLDDRDLLULL"
   },
   {
     "id": 149,
@@ -129670,7 +129813,8 @@ window.LEVELS = [
         1,
         1
       ]
-    ]
+    ],
+    "sol": "UULLUURRULLUURRDRRRDDLLLDLLLURRURUULDLDLUURURRUULLLDDLUULLDDRDLDRDRDLDLLURULUUUUURUUULULDDLDDRUUURR"
   },
   {
     "id": 150,
@@ -130945,7 +131089,8 @@ window.LEVELS = [
         "init": 3,
         "color": "#38bdf8"
       }
-    ]
+    ],
+    "sol": "DDLUUUULULLDDRRDRDRRDLLLLRLULULULLULURRRRDDLDLDLLDRRRRRRRRRDDRRRURURUULD"
   },
   {
     "id": 151,
@@ -132240,7 +132385,8 @@ window.LEVELS = [
         "init": 1,
         "color": "#38bdf8"
       }
-    ]
+    ],
+    "sol": "LDDDRRRULLLRUDRDDLDRRRDRRDRRDDDDDRUUUUURRRDRDDDDLDDDLLLDRRRRRURRUURULLLD"
   },
   {
     "id": 152,
@@ -133441,7 +133587,8 @@ window.LEVELS = [
         8,
         8
       ]
-    ]
+    ],
+    "sol": "LRRRDRDLDDRRURUULURRDDDDLDLLLLUUUULDDLDRDLDDRURRDRURDRURDDDDRDDLDDUUURRDDUUUUUUURRDRUL"
   },
   {
     "id": 153,
@@ -134734,7 +134881,8 @@ window.LEVELS = [
         "init": 1,
         "color": "#38bdf8"
       }
-    ]
+    ],
+    "sol": "LULLLUUURULULLUURRDRULLLLULUDDDRUUURRRDRURRDDDDDDDRDRUUULDUUUUUUULLDDDRULUR"
   },
   {
     "id": 154,
@@ -135948,7 +136096,8 @@ window.LEVELS = [
         1,
         1
       ]
-    ]
+    ],
+    "sol": "RRRRURRRRUULLDRRRDDDDLLLLDLLLLLUULURUULDLUULDDDDLLLLUURUUULURRDDDDDRUUUURRRRUULDLULDLULLLLDLLLLLDUURDDLRRRRRRU"
   },
   {
     "id": 155,
@@ -137255,7 +137404,8 @@ window.LEVELS = [
         "init": 2,
         "color": "#38bdf8"
       }
-    ]
+    ],
+    "sol": "RRDRDDRDDRRDDDDRRDDRUUULUURRRRRDDDDDDRRDDRUURRRUUULLLLDLDRRDRDDDDRDRUUULU"
   },
   {
     "id": 156,
@@ -137341,8 +137491,8 @@ window.LEVELS = [
         "z": 4
       },
       {
-        "x": 6,
-        "y": 5,
+        "x": 7,
+        "y": 4,
         "z": 4
       }
     ],
@@ -138535,7 +138685,8 @@ window.LEVELS = [
         "init": 3,
         "color": "#38bdf8"
       }
-    ]
+    ],
+    "sol": "LLLDLRDRDDRRUULURDDDDRDRRRRRRDRRDDDDRDRRDLDLUUULLLLLLLLDDRRDDDDDDRRRRRUUULLLDRRRRUUUUUU"
   },
   {
     "id": 157,
@@ -139899,7 +140050,8 @@ window.LEVELS = [
         "init": 2,
         "color": "#38bdf8"
       }
-    ]
+    ],
+    "sol": "DULLULUURRDRULLLLULURRRDLDLLDDRDRRRRRRUUURDRRRRDLLDLLLDDDDDLURURDRRUUULLL"
   },
   {
     "id": 158,
@@ -141269,7 +141421,8 @@ window.LEVELS = [
         "init": 3,
         "color": "#38bdf8"
       }
-    ]
+    ],
+    "sol": "RDDDDLLLLULUUUURRRRRDRRURRDLDDDDLUULULLDDRRURRUULLDDDLDLUUULUULRRRRDDDLLLLUUURRRRRRRDDDDDRRRDRRRURURUULDDLLDLLULLLLLDDDDDRUURU"
   },
   {
     "id": 159,
@@ -142652,7 +142805,8 @@ window.LEVELS = [
         "init": 2,
         "color": "#38bdf8"
       }
-    ]
+    ],
+    "sol": "UULLLRRRDDDLULLDDDRRRRDRDDDDDRRRUUUUURRRRDDDDDDLDDLLLLLUURRUULUULUUUDDDDDDDRDDRURR"
   },
   {
     "id": 160,
@@ -143998,7 +144152,8 @@ window.LEVELS = [
         9,
         8
       ]
-    ]
+    ],
+    "sol": "DDDRUURDRURRRRDRDLDLDLUURULLDLDRDDLULULLDRDLDDRURRDRURDRUURURDDDUURRRURRRRRUUUUDLDDDLLDDRDDRRDLLLUULLLLLD"
   },
   {
     "id": 161,
@@ -145043,7 +145198,8 @@ window.LEVELS = [
         "init": 1,
         "color": "#38bdf8"
       }
-    ]
+    ],
+    "sol": "LURULUUULLLULURDDDDRUURRRUUULLULLLDDDRUUURRRDLLLDDLDDDRRRRRRRLLUURRULRDDDDRULUUURRRRURRDDDDDD"
   },
   {
     "id": 162,
@@ -146166,7 +146322,8 @@ window.LEVELS = [
         "init": 3,
         "color": "#38bdf8"
       }
-    ]
+    ],
+    "sol": "RUULURUULULLUULULURRDRRDLLDDDLLLUULUUURRRDDLULURRRRRRDDDDDDRULLUUUURRUUUUURDRDLLDRRRR"
   },
   {
     "id": 163,
@@ -147232,7 +147389,8 @@ window.LEVELS = [
         "init": 2,
         "color": "#38bdf8"
       }
-    ]
+    ],
+    "sol": "DRRDDRDDDRRDRDRUULUULLLDDLDDDRRDRRRRRRDRURRRDLLLDDDDDRRRDDDRRDRRRRUUUULLULLLLLULLDDDDDRU"
   },
   {
     "id": 164,
@@ -148076,7 +148234,8 @@ window.LEVELS = [
         8,
         7
       ]
-    ]
+    ],
+    "sol": "UDRURRRRRDLLLDDLLDRRDRRRRLLUULULDDUUUURULDRRRRDRDDDRRUURDDD"
   },
   {
     "id": 165,
@@ -148724,7 +148883,7 @@ window.LEVELS = [
         "id": "b3_3"
       },
       {
-        "x": 6,
+        "x": 7,
         "y": 1,
         "z": 3,
         "id": "b3_4"
@@ -149224,7 +149383,8 @@ window.LEVELS = [
         "init": 2,
         "color": "#38bdf8"
       }
-    ]
+    ],
+    "sol": "LUULUUUULULDRRDDDLLDDLUULUUUURRRDDRURRRULLLDLULLDLDDDDDRRRRRRRUUURUURUULLLLLDDDDDDLLULUUUURDDRRDDDDRRULLLLLD"
   },
   {
     "id": 166,
@@ -150327,7 +150487,8 @@ window.LEVELS = [
         "init": 2,
         "color": "#38bdf8"
       }
-    ]
+    ],
+    "sol": "RRUUUUULLULUUULULDRRRRDDDLLDLLLUULUUUDDDDDRRULLDDRURRDRRRRRRUURULULLUUUURRRDLULULLULDDDDDDDDRRRR"
   },
   {
     "id": 167,
@@ -150368,7 +150529,7 @@ window.LEVELS = [
         "z": 1
       },
       {
-        "x": 9,
+        "x": 6,
         "y": 1,
         "z": 2
       },
@@ -150393,7 +150554,7 @@ window.LEVELS = [
         "z": 1
       },
       {
-        "x": 4,
+        "x": 3,
         "y": 6,
         "z": 3
       },
@@ -151445,7 +151606,8 @@ window.LEVELS = [
         "init": 3,
         "color": "#38bdf8"
       }
-    ]
+    ],
+    "sol": "UUUUDDDRDDLDRUUURRUURDDRDDDDRRRRRDLLLURRRDLLLULLDDDDDRDRRRRRRRDDLLLDDDRRULUULLLDDRRRRRULLULLLDDDDDR"
   },
   {
     "id": 168,
@@ -152433,7 +152595,8 @@ window.LEVELS = [
         1,
         8
       ]
-    ]
+    ],
+    "sol": "ULLDDDRRRDDLDLURUUUUUULLLDDLLDDRDRRUUUULLDRRDRRRDDDDDDDRRUULURRDDRURURRDLDLDRRDDDDLLLLLURRRRUULDLULDLULLDRDDLR"
   },
   {
     "id": 169,
@@ -153528,7 +153691,8 @@ window.LEVELS = [
         "init": 2,
         "color": "#38bdf8"
       }
-    ]
+    ],
+    "sol": "LLDDRRRDUULULLULULDDRDDRRRUURUUULLULLLRRRDDDLLLDDDRRURDRRRRDRUULULULLDLULLUUUULULU"
   },
   {
     "id": 170,
@@ -154531,7 +154695,8 @@ window.LEVELS = [
         1,
         1
       ]
-    ]
+    ],
+    "sol": "RRDDDDLLLUUULDDRDRRRRUUUUUURULLLLDLDDDLUURRDDDLLLLLULLDLLLLURRRURUURDDRURULURUULDLULDDLDLUUULDDDDRDLLUUUUULUURRRRDR"
   },
   {
     "id": 171,
@@ -155638,7 +155803,8 @@ window.LEVELS = [
         "init": 2,
         "color": "#38bdf8"
       }
-    ]
+    ],
+    "sol": "DDRDDRRRDRDLUUUULDDLLLDDDRRDRRRDDDDRURRDDDLLLUUURRRDLLLDDRRRRRRURDDRDDRRDLLDLLLLLLDDLURRRRDDDDDLUUUUULDRURRDDD"
   },
   {
     "id": 172,
@@ -156753,7 +156919,8 @@ window.LEVELS = [
         "init": 1,
         "color": "#38bdf8"
       }
-    ]
+    ],
+    "sol": "DRDRRDDRDRDLLULLUUURRURRRDDRDDDDDDDDDRRRRRUULURRRDDDRRRDDRDDDLURDDRRULURDRDLLLLLLUULLDDLUURRUULLUUUURRRRR"
   },
   {
     "id": 173,
@@ -157679,7 +157846,8 @@ window.LEVELS = [
         8,
         1
       ]
-    ]
+    ],
+    "sol": "ULLLLLLURULLLLLDDRRDRRRRRRRUUULLLDDDRRRDLLLLLDLLLLLLLUUUUUURDRURDRURRDLDRDLLLULDLDRDRRURDRURUUUURRU"
   },
   {
     "id": 174,
@@ -158343,7 +158511,7 @@ window.LEVELS = [
         "id": "b3_2"
       },
       {
-        "x": 3,
+        "x": 4,
         "y": 3,
         "z": 3,
         "id": "b3_3"
@@ -158849,7 +159017,8 @@ window.LEVELS = [
         "init": 1,
         "color": "#38bdf8"
       }
-    ]
+    ],
+    "sol": "DLUUULULULLDRRDDDRRUUULDLDDLLLULUUUDDRRRDDDDLLLURRRUURRDLDDRRRULDDRRDDRRRRUURDRULLDDLLLDDDLLDDRRRURRDRURRURRRRRDLLLLLLLLL"
   },
   {
     "id": 175,
@@ -158925,7 +159094,7 @@ window.LEVELS = [
         "z": 1
       },
       {
-        "x": 4,
+        "x": 3,
         "y": 6,
         "z": 3
       },
@@ -160107,7 +160276,8 @@ window.LEVELS = [
         "init": 2,
         "color": "#38bdf8"
       }
-    ]
+    ],
+    "sol": "RRRRRDDDDDRDLDRUUUUURRRDDRDDDDDDDDDRDRURRDRRUUUURDDDDDLDLDLUURURURDDDDRRURRDRDLDLUULLLUULLURUUUDRRRRRRDLURUUUULLLLDDDRRURDRUUURRU"
   },
   {
     "id": 176,
@@ -161279,7 +161449,8 @@ window.LEVELS = [
         1,
         8
       ]
-    ]
+    ],
+    "sol": "DDRURRRURUUUULLLLDRDDDDRRURRDDLLDRRUUURRDDDLDLULUDRURDRRURRDLDRRUURDDDLLLLLULLDLDRRRRRRRRDDDLLURULLDLDLULULLDRDLDDRRURURRRDDRRU"
   },
   {
     "id": 177,
@@ -162147,7 +162318,8 @@ window.LEVELS = [
         2,
         0
       ]
-    ]
+    ],
+    "sol": "DLDLLURUUUUUUULDDDLLDDDLLDLUURRRRRRUURLULLULULUURDRDRRDRUULURULLLULLDRRRDDRRRUUULDDLUULDLLU"
   },
   {
     "id": 178,
@@ -163209,7 +163381,8 @@ window.LEVELS = [
         1,
         1
       ]
-    ]
+    ],
+    "sol": "RUUULLLLDDDDDLLLULLDDRDRRRRRRUULRRUUUULULLLLDLULLURRUUUUULDDDDLUULDLLUURRURULLDLULLDRDDDDRRRDLLDLLULURULURULUUD"
   },
   {
     "id": 179,
@@ -164274,7 +164447,8 @@ window.LEVELS = [
         1,
         8
       ]
-    ]
+    ],
+    "sol": "RUURUURUULRRRRDLLLDLDRRRDDDDLDLLURRRRRUURRDLLLRDLDRDDDLDRRRRUULDLUURULURRDRDDRUURULLURRRDDDLDRDLLLDRRDLLLLLLLLDLDLLLUL"
   },
   {
     "id": 180,
@@ -165415,7 +165589,8 @@ window.LEVELS = [
         "init": 2,
         "color": "#38bdf8"
       }
-    ]
+    ],
+    "sol": "DDRDRRRRRDRDLUULLLLLDDDRRDRRRRDRDLDDRUUUULDDRURURRRRRDDDDDDLUURDRRRRUULUUURDLDDDDDDDRRDRDDLURRULLLLLLDLL"
   },
   {
     "id": 181,
@@ -166809,7 +166984,8 @@ window.LEVELS = [
         1,
         1
       ]
-    ]
+    ],
+    "sol": "ULUUURDLLDRDRDDDDDDLLUUUURDDDDRRRUUURRRRRDDDDRRUUUUUUUULDLDRDDDLUULDDLLUUULDLDRDLLUUUUURDRRRDRUULURRRRULLLLLDLULLD"
   },
   {
     "id": 182,
@@ -168110,7 +168286,8 @@ window.LEVELS = [
         1,
         2
       ]
-    ]
+    ],
+    "sol": "RUUUURRRUULUULULULLDRDRDDRDLLULDLUULUUULUUUUURRRRDLDLLLDLLURDDDRRRRDRRRRRDLLL"
   },
   {
     "id": 183,
@@ -169568,7 +169745,8 @@ window.LEVELS = [
         1,
         8
       ]
-    ]
+    ],
+    "sol": "DRRRUUUURRRDLDDRUUUULLLLLDDLUULLUURRRDRRDLLDDDDRRDRURDRDRDRUULURRDDDDLDDRDLLLURUULLDLDDLULURURURULLDLUULDDDDDDUUULLLDLDRDLLLURRUUU"
   },
   {
     "id": 184,
@@ -170954,7 +171132,8 @@ window.LEVELS = [
         9,
         8
       ]
-    ]
+    ],
+    "sol": "DRRRRDRRRDRRURRRRDRDDDDDLLURUUULULDLLLLDLDRRURRRRDLLLDRDLLLULDDRRRRRRRRDLLLLLUURDRRRDRRUUULUUUDLDLDDLLULLDDRRUURUUUU"
   },
   {
     "id": 185,
@@ -172435,7 +172614,8 @@ window.LEVELS = [
         "init": 3,
         "color": "#38bdf8"
       }
-    ]
+    ],
+    "sol": "RUUURURURRUULUULULLDLDRRRUULLULDDRDRRUULLLLUURDRDRRRUUULLULLLRRRRRRRDDDLLLLDDRDRRRLLLLLLURUUUULLLDDDRRDRRDLUUUUULDRDRDDDLDDR"
   },
   {
     "id": 186,
@@ -173772,7 +173952,8 @@ window.LEVELS = [
         1,
         1
       ]
-    ]
+    ],
+    "sol": "RDRRUULLLLDLLLLLLDDDRRRDRUULDDLLUULLURRRRURUUURUUUUULUUULLLLLLDDRURRDLDDLDRDRURUUUURDDDDRDDLULDLLLLLURULURULUUURRRDDDDLLLULUURRRRDDDLULUUL"
   },
   {
     "id": 187,
@@ -175146,7 +175327,8 @@ window.LEVELS = [
         9,
         8
       ]
-    ]
+    ],
+    "sol": "ULUURDLDRDLDRDLDDRURDRURDRRULURULULDLDLUURULURURRRRRDLLLDRDRRDDLDRDULUURURRRDDDDLLLULRDRRRUUUUULLDDLDDDLLUUUUUUUUULLDDDDDDDRDLL"
   },
   {
     "id": 188,
@@ -176620,7 +176802,8 @@ window.LEVELS = [
         9,
         8
       ]
-    ]
+    ],
+    "sol": "LLDLLUUUUURUUURRRDRDDDLDRRDDDDRUULLDDLLLLLUULULDDRDRURRRRUUDDRUURDRURRDLDRDLLLDRRDRDLLULDLUULDDDRRRRRRURULUUUURURDDLDDRDDDUURRRDDRRDLLDDDURULLURUULULLLLDLDDD"
   },
   {
     "id": 189,
@@ -178111,7 +178294,8 @@ window.LEVELS = [
         "init": 2,
         "color": "#38bdf8"
       }
-    ]
+    ],
+    "sol": "LULUULLLUULDRDDDRRRUURUUULLULLLDRRRDDLDDDLLUURRRRRUUURURDDDDDDLLDDDDRRDLDDDRDLDDDDRRRRRUURRUURURDDDDDLLLLUURDRUUUUU"
   },
   {
     "id": 190,
@@ -179523,7 +179707,8 @@ window.LEVELS = [
         9,
         1
       ]
-    ]
+    ],
+    "sol": "UUULUUURRDRRDLLLUURRRDRULLLLLUURRRRRRRDRDDDDLDLLLLUUULLLUURULURULLDLDRDDDLULDLLULDLUUURULUUURDRURDDLDDDRRULURURULURRRRLRDLUUURURRDRRDLLLLURURRRDRULLUURRRRRDDDDRDD"
   },
   {
     "id": 191,
@@ -180993,7 +181178,8 @@ window.LEVELS = [
         "init": 0,
         "color": "#38bdf8"
       }
-    ]
+    ],
+    "sol": "LDRDDRRRDRDLUUUULLLDDLDDDRRDRRRRDRRRRULLLDRRDRDDDDRRLLLLUULDDDLDDRRDDLDRDDRRUUUUULLUURDDRRRDRRRRUULLLD"
   },
   {
     "id": 192,
@@ -182423,7 +182609,8 @@ window.LEVELS = [
         9,
         8
       ]
-    ]
+    ],
+    "sol": "RDLULLDDDRRDDDDLLDRRRRRURRUUUULLDDRDDDDDDRRDLLLLLLULLUUUUUULRDRURRDRURRRDLDRDDDLUULULDLLULDLULDDRDLDDRURURURDRURDDLLLDRRRRRDDDRRRURRDRUULUUDLLDLLLLLDDDD"
   },
   {
     "id": 193,
@@ -182962,7 +183149,7 @@ window.LEVELS = [
         "x1": 7,
         "y1": 6,
         "z1": 4,
-        "x2": 4,
+        "x2": 3,
         "y2": 0,
         "z2": 1
       }
@@ -183883,7 +184070,8 @@ window.LEVELS = [
         "init": 2,
         "color": "#38bdf8"
       }
-    ]
+    ],
+    "sol": "DULUULLLUULDRDDDRUURRRUUULLULLLDDDDRURRRRUULURRRDDDDDDLLDLDDDRLUUUURRRRRRDLRRRRRRRRDRUULLUULDDLLLLLLULURRDLLDRRDRURRRRUUUUUUULLLD"
   },
   {
     "id": 194,
@@ -185353,7 +185541,8 @@ window.LEVELS = [
         1,
         1
       ]
-    ]
+    ],
+    "sol": "UUURDLLLLDRDDDDDLLUUUUURRDDDDLLLLLLDDLUUURURRRRRURRRRUUULULDLLUURURDRRULURULLLLDLULDDRDDDLDRRRRRDLLLLLLLUUURRULLURUULLLUUUURRRRURRURDLUUUUURDDDDLLLDLDDLLU"
   },
   {
     "id": 195,
@@ -186770,7 +186959,8 @@ window.LEVELS = [
         "init": 2,
         "color": "#38bdf8"
       }
-    ]
+    ],
+    "sol": "DRRDLDDDDDRDLLLLULLLLLLUURRRRUURUUUURRDDDDRRRURULLLDDRRDRUULULLDDRRDRDRUULULULLDDLDDDRRDRRRDDDDRRDDRRRUUUUUULLLLDLDDDDDRRRRRURRDDDLDLDRDRRURRRRUDLDLUULULDDLLUUUURU"
   },
   {
     "id": 196,
@@ -186877,7 +187067,7 @@ window.LEVELS = [
       },
       {
         "x": 3,
-        "y": 3,
+        "y": 2,
         "z": 4
       },
       {
@@ -188283,7 +188473,8 @@ window.LEVELS = [
         "init": 3,
         "color": "#38bdf8"
       }
-    ]
+    ],
+    "sol": "LLLRDRRDDRDRDLLULLURRUUURRRDDRDDDDDDRRURUURRRDDRDDDDULLLLLLLDLLULDDDDRRRRRDDRRRDRRDDDLDLLLLDRUUURURUUUULLDDRULURRRRRRRDRRD"
   },
   {
     "id": 197,
@@ -189783,7 +189974,8 @@ window.LEVELS = [
         9,
         1
       ]
-    ]
+    ],
+    "sol": "DDDLURRRRURUUUULURRDRRDRUULUULLLLLLLDDRRRRRRRRRDLDLLLLULLLLLLLLURRRRRRRRULLLLLLLLURRRRRRRRULLLLLLLLURRRRRRRRULLLLLLLLURRRRRRRRDRRRRUUUURUURURRDDDDDDD"
   },
   {
     "id": 198,
@@ -191032,7 +191224,8 @@ window.LEVELS = [
         1,
         2
       ]
-    ]
+    ],
+    "sol": "LULUULULULLDRDRDDRDLLULDLUULUUULULDRDDLDDLLLDDDRRURRUUULUULDLDLLLLLURUURDDDLDLDLLDRDRRRRR"
   },
   {
     "id": 199,
@@ -192304,7 +192497,8 @@ window.LEVELS = [
         7,
         8
       ]
-    ]
+    ],
+    "sol": "DLLULURDDDDDDRDRDDRRRRRUDLLLLLUULDLDRDRRRUUUUUUUURULDDRURRRDDRDDLULULLLDRDLDRRDRRRUURDDDL"
   },
   {
     "id": 200,
@@ -192515,11 +192709,6 @@ window.LEVELS = [
         "x": 3,
         "y": 2,
         "allZ": true
-      },
-      {
-        "x": 10,
-        "y": 2,
-        "z": 1
       },
       {
         "x": 6,
@@ -193794,7 +193983,8 @@ window.LEVELS = [
         "init": 0,
         "color": "#38bdf8"
       }
-    ]
+    ],
+    "sol": "LRRDRDDDRDRULLLLUUURRURRRDDRDDDRRDRRDDRUULULLLLDDDDDDRRRRRRRUUULDDLLLULLDDLDDLULULUUURRRDLRUUURUURULULLDLDDRRDRRUUURRRULDRURRDDDDDDDDLLLLLUUUUULURRRRRRDD"
   },
   {
     "id": 201,
@@ -194834,7 +195024,8 @@ window.LEVELS = [
         "init": 0,
         "color": "#38bdf8"
       }
-    ]
+    ],
+    "sol": "ULUUULLLUULDRDDDRUURRUUULLULLRRRRRRRDDDDDLUUURDDDLUURDDLUURDDLUURDDLDLLLLLLUUUUUURRRDRURRRDDDDDDDDLLDDLULLLLULUURRRDDRRRDDRDLLLLUUULLLDRRRRRRUUUL"
   },
   {
     "id": 202,
@@ -195349,7 +195540,7 @@ window.LEVELS = [
     "doors": [],
     "blocks": [
       {
-        "x": 3,
+        "x": 4,
         "y": 2,
         "z": 3,
         "id": "b3_1"
@@ -195888,7 +196079,8 @@ window.LEVELS = [
         "init": 3,
         "color": "#38bdf8"
       }
-    ]
+    ],
+    "sol": "ULUUULULULLDRURDRRDDDLLLLLULUUUDDDDDDRUUURRUUULLLDDRDRDRRRRRDDURRRDRRRURRULLLDDLLDDRRUUUURDRURDDDLLULUUR"
   },
   {
     "id": 203,
@@ -196974,7 +197166,8 @@ window.LEVELS = [
         8,
         7
       ]
-    ]
+    ],
+    "sol": "UUULDDDDDDLLLLDRRDRRURRDDLLDLULDDDDRURDRUUURDDDRUUURULUURDRDDDDLDRDDDRRLLLULUUUURDRRDDLDDLULU"
   },
   {
     "id": 204,
@@ -197524,7 +197717,7 @@ window.LEVELS = [
         "id": "b3_3"
       },
       {
-        "x": 7,
+        "x": 6,
         "y": 2,
         "z": 3,
         "id": "b3_4"
@@ -198300,7 +198493,8 @@ window.LEVELS = [
         "init": 0,
         "color": "#38bdf8"
       }
-    ]
+    ],
+    "sol": "UDRDDDRURRDLDRRULULUURURRDDRDDDRRRRDDLDLLLUUURDDDRRURRRRDDDDDDLLLUUURUULLDDDDDLDRRRRRULLLDDLLLRRUUUUU"
   },
   {
     "id": 205,
@@ -198377,7 +198571,7 @@ window.LEVELS = [
       },
       {
         "x": 2,
-        "y": 2,
+        "y": 3,
         "z": 3
       },
       {
@@ -199343,7 +199537,8 @@ window.LEVELS = [
         "init": 2,
         "color": "#38bdf8"
       }
-    ]
+    ],
+    "sol": "RRRRRRRDLULLUUULDDDRUULLURRDRRUURULLULLLDDDDDDRRURURDDLLURURRURRDDDRRDRRRDDDDDDDLLLULDLLLLUURDRRRDLUULURUURRUURRRULLLL"
   },
   {
     "id": 206,
@@ -199825,7 +200020,7 @@ window.LEVELS = [
         "x1": 7,
         "y1": 6,
         "z1": 4,
-        "x2": 9,
+        "x2": 8,
         "y2": 0,
         "z2": 1
       }
@@ -200419,7 +200614,8 @@ window.LEVELS = [
         "init": 0,
         "color": "#38bdf8"
       }
-    ]
+    ],
+    "sol": "RLLLLULLULURDDRRRRRUUULLLLULLDRRDDLLURURDDDDDRRRRRLLDRRRDDDDDDLDLLLLULLLLURUUUUULDRURRDRRRURRR"
   },
   {
     "id": 207,
@@ -201312,7 +201508,8 @@ window.LEVELS = [
         8,
         7
       ]
-    ]
+    ],
+    "sol": "DLLLLDRRUULLLDDDDDLURRURRRDDDRRUUUUUUULRRRRRDRURDDDDDLLURULULDDLULDLUURULLDDDDDRRURDRRRRDDDDD"
   },
   {
     "id": 208,
@@ -202597,7 +202794,8 @@ window.LEVELS = [
         "init": 1,
         "color": "#38bdf8"
       }
-    ]
+    ],
+    "sol": "LDLDDDDDRDDDRRRRDLLUUUURRURDDRDDDDDRRRDLLLUUURDDDLUUURDDDLUUURRRRRRRDDDDLULLUUULLLDLDRDRDDDRRRRRLRRRDRRDDLDDLLLDLUUULLURRRRRRRUUUL"
   },
   {
     "id": 209,
@@ -202638,8 +202836,8 @@ window.LEVELS = [
         "z": 1
       },
       {
-        "x": 9,
-        "y": 7,
+        "x": 8,
+        "y": 6,
         "z": 2
       },
       {
@@ -202852,11 +203050,6 @@ window.LEVELS = [
       {
         "x": 5,
         "y": 3,
-        "z": 3
-      },
-      {
-        "x": 5,
-        "y": 2,
         "z": 3
       },
       {
@@ -203683,7 +203876,8 @@ window.LEVELS = [
         "init": 3,
         "color": "#38bdf8"
       }
-    ]
+    ],
+    "sol": "RRRDDDULULDRRRULUUUUUULLDRDDLLDDLUULUUUURDDRRDDDDLLULUURULUURRRDDDDRDDRRRDDLLDLDDRDRRRRRDRRRULLULULDDLLLDLLURUURURU"
   },
   {
     "id": 210,
@@ -204599,7 +204793,8 @@ window.LEVELS = [
         1,
         7
       ]
-    ]
+    ],
+    "sol": "ULLLLLDRURDDLUURDRRDDLDRRRUUUURDDDDDDDRRUUULLLLLLUULLLLLLUURDRRRRURUUUULDLULLLDRDRRRDLDLLULULULDDDDDRRDDRRDDD"
   },
   {
     "id": 211,
@@ -205923,7 +206118,8 @@ window.LEVELS = [
         "init": 1,
         "color": "#38bdf8"
       }
-    ]
+    ],
+    "sol": "RRURDRRRDDLDRURDDLUULLLDLDDRRDRRRRRRRRRDDLULLULLLDDDDDDRRRRRRRLDRRRRRDDDLDLUULLLLLUULDDDLUUURDDRDDDLLD"
   },
   {
     "id": 212,
@@ -207077,7 +207273,8 @@ window.LEVELS = [
         "init": 3,
         "color": "#38bdf8"
       }
-    ]
+    ],
+    "sol": "LDRRRRRRDRDLUULLLDDLLDRRRDRRRRRRDRDRDDLDDLLLURRRDRRRURULLLULULLDDDDLLDDDRRDRRUUUULDDDLLD"
   },
   {
     "id": 213,
@@ -208194,7 +208391,8 @@ window.LEVELS = [
         "init": 1,
         "color": "#38bdf8"
       }
-    ]
+    ],
+    "sol": "DDRUUULURDDLLUUUURRDDLLDDRRULLDRRDDRDULUULLULULDDRRRRDDLLLUURRRUUULLULLDDDRRRULURURRRDRDDDDLDRDRRRRRUUURDDDDDDDDRRRDLLLUUUUU"
   },
   {
     "id": 214,
@@ -209201,7 +209399,8 @@ window.LEVELS = [
         1,
         1
       ]
-    ]
+    ],
+    "sol": "LULUUULDLDDRDLLULDLUUULUUUULDLDDRRRRRUUULLULLLLLDDLDDRRRRRRRRULDLL"
   },
   {
     "id": 215,
@@ -210153,7 +210352,8 @@ window.LEVELS = [
         8,
         7
       ]
-    ]
+    ],
+    "sol": "RRRRRRRLLUUUUUULDRRRDDLLUULLURRDDDDDDRRRRUDRURDRURDRURRDLDRDLDRDLLUUULLDRDDLULULLDDRDRRRRRRLLUU"
   },
   {
     "id": 216,
@@ -210249,7 +210449,7 @@ window.LEVELS = [
         "z": 3
       },
       {
-        "x": 6,
+        "x": 5,
         "y": 6,
         "z": 3
       },
@@ -211538,7 +211738,8 @@ window.LEVELS = [
         "init": 0,
         "color": "#38bdf8"
       }
-    ]
+    ],
+    "sol": "LLLLUULRDDDDRRDRUULUURRURDDRDDDDDRDRRUUURRRDDRDLLLLLLUUULDDDDRURRRRRRDDDUURUUULUULLLLLDDRRRRRRUULLDDLDDDDDLDRRRRDDDDRRDDRRDD"
   },
   {
     "id": 217,
@@ -211629,7 +211830,7 @@ window.LEVELS = [
         "z": 1
       },
       {
-        "x": 5,
+        "x": 6,
         "y": 1,
         "z": 3
       },
@@ -212918,7 +213119,8 @@ window.LEVELS = [
         "init": 1,
         "color": "#38bdf8"
       }
-    ]
+    ],
+    "sol": "RDDDDUUUULUURDDLDLLDDLUULUUUUDDDDDDRRRUUUULUURRRRRDDDDDDRRUUULURDRULRRDDDDLDDLLLLUURRRDDRRULUURUUUUULDDLLLDLDDD"
   },
   {
     "id": 218,
@@ -214250,7 +214452,8 @@ window.LEVELS = [
         "init": 1,
         "color": "#38bdf8"
       }
-    ]
+    ],
+    "sol": "LURRRDLLUUUULLULLDRDRDDLLLUULUURDLDDRDRUUURRURRDRDDDDDUUULDDDDRRRURDRRRDDDDLLURULURU"
   },
   {
     "id": 219,
@@ -215595,7 +215798,8 @@ window.LEVELS = [
         "init": 2,
         "color": "#38bdf8"
       }
-    ]
+    ],
+    "sol": "DDDDDDDDRRDRULLLUUUUURRRRDDDRDDDRDLDDDDDRRRRRUUURRDDDDDDRRDRDLLUURUULLDDRDRDRUUULLLLUUULLLLD"
   },
   {
     "id": 220,
@@ -215687,7 +215891,7 @@ window.LEVELS = [
       },
       {
         "x": 7,
-        "y": 3,
+        "y": 2,
         "z": 3
       },
       {
@@ -216978,7 +217182,8 @@ window.LEVELS = [
         "init": 0,
         "color": "#38bdf8"
       }
-    ]
+    ],
+    "sol": "URRRRRRDLLLDDDLLURRDRRDRRRRRRDLDLDLLDDDRRRRRRRLLLLLLUUUUUURRRDRRRRRRDDDRULLDRDLDLLLLLLDDLULUUUUUUURRRRRRDRDLDL"
   },
   {
     "id": 221,
@@ -217810,7 +218015,8 @@ window.LEVELS = [
         1,
         1
       ]
-    ]
+    ],
+    "sol": "LLLULDLLDDDRDRRUUUURRUUULLDDDDRDDLULUULUULUURUUULLDDDDDDLLLLLUUUUURDDRDLDRRURULURUULDLULLU"
   },
   {
     "id": 222,
@@ -218675,7 +218881,8 @@ window.LEVELS = [
         8,
         1
       ]
-    ]
+    ],
+    "sol": "RRRRRUURUUUULLLDDDLDLLLLUURRDLDLLUURRRDRRRDRRRDUUUUULDDDDLDLLLLLURURDRRURULLLULDLUURURDRDRRULURRRD"
   },
   {
     "id": 223,
@@ -219577,7 +219784,8 @@ window.LEVELS = [
         8,
         7
       ]
-    ]
+    ],
+    "sol": "LLDLDDLRURRDDDDDDDDLLLLLUUUUULUUURRRRRDDLLLDDDRDLDDDDDRURDRURUUULDDLULURURURDRRURDDLDLDDDRUURDDD"
   },
   {
     "id": 224,
@@ -220650,7 +220858,8 @@ window.LEVELS = [
         8,
         7
       ]
-    ]
+    ],
+    "sol": "RDRRRRRRDDDRURDDLURUUUULUURLLLLLDLLLDDRRRRRDRRRRRRDRDDLULULDLULDLULDDDDDRRRRULLLURURDRURDRDRDURRRURRRRRLLLLLLDLLDDDDDLDRRRRRRRRUURLULULLLLLL"
   },
   {
     "id": 225,
@@ -221750,7 +221959,8 @@ window.LEVELS = [
         "init": 0,
         "color": "#38bdf8"
       }
-    ]
+    ],
+    "sol": "RRUULULLULULDDRDDRUURRRUUULLULLLRRRRRDLDDDRDDLLLLUULUUUURRRRDDDDRDDLLLLULUUURDDDDRRRRRRRRRRRRRRDDDDLRLUUUUUURDRRDDDDDRRULLDLLRUUUUUULDDD"
   },
   {
     "id": 226,
@@ -222690,7 +222900,8 @@ window.LEVELS = [
         8,
         1
       ]
-    ]
+    ],
+    "sol": "DDLULLDLULDLULURRRRRRRULLLLLLLUUURRRRDLLLDRRRRURDRUULLDRDDLLDLLLUURRRRDRUULLLUURRURD"
   },
   {
     "id": 227,
@@ -223840,7 +224051,8 @@ window.LEVELS = [
         8,
         7
       ]
-    ]
+    ],
+    "sol": "UUUUURUDDDRURUURRRRRDRRURRRDLLDRDRDLLULULDDLULUULDDDRDLDRRRRURDRURDUULDDLDDDLDRRUUURULUURUULDDLLLLLDLLLDDDRRRRRRRRRU"
   },
   {
     "id": 228,
@@ -224723,7 +224935,8 @@ window.LEVELS = [
         8,
         7
       ]
-    ]
+    ],
+    "sol": "LDRRRRRDDRDDDDDLLLULLULUUUULLURRRRRDDDDLLDLLLUURRRRRRRDDDDLLDLUURURULLDLULDLULDDRDLDDRURURDDRRRRRULLLUUUULURRDRRDRDDDLLDDD"
   },
   {
     "id": 229,
@@ -225952,7 +226165,8 @@ window.LEVELS = [
         "init": 2,
         "color": "#38bdf8"
       }
-    ]
+    ],
+    "sol": "LULUULLULULDDRDDRRRUURUUULLULLLDDDDDDRRRRULLLDRRRUULUURRRRDDDDRDRRRRURRDDDDLDLRDDDRUUUUUUULLLLULDDRRDDDRLLULUUURDLLLDLUUR"
   },
   {
     "id": 230,
@@ -227332,7 +227546,8 @@ window.LEVELS = [
         "init": 3,
         "color": "#f59e0b"
       }
-    ]
+    ],
+    "sol": "LLULLUUULLURDRRRDDDLLDLLLUULUUURRRRRRRDDDDLLLDLLLDRRRRRRRRDRRRUULDLLDDLULUUUULDDDDDRRRURDLLLU"
   },
   {
     "id": 231,
@@ -228300,7 +228515,8 @@ window.LEVELS = [
         8,
         1
       ]
-    ]
+    ],
+    "sol": "RDDDDRDLDRRUUUULURRURDDLDDDDRRULUURDRDRUULULUURDRURRRRRRDLLURRDDDDDDRULDDLDLLLULLLUUURUULLURRRDD"
   },
   {
     "id": 232,
@@ -229452,7 +229668,8 @@ window.LEVELS = [
         "init": 3,
         "color": "#f59e0b"
       }
-    ]
+    ],
+    "sol": "URDRRDDDRRDLULLLURRUUURRRDDRDDDRRRRRRRDDDLLLLDLDDRRRRRRUULLDDLURRRUUULUUUUULDDLLDLUUURRRRDRRRRR"
   },
   {
     "id": 233,
@@ -230434,7 +230651,8 @@ window.LEVELS = [
         1,
         1
       ]
-    ]
+    ],
+    "sol": "LUUUULDDRURUUUUULRURDDDLLLDDDUUUUUULLLLLDRRDRURDDLLLULDDRDRURDRDLLLLLULUUURUULRRDRRRRDDDRUURUUUUULRRDDLDDDLDDLLLLULLLUUUU"
   },
   {
     "id": 234,
@@ -231356,7 +231574,8 @@ window.LEVELS = [
         1,
         1
       ]
-    ]
+    ],
+    "sol": "LUURUULULURRDLLLLURRRRDLLLLDDLLLDDDLURRRDDDRRRRUUUUUULDLLLLULDLUURULUURDRDRURDDDRURURUUULDDLULULDLULLD"
   },
   {
     "id": 235,
@@ -232297,7 +232516,8 @@ window.LEVELS = [
         8,
         7
       ]
-    ]
+    ],
+    "sol": "LDRRDDRRRULULUURRDDDLLDLLLLLLUURRRRRURRRRRRRDDDDDLULUUULDDDLLULURRULLLDDDRDLDRRURRRDRRR"
   },
   {
     "id": 236,
@@ -233193,7 +233413,8 @@ window.LEVELS = [
         8,
         6
       ]
-    ]
+    ],
+    "sol": "DRDDDDRRDRRULULUULURRDRURDDRDDDURRRDLURRRDDRRDDLLLDLULURRULLDLLUUULLDDR"
   },
   {
     "id": 237,
@@ -234214,7 +234435,8 @@ window.LEVELS = [
         2,
         0
       ]
-    ]
+    ],
+    "sol": "ULURUUUUULDDDLLDDLUULUUUULDLLDDDDDLLDRRULDRRRDRRRRUUUUDDRDDLLLLLUUUUUURU"
   },
   {
     "id": 238,
@@ -235175,7 +235397,8 @@ window.LEVELS = [
         1,
         1
       ]
-    ]
+    ],
+    "sol": "DDDDDRURUUUURDDRDDDLUULLLURRRRURDDDRUUUUULLLLDDDDDDULDLLLLLLURURDRUULLLURURRDRDDDRURULURRULULDLULLLLR"
   },
   {
     "id": 239,
@@ -236079,7 +236302,8 @@ window.LEVELS = [
         7,
         7
       ]
-    ]
+    ],
+    "sol": "DRDRRRDLDLLULDDRDLDRRDRRRLDDRRRRULUUURDDRRRULLLLLDLDDDDLDRDRRR"
   },
   {
     "id": 240,
@@ -237092,7 +237316,8 @@ window.LEVELS = [
         8,
         7
       ]
-    ]
+    ],
+    "sol": "URULULDDDLDDDLLLLDDLUUUUURDDDDRRULULUURRRDLLRDLDRDLDDDRRULURRDDRRRULURULLLUUURDDRRULURRDDDDDDR"
   },
   {
     "id": 241,
@@ -238333,7 +238558,8 @@ window.LEVELS = [
         "init": 3,
         "color": "#f59e0b"
       }
-    ]
+    ],
+    "sol": "RDDDDLLLLLURRULLDDRULLLLDLUUURRRRRULULLUUURRDDDDRRRLLUUUULUURURRDDDDDDDLLUULLURUUULLLUDDDRRURURRURDDDLLDLDLDRRRRRRRRRUURUUURURRR"
   },
   {
     "id": 242,
@@ -239602,7 +239828,8 @@ window.LEVELS = [
         "init": 0,
         "color": "#f59e0b"
       }
-    ]
+    ],
+    "sol": "RLLLLLLULUURDRRRRUULLDLLUUULRRDRRRULLLLDDDDDDRRRRRRRURURRRUUULDRRUUUUUUUULLDDDDDLLDDDLLLLLURUUR"
   },
   {
     "id": 243,
@@ -240785,7 +241012,8 @@ window.LEVELS = [
         8,
         7
       ]
-    ]
+    ],
+    "sol": "URRRDRDRRRRULDLLLLUUUUURULDDDDLLLDDDDRDLDRDLDRRRUULURURULLURRRDDRUURDDDDLULLDRDLDRRRRRUUUUUUURDDDRDDRRDRUULLLLURRRRDLLLDRRULLLLUULL"
   },
   {
     "id": 244,
@@ -242200,7 +242428,8 @@ window.LEVELS = [
         "init": 1,
         "color": "#f59e0b"
       }
-    ]
+    ],
+    "sol": "URRRDDDDDLLLLDLLLLLUUUUUURRUURRDLDDDRDDRRUUUUURDDRDDRRRRDRRURUULLLLLLLDDRRDDRURRRDDDRDDRRRULLURRRRRDDDDRRDLDRD"
   },
   {
     "id": 245,
@@ -243768,7 +243997,8 @@ window.LEVELS = [
         "init": 3,
         "color": "#f59e0b"
       }
-    ]
+    ],
+    "sol": "RDLLLLULLUUUUURRRURRRDRDLDDDDLLLLUUUULUURURRDDDDDDDLLUULLURUUULLLURRDDLDLUUURRDDDLLUURURDRURRDLDDRDDDRRRULULLURDLURRRRRUUURRRRRDLLLDRDDDRR"
   },
   {
     "id": 246,
@@ -245285,7 +245515,8 @@ window.LEVELS = [
         "init": 3,
         "color": "#f59e0b"
       }
-    ]
+    ],
+    "sol": "UUULLUULDLDLULUUULRDDDLDDRDRRURUULLULDLDDRDRRRRRRRRDRURUUDLLLLLLUDRRDLLLLDLUUURRRRUUULLUUURDRRRR"
   },
   {
     "id": 247,
@@ -246602,7 +246833,8 @@ window.LEVELS = [
         "init": 0,
         "color": "#f59e0b"
       }
-    ]
+    ],
+    "sol": "LDDDDDDRDRRULUUUURRDDLDDRRRDRRRDDDLLLDDRDRRRRUUURRRDDDLULLLLLLDRRRRRUULLUUURRRDRDRDLLDRRDLLLLUULUULLULLDD"
   },
   {
     "id": 248,
@@ -247113,8 +247345,8 @@ window.LEVELS = [
         "x1": 8,
         "y1": 6,
         "z1": 4,
-        "x2": 9,
-        "y2": 2,
+        "x2": 0,
+        "y2": 3,
         "z2": 1
       }
     ],
@@ -248068,7 +248300,8 @@ window.LEVELS = [
         "init": 1,
         "color": "#f59e0b"
       }
-    ]
+    ],
+    "sol": "RDLDDDRULURRUURUUDDRRDDRURURDDRDDRDDDDRUUULDDDDRDRRURDRRRRRDDDDRURUUUUULDDDLDRRRRULLLDDDDRRRRRRUURUUUUU"
   },
   {
     "id": 249,
@@ -249401,7 +249634,8 @@ window.LEVELS = [
         "init": 1,
         "color": "#f59e0b"
       }
-    ]
+    ],
+    "sol": "LLLUUUULLDDRUUUULLLUDDRRRRURULLDDRURULLLLLDDDRRRRUURRDDRDRDDLUUUURRRDDLLLDLLDRULULLLLURRRDDDDDLLLUULDDRRUUUU"
   },
   {
     "id": 250,
@@ -249986,7 +250220,7 @@ window.LEVELS = [
         "y1": 6,
         "z1": 4,
         "x2": 3,
-        "y2": 6,
+        "y2": 7,
         "z2": 1
       }
     ],
@@ -250634,7 +250868,7 @@ window.LEVELS = [
         "x": 1,
         "y": 1,
         "z": 4,
-        "init": 2,
+        "init": 3,
         "color": "#38bdf8"
       },
       {
@@ -250650,7 +250884,7 @@ window.LEVELS = [
         "x": 1,
         "y": 4,
         "z": 4,
-        "init": 2,
+        "init": 0,
         "color": "#c084fc"
       },
       {
@@ -250669,7 +250903,8 @@ window.LEVELS = [
         "init": 0,
         "color": "#f59e0b"
       }
-    ]
+    ],
+    "sol": "DUULLUULDLDLLUUUULRRRDDDDDDLLLURRRDRRRRRDLLUUURUUULLUURRRRDRRDRRDLLDDDDDDRRRRRRDDDLURDLLLDDLLLU"
   },
   {
     "id": 251,
@@ -252204,7 +252439,8 @@ window.LEVELS = [
         "init": 0,
         "color": "#f59e0b"
       }
-    ]
+    ],
+    "sol": "DRRDDRRDDLLDRRDRRDDRURRRRRRRDDDDDLLLDLLLUUULLUURURRRDDRDDDDRRRRRRRDRRRRRRDLLLLLURDRRRRUUUUUULUUULDDLDDLLLLDLDLLDD"
   },
   {
     "id": 252,
@@ -252295,7 +252531,7 @@ window.LEVELS = [
         "z": 4
       },
       {
-        "x": 5,
+        "x": 6,
         "y": 3,
         "z": 4
       },
@@ -253703,7 +253939,8 @@ window.LEVELS = [
         "init": 1,
         "color": "#f59e0b"
       }
-    ]
+    ],
+    "sol": "DRRRRRRDDDDLLLLURRURRDDDDRRRRRRDDDDLLDDRRUUURRRDDDULURRDDDDLDDDRUUDLDLLLDDRRRRUUUUDDDRRUULLLURRULLDDDDDLLLLLLLURRRRURRRRUUUU"
   },
   {
     "id": 253,
@@ -254308,7 +254545,7 @@ window.LEVELS = [
         "y1": 6,
         "z1": 4,
         "x2": 10,
-        "y2": 0,
+        "y2": 3,
         "z2": 1
       }
     ],
@@ -254975,7 +255212,8 @@ window.LEVELS = [
         "init": 2,
         "color": "#f59e0b"
       }
-    ]
+    ],
+    "sol": "ULLUUUULDDLUUUULLUDDRRRUURDDLUURRRRRDDDDLDDRLLLLDLDDLDRRUURDDRDLLLLUUUULLLLUUUUDDDDDDDRRRURRUUUUURRRUUUL"
   },
   {
     "id": 254,
@@ -256433,7 +256671,8 @@ window.LEVELS = [
         "init": 3,
         "color": "#f59e0b"
       }
-    ]
+    ],
+    "sol": "RRRRRRRURDDLDDRDDDDLLLLUUURURULLLULULLLDDRUULLLUULLDDLDLUURURRRRDLDLLLUUUULRRDDDDRUURUURRRRDDDDDDLLUUURURRRULLLUUURRRDLLLLLUUUUDRRDRRRDDRRU"
   },
   {
     "id": 255,
@@ -257999,7 +258238,8 @@ window.LEVELS = [
         "init": 0,
         "color": "#f59e0b"
       }
-    ]
+    ],
+    "sol": "ULLLRRDDDDRRUULDDRDDRRDRDDLDDDDRRRUURURDRRRDDDLDDLLURRDDRRRRUULUULLLULLLLLUUURRRRDDDRRDDDRUUUULUURRRRDDL"
   },
   {
     "id": 256,
@@ -259465,7 +259705,8 @@ window.LEVELS = [
         "init": 3,
         "color": "#f59e0b"
       }
-    ]
+    ],
+    "sol": "DLLLUUULLLDRDLLULLLLLURRDDRRRRRUUUUURUUURDDDDDDLLLLDDRRDDRUURRDRDDDRDDDDDRDRRRRUUUUUULLLLDDRDDDDRRURDRRRD"
   },
   {
     "id": 257,
@@ -260987,7 +261228,8 @@ window.LEVELS = [
         "init": 3,
         "color": "#f59e0b"
       }
-    ]
+    ],
+    "sol": "DRRDDDDDDDDDDDRDRUUUDDLLLDLLLUUUUULUUURRDDDDDDDRRUURUURURULLUULLURRULULULLURDLDDRDRDDRRRUURUUUULLLLLDLDDRDRDDRRRRRRLLL"
   },
   {
     "id": 258,
@@ -261094,7 +261336,7 @@ window.LEVELS = [
       },
       {
         "x": 1,
-        "y": 2,
+        "y": 0,
         "z": 4
       },
       {
@@ -262432,7 +262674,7 @@ window.LEVELS = [
         "x": 6,
         "y": 2,
         "z": 4,
-        "init": 1,
+        "init": 2,
         "color": "#38bdf8"
       },
       {
@@ -262448,7 +262690,7 @@ window.LEVELS = [
         "x": 4,
         "y": 3,
         "z": 4,
-        "init": 2,
+        "init": 0,
         "color": "#c084fc"
       },
       {
@@ -262467,7 +262709,8 @@ window.LEVELS = [
         "init": 3,
         "color": "#f59e0b"
       }
-    ]
+    ],
+    "sol": "LDLLLLLLDDUULLLLURRULLLLUULRRRRRDDDDDRRRDLLDDRRDDRRRRDRUURURULLLDDLLLLDLDLDDDRUUUUUULURULLLDLLLLUU"
   },
   {
     "id": 259,
@@ -262563,7 +262806,7 @@ window.LEVELS = [
         "z": 3
       },
       {
-        "x": 6,
+        "x": 5,
         "y": 3,
         "z": 3
       },
@@ -264014,7 +264257,8 @@ window.LEVELS = [
         "init": 0,
         "color": "#f59e0b"
       }
-    ]
+    ],
+    "sol": "LDRRDDDDRDDLUUUURDDDRDRRDDRDLDDDDRRRUUURRUURULLLLLDLDDDDDRRRUURRRRDRDDDRRRDDDRRDLLDLLLLUULRRRRURRUURRRDDDDDLLDDRUUUURULLLDRRRDLDLDLLLDDRRDRRUUURUULD"
   },
   {
     "id": 260,
@@ -264111,7 +264355,7 @@ window.LEVELS = [
       },
       {
         "x": 3,
-        "y": 5,
+        "y": 4,
         "z": 3
       },
       {
@@ -264598,7 +264842,7 @@ window.LEVELS = [
         "y1": 6,
         "z1": 4,
         "x2": 0,
-        "y2": 2,
+        "y2": 3,
         "z2": 1
       }
     ],
@@ -265597,7 +265841,8 @@ window.LEVELS = [
         "init": 0,
         "color": "#f59e0b"
       }
-    ]
+    ],
+    "sol": "DDDDRRDRRURDRDDDRRRRRRRDLDLULDDDDLDRRRRRRDDDDDDRUUUULUUDRUULUURRULULULLRRRRDDDDLLURRULLLLDDDLLLLULUU"
   },
   {
     "id": 261,
@@ -266686,7 +266931,8 @@ window.LEVELS = [
         1,
         1
       ]
-    ]
+    ],
+    "sol": "URRDDRULURDLDLLLLLULUURUURRDLLUULDLLDDDRDDDLLLLLURURURDDRURUULLLLDLULLDDRDDLLUUUUUURRDRURDRURDRRULULLLLLLLR"
   },
   {
     "id": 262,
@@ -267695,7 +267941,8 @@ window.LEVELS = [
         1,
         1
       ]
-    ]
+    ],
+    "sol": "DRULLLUULUURUURURRUURURRRRDDRDLURRRRDDRDDDLLLLLLLURULURRDRURDRUULLLLUULLLULULULLLDLUURRUUULLDDLDLDRDDDR"
   },
   {
     "id": 263,
@@ -268799,7 +269046,8 @@ window.LEVELS = [
         1,
         8
       ]
-    ]
+    ],
+    "sol": "LDLDDRURDRURDDDLULLDLDRDRURDRRURURULLUURDRURDDDDLDDRDLLULDLULDLLULDDDDRRRDRRRRDDDLDLLDDDLLLLLLDRRRRRRRDLLLULLLUUULURUU"
   },
   {
     "id": 264,
@@ -269981,7 +270229,8 @@ window.LEVELS = [
         9,
         8
       ]
-    ]
+    ],
+    "sol": "ULLLLLDRRURRDRRRRDDDDRUUULULLLDDDDDRRRUUULLLULLUDDRUURDRURDRURRRDLLDRDRDDDLUULULDLUULDLDRDLLULDDRDRURRURRDLDRRRD"
   },
   {
     "id": 265,
@@ -270971,7 +271220,8 @@ window.LEVELS = [
         2,
         1
       ]
-    ]
+    ],
+    "sol": "LULURDDDDDDLLLLDDRLLLLLLULLLLDDDDRUUUURRDDDUUUUUUULDLULDDRDLDRDLLUUUULLULDLLLDRRRRU"
   },
   {
     "id": 266,
@@ -272311,7 +272561,8 @@ window.LEVELS = [
         "init": 3,
         "color": "#f59e0b"
       }
-    ]
+    ],
+    "sol": "UULLLLLLLULURRURRURDLDLLULUUULDDDDRURRRUUURRRRDDDLDRDDUURDDRDDDDLLLLDDDLLLLLLURRURRURRRRUUULUULULLLLL"
   },
   {
     "id": 267,
@@ -273314,7 +273565,8 @@ window.LEVELS = [
         8,
         8
       ]
-    ]
+    ],
+    "sol": "URRDDRRDDDLLDLLDRRRURRRDUUURDDRDDDDDRRRRRDRRUUUUULLULDLDRDDDDRRRUUUULLU"
   },
   {
     "id": 268,
@@ -273395,8 +273647,8 @@ window.LEVELS = [
         "z": 3
       },
       {
-        "x": 7,
-        "y": 0,
+        "x": 6,
+        "y": 6,
         "z": 4
       },
       {
@@ -274943,7 +275195,8 @@ window.LEVELS = [
         "init": 1,
         "color": "#f59e0b"
       }
-    ]
+    ],
+    "sol": "DDDRRDDRRUURRDDDDRDDDDDRRUURRRDDDRRRRRRRUURRRULLUULLUUULLLDLDRURRDDRRDLLDLDRRRRU"
   },
   {
     "id": 269,
@@ -276287,7 +276540,8 @@ window.LEVELS = [
         "init": 0,
         "color": "#f59e0b"
       }
-    ]
+    ],
+    "sol": "LULLLDLLLLURRURRRRRUUUUUURULLLDDDDDDDDDLLUUUULUURURRDDDDDDDLLUULLURUUULLLUDDDRRDRRDDRRRURUUUUULLLLLDDDDLDDRRRRRRDDDDLLULLLDLUURRUUURRDDDDDDRRUUUU"
   },
   {
     "id": 270,
@@ -277863,7 +278117,8 @@ window.LEVELS = [
         "init": 1,
         "color": "#f59e0b"
       }
-    ]
+    ],
+    "sol": "DDLLLLLLLDLRDRRRRURUUULLLLLLLLDDDDRURRUUUUULDRDDDLUULLUULLDDLULUUULRDLDRRDRRRUUULLLLDDLDRRRRRUULDLLLULURRRRRDDLDLLLLUUURDDRRRDDDDRRRRLLLLLDDDRRDDRDDDDLLLUUUUUUUUURRRRRD"
   },
   {
     "id": 271,
@@ -279458,7 +279713,8 @@ window.LEVELS = [
         "init": 3,
         "color": "#f59e0b"
       }
-    ]
+    ],
+    "sol": "RRRRDDDRRULDDLDDRRRRDRDLDRRRDDDLLLUUUURURDDDRDDDRRRRRDDLDLLDRRURULLLULUULLLLUURDRRUUULLLDRRULLLLDDDDRU"
   },
   {
     "id": 272,
@@ -280769,7 +281025,8 @@ window.LEVELS = [
         "init": 3,
         "color": "#f59e0b"
       }
-    ]
+    ],
+    "sol": "RDRDDRRRDDLURRURDDRDDRRRRRRRRRDDDLLLLDLDLDRRRRRRDDLLDLLULDLLLLLUUUUUURRURUURRRRDLDDDDLDLLUUUUUULDR"
   },
   {
     "id": 273,
@@ -282286,7 +282543,8 @@ window.LEVELS = [
         "init": 2,
         "color": "#f59e0b"
       }
-    ]
+    ],
+    "sol": "RLLUULLURURUULLLLUDDDDDRRRRUUURRRRDDDLDLLLLLLUUULURRUURRRRRRDDDDDDDLLLLDDDLLDLLURULDDDDRDDDRDRUURUUUULULURRRRDDLUULLLDDLDDDRR"
   },
   {
     "id": 274,
@@ -283831,7 +284089,8 @@ window.LEVELS = [
         "init": 2,
         "color": "#f59e0b"
       }
-    ]
+    ],
+    "sol": "LLLLLLLUURRURRULLLLUULRDDLUURDDRRULULDDLDDDDRRRRURRDRRLLLLDLDDUUUURRRDDDDDLRRRURRDRRRDDLLUUUULLLDRRURRRDDL"
   },
   {
     "id": 275,
@@ -285080,7 +285339,8 @@ window.LEVELS = [
         "init": 2,
         "color": "#f59e0b"
       }
-    ]
+    ],
+    "sol": "DDRRUUUUULLDDRRDDRRDDLLDRDRRRDRRDLLDDDDDRRRRRRRUURDDRUULLUULURRRRRULLDLLLDDDDDDDDRRUU"
   },
   {
     "id": 276,
@@ -286602,7 +286862,8 @@ window.LEVELS = [
         "init": 3,
         "color": "#f59e0b"
       }
-    ]
+    ],
+    "sol": "RUURULDRDLLLLLLLURUUUULUUUURDRRRRRDDDLLDDLDDDLLLLUDDRRRRDLLDRRRRDDRRRDRRURRRRDDDLLLDDRDRRD"
   },
   {
     "id": 277,
@@ -287927,7 +288188,8 @@ window.LEVELS = [
         "init": 2,
         "color": "#f59e0b"
       }
-    ]
+    ],
+    "sol": "RULUUUURRDDDDDDDDLUUURRDRRRURURRRUUUULDDDDLLLDLDLLLUUULLDDDDRRUUURUULDLLDDDDRRURRRRRDLLULLLLLDDLLUULLURRULLUULLURRRRRDLLDRDDDDLUUULUULURRRDDDDDDLUUULURULLDLDDDDRRRRRRRRD"
   },
   {
     "id": 278,
@@ -289501,7 +289763,8 @@ window.LEVELS = [
         "init": 3,
         "color": "#f59e0b"
       }
-    ]
+    ],
+    "sol": "DUULLLLUURRDLLLLUUULRRRRRDLDLDDRDDRRUURRDDRRRDDDDLLLLLLDRDDDLDLLLUURDRUUULUULDDDUURDDDRRULUURDRU"
   },
   {
     "id": 279,
@@ -291061,7 +291324,8 @@ window.LEVELS = [
         "init": 2,
         "color": "#f59e0b"
       }
-    ]
+    ],
+    "sol": "DRDRDRRDLLLLDRRURRURUUUULLLLLURRUURDDDDRDRDDDLRDDDDDDRRUUURURDDLDDRRRDDDDDDDRRRURUUURRDRRDDDD"
   },
   {
     "id": 280,
@@ -292437,7 +292701,8 @@ window.LEVELS = [
         "init": 1,
         "color": "#f59e0b"
       }
-    ]
+    ],
+    "sol": "LDDRRRDLDRUURRDRDDDRDDDRRULUULDDRRDRRRUURRRULLLLLLLDDRDRRRUUULLLLDDRDRRUUURRDLDDLLLULLDDDDRRRRRRRRUUURUURDRRRRUULLLLLLDRRUUULULLLLDDDRRRDDDDDLDRRRUUULUURDDDDDRRRRRULUULLULULLULLLLD"
   },
   {
     "id": 281,
@@ -293783,7 +294048,8 @@ window.LEVELS = [
         "init": 1,
         "color": "#f59e0b"
       }
-    ]
+    ],
+    "sol": "LLDLDRDDRRRLLUUUULDLDRUUUULLLURRRRRRRRDLLLLLLLDLDDDDRRURRDRRRRDDLDRRRDLLDLULLLLLUUURURRULLLDLLLLDDRUULURRRRRRRDDD"
   },
   {
     "id": 282,
@@ -295085,7 +295351,8 @@ window.LEVELS = [
         "init": 3,
         "color": "#f59e0b"
       }
-    ]
+    ],
+    "sol": "UUULLUULLDDRRUULLDLLUUULRRRRRRRRDDLDLLULUURRRRDDDDLDDRLLLLLLDDDLDDRRUURRRRDRRDRRUULULULLLLULUURRRRRRDRDDDDRUUULUU"
   },
   {
     "id": 283,
@@ -296241,7 +296508,8 @@ window.LEVELS = [
         1,
         8
       ]
-    ]
+    ],
+    "sol": "RDDDDLLUULLDDLLRRRRUULLLDLDDLLLLULLDLLDLLUULDDRURRRRDLLDDRRRRRRDDDDRRRRRRRRDLLLLLLLLDRRRRRRRRDLLLLLLLLDRRRRRRRRDLLLLLLLLDRRRRRRRRDLLLLLLLLD"
   },
   {
     "id": 284,
@@ -297649,7 +297917,8 @@ window.LEVELS = [
         9,
         8
       ]
-    ]
+    ],
+    "sol": "UUULLLLLDDDDRDRRRRDDDLDLLURRUURULUULLUULDDDRRRRRRRRUDRURDDRUURRRRRDLDRDDDDLUULDDLLLURURURULULDDLDLDLUULDDDDRRRRRRRRDDRRDRDRDDDLLLLUUUUUURURUULULLLLLLDDD"
   },
   {
     "id": 285,
@@ -299038,7 +299307,8 @@ window.LEVELS = [
         1,
         1
       ]
-    ]
+    ],
+    "sol": "LLLLLLLLLLLURURRRDRURDRRULULLLLURRRURDRUUULLDLDLUULLLDRDLDRDLLUUUUUUULLLLLLLLDLDDDDRRUURLLLDLUUURRRRRRRURRRRDRRDDLDDLDDLDRDRRRRRRRURUUUU"
   },
   {
     "id": 286,
@@ -300685,7 +300955,8 @@ window.LEVELS = [
         "init": 3,
         "color": "#f59e0b"
       }
-    ]
+    ],
+    "sol": "DLRDLLLLDLDDDDRUUUULLLLULLDLDDRRRRRRRUULLUULDLLLUUULRRRDDRRRRRDDDLDLLLLLLLUUURRRRURRRRDDDDLLDDDDRRRRURDRURDDRURRDDDDDDLLLL"
   },
   {
     "id": 287,
@@ -302095,7 +302366,8 @@ window.LEVELS = [
         1,
         8
       ]
-    ]
+    ],
+    "sol": "ULLLUULRULDLLDDDDDLUUURRRRRRDLULLLLLDLLLLURRUURDDRRRRDDDRDRURDRURDRRURRDLDRDLLULLDRDLLLUULLDRDLDDRURRDRRRUURDDRDLLLLLLLLLLLUULRRRUUURULLLLDRDDLDLLULLUUU"
   },
   {
     "id": 288,
@@ -303421,7 +303693,8 @@ window.LEVELS = [
         9,
         8
       ]
-    ]
+    ],
+    "sol": "LDLLDDDLLURRRRRRURDRRDDLDLLDDLUUUUUUUDDDRDLDDDRRUURDDRRUULURRULLULDLULUURDRURDRDRUURDRDLDRDDLLDDRURDDDUUUUURRRRRRRDLDRDDDRRRULDDLDDDRRULU"
   },
   {
     "id": 289,
@@ -304778,7 +305051,8 @@ window.LEVELS = [
         1,
         1
       ]
-    ]
+    ],
+    "sol": "LLDLLULUUUUURRRRRRDRDRRDDDDDDLLLLLLULDRRRRRRUUUULUULLDDLDLLUUUUULULDDRDLLUUUULLLDDRRDDLULDDRRRRRDLLDLULDLULDLUURULURULURULRRURLUUULLULLDLDRRRDDDL"
   },
   {
     "id": 290,
@@ -306060,7 +306334,8 @@ window.LEVELS = [
         "init": 0,
         "color": "#f59e0b"
       }
-    ]
+    ],
+    "sol": "RRDLLLLLUULULLUUULLLLLLLDRRURRRRDDRDDDDLLLLLDLLDUULLLLULLDLDDRRRRRRRUULLUULDLLLUUULDRURRDRDRRRUURDDDDDLLDRRULURURRURURUUL"
   },
   {
     "id": 291,
@@ -307608,7 +307883,8 @@ window.LEVELS = [
         "init": 3,
         "color": "#f59e0b"
       }
-    ]
+    ],
+    "sol": "LDDDDDDRDRRULUUUURRDDLDDRRRDRRRRRDDLULULLLDDDDDDRRRRRRRRLUURRRULURDLLDDRRDRDRRRRRRRULLLLLLLDRLLURRRRRRRRDDDDLLLLLLD"
   },
   {
     "id": 292,
@@ -309182,7 +309458,8 @@ window.LEVELS = [
         "init": 2,
         "color": "#f59e0b"
       }
-    ]
+    ],
+    "sol": "LDLDDDRDRDRRURUULDDDRUUUUUUUULLLLLLDDLLULLDDDDDRRRDLDRUULUULDDRRRRDRRURUULLLLLLLDDRRDDRURRRDDDRRRRRRRRRDDDDLLDLDLLLLLUURUUUURRRRRRRDDDDDDRDLDLLDRRRRUUULDL"
   },
   {
     "id": 293,
@@ -310501,7 +310778,8 @@ window.LEVELS = [
         "init": 1,
         "color": "#f59e0b"
       }
-    ]
+    ],
+    "sol": "RRRRRUUUUUUUULULLDRDDDDLLUURUULLLUDDDDDDRRRRUURUULLLLDDDDRRRRUUUULLUURRRRRDDDDDDDDLLUUUULUULLLLLUURRRRDDLLLLDDDRDRUUULLLLLDDDDRRDDDRRRRRRRUUUURUUULLLL"
   },
   {
     "id": 294,
@@ -312087,7 +312365,8 @@ window.LEVELS = [
         "init": 1,
         "color": "#f59e0b"
       }
-    ]
+    ],
+    "sol": "ULLLLLLULUURDRRRRUULLDLLUUULDDDDRRRURRUUURDRRDDDDDDLDDDDDRRDDRRURRRDLLDLDDDDDRRUUUURRDDDRULULLDDRDLLULUUURURLLUUUR"
   },
   {
     "id": 295,
@@ -313383,7 +313662,8 @@ window.LEVELS = [
         "init": 2,
         "color": "#f59e0b"
       }
-    ]
+    ],
+    "sol": "DDDLURURRURUUURDLLLLDDLLLLUUULULUURRRRDDLLLDLDRRURRRRRURULLULLLLLLDDRDRRRRRDDRRRDDDDRRDDDDRDDLDLLUUUUUUURRDDRRDLDDDRRRDRRDLLDDDDRDRRRRUUUURRRDDDDD"
   },
   {
     "id": 296,
@@ -314627,7 +314907,8 @@ window.LEVELS = [
         1,
         8
       ]
-    ]
+    ],
+    "sol": "DLURUUURRUDDDRRRRDDLLDDDRRRUUUUDRRRUULLLLLDLDRDRRRDRRDDDRRRRRRRRDLLLLLLLLDRRRRRRRRDLLLLLLLLDRRRRRRRRDLLLLLLLLDRRRRRRRRDLLLLLLLLLLLDDLLLU"
   },
   {
     "id": 297,
@@ -315811,7 +316092,8 @@ window.LEVELS = [
         1,
         1
       ]
-    ]
+    ],
+    "sol": "DDDDLLDRRRURRRRDDLUUULLLLDDRDDDLDDRRRULDRRUUUUUULLLDDDDLLLUUUUULDLLURURURUULDLLDLDLULDDRDLLLUURULURRRRURURRRULLLLDLDLLLURRULLDD"
   },
   {
     "id": 298,
@@ -317165,7 +317447,8 @@ window.LEVELS = [
         1,
         1
       ]
-    ]
+    ],
+    "sol": "RULLDLLLLLLUUUURUURRRDRURDRDLLDLULDLLDRDRURDRURURDRUUUULULLLLLLLRRRRURDDLUURRRRRDRDDDDDDLLDDLLLULLDLLUUUUUUURRRURDDRDLLLLUUUL"
   },
   {
     "id": 299,
@@ -318719,7 +319002,8 @@ window.LEVELS = [
         "init": 0,
         "color": "#f59e0b"
       }
-    ]
+    ],
+    "sol": "RDDDDDDRDRRULUUUURRDDLDDRRRDDDDRUUURRRRRDDLDRRDDRDLDRDDDRDLLDDLLURDRRUUULDLDLLLLDLUURUUUULURDDDDDDRDULLURUUUURDDRDRRRUUUURRURDDLL"
   },
   {
     "id": 300,
@@ -320204,6 +320488,7 @@ window.LEVELS = [
         "init": 0,
         "color": "#f59e0b"
       }
-    ]
+    ],
+    "sol": "RRDDRRRRDDLURDLLURRRRDDDRDRURRRRRDDRDLDDDLLLLLUULUUURURRRRRRRDDDDDDDDRRRRRURUUUULUDRDDDDDLLLLLLLLLUULUUUUUUURRDRDDDUUULDLDDDDDRRRD"
   }
 ];

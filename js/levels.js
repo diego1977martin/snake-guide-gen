@@ -88,7 +88,7 @@ window.LEVELS = [
     "width": 7,
     "height": 6,
     "par": 12,
-    "maxMoves": 21,
+    "maxMoves": 24,
     "snake": [
       {
         "x": 6,
@@ -249,7 +249,7 @@ window.LEVELS = [
     "width": 7,
     "height": 6,
     "par": 11,
-    "maxMoves": 20,
+    "maxMoves": 23,
     "snake": [
       {
         "x": 3,
@@ -395,7 +395,7 @@ window.LEVELS = [
     "width": 7,
     "height": 6,
     "par": 11,
-    "maxMoves": 20,
+    "maxMoves": 23,
     "snake": [
       {
         "x": 5,
@@ -593,7 +593,7 @@ window.LEVELS = [
     "width": 7,
     "height": 6,
     "par": 11,
-    "maxMoves": 20,
+    "maxMoves": 23,
     "snake": [
       {
         "x": 5,
@@ -793,7 +793,7 @@ window.LEVELS = [
     "width": 7,
     "height": 6,
     "par": 18,
-    "maxMoves": 27,
+    "maxMoves": 30,
     "snake": [
       {
         "x": 2,
@@ -961,7 +961,7 @@ window.LEVELS = [
     "width": 7,
     "height": 6,
     "par": 14,
-    "maxMoves": 23,
+    "maxMoves": 26,
     "snake": [
       {
         "x": 1,
@@ -1187,7 +1187,7 @@ window.LEVELS = [
     "width": 7,
     "height": 6,
     "par": 12,
-    "maxMoves": 21,
+    "maxMoves": 24,
     "snake": [
       {
         "x": 3,
@@ -1471,7 +1471,7 @@ window.LEVELS = [
     "width": 7,
     "height": 6,
     "par": 19,
-    "maxMoves": 28,
+    "maxMoves": 31,
     "snake": [
       {
         "x": 0,
@@ -1717,7 +1717,7 @@ window.LEVELS = [
     "width": 7,
     "height": 6,
     "par": 34,
-    "maxMoves": 43,
+    "maxMoves": 46,
     "snake": [
       {
         "x": 1,
@@ -1992,7 +1992,7 @@ window.LEVELS = [
     "width": 7,
     "height": 6,
     "par": 14,
-    "maxMoves": 23,
+    "maxMoves": 26,
     "snake": [
       {
         "x": 5,
@@ -2170,7 +2170,7 @@ window.LEVELS = [
     "width": 8,
     "height": 7,
     "par": 12,
-    "maxMoves": 21,
+    "maxMoves": 24,
     "snake": [
       {
         "x": 2,
@@ -2525,7 +2525,7 @@ window.LEVELS = [
     "width": 8,
     "height": 7,
     "par": 14,
-    "maxMoves": 23,
+    "maxMoves": 26,
     "snake": [
       {
         "x": 2,
@@ -2703,7 +2703,7 @@ window.LEVELS = [
     "width": 8,
     "height": 7,
     "par": 17,
-    "maxMoves": 26,
+    "maxMoves": 29,
     "snake": [
       {
         "x": 0,
@@ -3016,7 +3016,7 @@ window.LEVELS = [
     "width": 8,
     "height": 7,
     "par": 32,
-    "maxMoves": 41,
+    "maxMoves": 44,
     "snake": [
       {
         "x": 0,
@@ -3229,7 +3229,7 @@ window.LEVELS = [
     "width": 8,
     "height": 7,
     "par": 20,
-    "maxMoves": 29,
+    "maxMoves": 32,
     "snake": [
       {
         "x": 3,
@@ -3639,7 +3639,7 @@ window.LEVELS = [
     "width": 8,
     "height": 7,
     "par": 24,
-    "maxMoves": 33,
+    "maxMoves": 36,
     "snake": [
       {
         "x": 0,
@@ -4052,7 +4052,7 @@ window.LEVELS = [
     "width": 8,
     "height": 7,
     "par": 30,
-    "maxMoves": 39,
+    "maxMoves": 42,
     "snake": [
       {
         "x": 1,
@@ -4305,7 +4305,7 @@ window.LEVELS = [
     "width": 8,
     "height": 7,
     "par": 74,
-    "maxMoves": 83,
+    "maxMoves": 86,
     "snake": [
       {
         "x": 5,
@@ -5093,7 +5093,7 @@ window.LEVELS = [
     "width": 8,
     "height": 7,
     "par": 80,
-    "maxMoves": 89,
+    "maxMoves": 92,
     "snake": [
       {
         "x": 0,
@@ -6031,7 +6031,7 @@ window.LEVELS = [
     "width": 8,
     "height": 7,
     "par": 59,
-    "maxMoves": 68,
+    "maxMoves": 71,
     "snake": [
       {
         "x": 2,
@@ -6803,7 +6803,7 @@ window.LEVELS = [
     "width": 8,
     "height": 7,
     "par": 63,
-    "maxMoves": 72,
+    "maxMoves": 75,
     "snake": [
       {
         "x": 3,
@@ -7589,7 +7589,7 @@ window.LEVELS = [
     "width": 8,
     "height": 7,
     "par": 58,
-    "maxMoves": 67,
+    "maxMoves": 70,
     "snake": [
       {
         "x": 7,
@@ -8427,7 +8427,7 @@ window.LEVELS = [
     "width": 8,
     "height": 7,
     "par": 55,
-    "maxMoves": 64,
+    "maxMoves": 67,
     "snake": [
       {
         "x": 6,
@@ -9344,7 +9344,7 @@ window.LEVELS = [
     "width": 8,
     "height": 7,
     "par": 72,
-    "maxMoves": 81,
+    "maxMoves": 84,
     "snake": [
       {
         "x": 0,
@@ -10107,7 +10107,7 @@ window.LEVELS = [
     "width": 8,
     "height": 7,
     "par": 77,
-    "maxMoves": 86,
+    "maxMoves": 89,
     "snake": [
       {
         "x": 7,
@@ -10897,7 +10897,7 @@ window.LEVELS = [
     "width": 8,
     "height": 7,
     "par": 60,
-    "maxMoves": 69,
+    "maxMoves": 72,
     "snake": [
       {
         "x": 5,
@@ -11604,7 +11604,7 @@ window.LEVELS = [
     "width": 8,
     "height": 7,
     "par": 71,
-    "maxMoves": 80,
+    "maxMoves": 83,
     "snake": [
       {
         "x": 3,
@@ -12344,7 +12344,7 @@ window.LEVELS = [
     "width": 8,
     "height": 7,
     "par": 76,
-    "maxMoves": 85,
+    "maxMoves": 88,
     "snake": [
       {
         "x": 3,
@@ -13167,7 +13167,7 @@ window.LEVELS = [
     "width": 8,
     "height": 7,
     "par": 108,
-    "maxMoves": 117,
+    "maxMoves": 120,
     "snake": [
       {
         "x": 7,
@@ -14030,7 +14030,7 @@ window.LEVELS = [
     "width": 8,
     "height": 7,
     "par": 60,
-    "maxMoves": 69,
+    "maxMoves": 72,
     "snake": [
       {
         "x": 6,
@@ -14709,7 +14709,7 @@ window.LEVELS = [
     "width": 9,
     "height": 8,
     "par": 81,
-    "maxMoves": 90,
+    "maxMoves": 93,
     "snake": [
       {
         "x": 5,
@@ -15519,7 +15519,7 @@ window.LEVELS = [
     "width": 9,
     "height": 8,
     "par": 69,
-    "maxMoves": 78,
+    "maxMoves": 81,
     "snake": [
       {
         "x": 5,
@@ -16493,7 +16493,7 @@ window.LEVELS = [
     "width": 9,
     "height": 8,
     "par": 63,
-    "maxMoves": 72,
+    "maxMoves": 75,
     "snake": [
       {
         "x": 1,
@@ -17355,7 +17355,7 @@ window.LEVELS = [
     "width": 9,
     "height": 8,
     "par": 66,
-    "maxMoves": 75,
+    "maxMoves": 78,
     "snake": [
       {
         "x": 0,
@@ -18141,7 +18141,7 @@ window.LEVELS = [
     "width": 9,
     "height": 8,
     "par": 61,
-    "maxMoves": 70,
+    "maxMoves": 73,
     "snake": [
       {
         "x": 4,
@@ -18957,7 +18957,7 @@ window.LEVELS = [
     "width": 9,
     "height": 8,
     "par": 79,
-    "maxMoves": 88,
+    "maxMoves": 91,
     "snake": [
       {
         "x": 2,
@@ -19723,7 +19723,7 @@ window.LEVELS = [
     "width": 9,
     "height": 8,
     "par": 65,
-    "maxMoves": 74,
+    "maxMoves": 77,
     "snake": [
       {
         "x": 5,
@@ -20695,7 +20695,7 @@ window.LEVELS = [
     "width": 9,
     "height": 8,
     "par": 74,
-    "maxMoves": 83,
+    "maxMoves": 86,
     "snake": [
       {
         "x": 5,
@@ -21401,7 +21401,7 @@ window.LEVELS = [
     "width": 9,
     "height": 8,
     "par": 113,
-    "maxMoves": 122,
+    "maxMoves": 125,
     "snake": [
       {
         "x": 6,
@@ -22432,7 +22432,7 @@ window.LEVELS = [
     "width": 9,
     "height": 8,
     "par": 70,
-    "maxMoves": 79,
+    "maxMoves": 82,
     "snake": [
       {
         "x": 3,
@@ -23466,7 +23466,7 @@ window.LEVELS = [
     "width": 9,
     "height": 8,
     "par": 56,
-    "maxMoves": 65,
+    "maxMoves": 68,
     "snake": [
       {
         "x": 1,
@@ -24104,7 +24104,7 @@ window.LEVELS = [
     "width": 9,
     "height": 8,
     "par": 54,
-    "maxMoves": 63,
+    "maxMoves": 66,
     "snake": [
       {
         "x": 8,
@@ -25080,7 +25080,7 @@ window.LEVELS = [
     "width": 9,
     "height": 8,
     "par": 81,
-    "maxMoves": 90,
+    "maxMoves": 93,
     "snake": [
       {
         "x": 6,
@@ -25867,7 +25867,7 @@ window.LEVELS = [
     "width": 9,
     "height": 8,
     "par": 60,
-    "maxMoves": 69,
+    "maxMoves": 72,
     "snake": [
       {
         "x": 1,
@@ -26690,7 +26690,7 @@ window.LEVELS = [
     "width": 9,
     "height": 8,
     "par": 58,
-    "maxMoves": 67,
+    "maxMoves": 70,
     "snake": [
       {
         "x": 1,
@@ -27510,7 +27510,7 @@ window.LEVELS = [
     "width": 9,
     "height": 8,
     "par": 170,
-    "maxMoves": 179,
+    "maxMoves": 182,
     "snake": [
       {
         "x": 0,
@@ -28382,7 +28382,7 @@ window.LEVELS = [
     "width": 9,
     "height": 8,
     "par": 73,
-    "maxMoves": 82,
+    "maxMoves": 85,
     "snake": [
       {
         "x": 0,
@@ -29334,7 +29334,7 @@ window.LEVELS = [
     "width": 9,
     "height": 8,
     "par": 50,
-    "maxMoves": 59,
+    "maxMoves": 62,
     "snake": [
       {
         "x": 6,
@@ -30356,7 +30356,7 @@ window.LEVELS = [
     "width": 9,
     "height": 8,
     "par": 71,
-    "maxMoves": 80,
+    "maxMoves": 83,
     "snake": [
       {
         "x": 7,
@@ -31200,7 +31200,7 @@ window.LEVELS = [
     "width": 9,
     "height": 8,
     "par": 64,
-    "maxMoves": 73,
+    "maxMoves": 76,
     "snake": [
       {
         "x": 3,
@@ -32255,7 +32255,7 @@ window.LEVELS = [
     "width": 9,
     "height": 8,
     "par": 73,
-    "maxMoves": 82,
+    "maxMoves": 85,
     "snake": [
       {
         "x": 3,
@@ -33100,7 +33100,7 @@ window.LEVELS = [
     "width": 9,
     "height": 8,
     "par": 68,
-    "maxMoves": 77,
+    "maxMoves": 80,
     "snake": [
       {
         "x": 4,
@@ -34085,7 +34085,7 @@ window.LEVELS = [
     "width": 9,
     "height": 8,
     "par": 80,
-    "maxMoves": 89,
+    "maxMoves": 92,
     "snake": [
       {
         "x": 5,
@@ -35093,7 +35093,7 @@ window.LEVELS = [
     "width": 9,
     "height": 8,
     "par": 96,
-    "maxMoves": 105,
+    "maxMoves": 108,
     "snake": [
       {
         "x": 1,
@@ -35913,7 +35913,7 @@ window.LEVELS = [
     "width": 9,
     "height": 8,
     "par": 91,
-    "maxMoves": 100,
+    "maxMoves": 103,
     "snake": [
       {
         "x": 1,
@@ -36836,7 +36836,7 @@ window.LEVELS = [
     "width": 9,
     "height": 8,
     "par": 73,
-    "maxMoves": 82,
+    "maxMoves": 85,
     "snake": [
       {
         "x": 2,
@@ -37897,7 +37897,7 @@ window.LEVELS = [
     "width": 9,
     "height": 8,
     "par": 85,
-    "maxMoves": 94,
+    "maxMoves": 97,
     "snake": [
       {
         "x": 0,
@@ -38852,7 +38852,7 @@ window.LEVELS = [
     "width": 9,
     "height": 8,
     "par": 73,
-    "maxMoves": 82,
+    "maxMoves": 85,
     "snake": [
       {
         "x": 8,
@@ -39735,7 +39735,7 @@ window.LEVELS = [
     "width": 9,
     "height": 8,
     "par": 83,
-    "maxMoves": 92,
+    "maxMoves": 95,
     "snake": [
       {
         "x": 4,
@@ -40753,7 +40753,7 @@ window.LEVELS = [
     "width": 9,
     "height": 8,
     "par": 111,
-    "maxMoves": 120,
+    "maxMoves": 123,
     "snake": [
       {
         "x": 1,
@@ -41789,7 +41789,7 @@ window.LEVELS = [
     "width": 9,
     "height": 8,
     "par": 66,
-    "maxMoves": 75,
+    "maxMoves": 78,
     "snake": [
       {
         "x": 6,
@@ -42654,7 +42654,7 @@ window.LEVELS = [
     "width": 9,
     "height": 9,
     "par": 57,
-    "maxMoves": 66,
+    "maxMoves": 69,
     "snake": [
       {
         "x": 4,
@@ -43478,7 +43478,7 @@ window.LEVELS = [
     "width": 9,
     "height": 8,
     "par": 56,
-    "maxMoves": 65,
+    "maxMoves": 68,
     "snake": [
       {
         "x": 7,
@@ -44290,7 +44290,7 @@ window.LEVELS = [
     "width": 9,
     "height": 8,
     "par": 68,
-    "maxMoves": 77,
+    "maxMoves": 80,
     "snake": [
       {
         "x": 5,
@@ -45118,7 +45118,7 @@ window.LEVELS = [
     "width": 9,
     "height": 8,
     "par": 63,
-    "maxMoves": 72,
+    "maxMoves": 75,
     "snake": [
       {
         "x": 1,
@@ -45930,7 +45930,7 @@ window.LEVELS = [
     "width": 9,
     "height": 9,
     "par": 116,
-    "maxMoves": 125,
+    "maxMoves": 128,
     "snake": [
       {
         "x": 7,
@@ -46759,7 +46759,7 @@ window.LEVELS = [
     "width": 9,
     "height": 9,
     "par": 73,
-    "maxMoves": 82,
+    "maxMoves": 85,
     "snake": [
       {
         "x": 8,
@@ -47590,7 +47590,7 @@ window.LEVELS = [
     "width": 9,
     "height": 9,
     "par": 66,
-    "maxMoves": 75,
+    "maxMoves": 78,
     "snake": [
       {
         "x": 4,
@@ -48450,7 +48450,7 @@ window.LEVELS = [
     "width": 9,
     "height": 8,
     "par": 56,
-    "maxMoves": 65,
+    "maxMoves": 68,
     "snake": [
       {
         "x": 3,
@@ -49288,7 +49288,7 @@ window.LEVELS = [
     "width": 9,
     "height": 8,
     "par": 67,
-    "maxMoves": 76,
+    "maxMoves": 79,
     "snake": [
       {
         "x": 0,
@@ -50128,7 +50128,7 @@ window.LEVELS = [
     "width": 9,
     "height": 8,
     "par": 77,
-    "maxMoves": 86,
+    "maxMoves": 89,
     "snake": [
       {
         "x": 5,
@@ -51030,7 +51030,7 @@ window.LEVELS = [
     "width": 9,
     "height": 9,
     "par": 158,
-    "maxMoves": 167,
+    "maxMoves": 170,
     "snake": [
       {
         "x": 4,
@@ -51870,7 +51870,7 @@ window.LEVELS = [
     "width": 10,
     "height": 9,
     "par": 84,
-    "maxMoves": 93,
+    "maxMoves": 96,
     "snake": [
       {
         "x": 5,
@@ -52724,7 +52724,7 @@ window.LEVELS = [
     "width": 9,
     "height": 9,
     "par": 55,
-    "maxMoves": 64,
+    "maxMoves": 67,
     "snake": [
       {
         "x": 3,
@@ -53618,7 +53618,7 @@ window.LEVELS = [
     "width": 10,
     "height": 8,
     "par": 75,
-    "maxMoves": 84,
+    "maxMoves": 87,
     "snake": [
       {
         "x": 3,
@@ -54530,7 +54530,7 @@ window.LEVELS = [
     "width": 10,
     "height": 9,
     "par": 70,
-    "maxMoves": 79,
+    "maxMoves": 82,
     "snake": [
       {
         "x": 2,
@@ -55377,7 +55377,7 @@ window.LEVELS = [
     "width": 10,
     "height": 9,
     "par": 65,
-    "maxMoves": 74,
+    "maxMoves": 77,
     "snake": [
       {
         "x": 2,
@@ -56276,7 +56276,7 @@ window.LEVELS = [
     "width": 10,
     "height": 8,
     "par": 88,
-    "maxMoves": 97,
+    "maxMoves": 100,
     "snake": [
       {
         "x": 5,
@@ -57112,7 +57112,7 @@ window.LEVELS = [
     "width": 10,
     "height": 8,
     "par": 65,
-    "maxMoves": 74,
+    "maxMoves": 77,
     "snake": [
       {
         "x": 5,
@@ -57973,7 +57973,7 @@ window.LEVELS = [
     "width": 10,
     "height": 9,
     "par": 88,
-    "maxMoves": 97,
+    "maxMoves": 100,
     "snake": [
       {
         "x": 2,
@@ -58908,7 +58908,7 @@ window.LEVELS = [
     "width": 9,
     "height": 8,
     "par": 100,
-    "maxMoves": 109,
+    "maxMoves": 112,
     "snake": [
       {
         "x": 3,
@@ -60055,7 +60055,7 @@ window.LEVELS = [
     "width": 9,
     "height": 8,
     "par": 71,
-    "maxMoves": 80,
+    "maxMoves": 83,
     "snake": [
       {
         "x": 4,
@@ -61165,7 +61165,7 @@ window.LEVELS = [
     "width": 9,
     "height": 8,
     "par": 74,
-    "maxMoves": 83,
+    "maxMoves": 86,
     "snake": [
       {
         "x": 4,
@@ -62287,7 +62287,7 @@ window.LEVELS = [
     "width": 9,
     "height": 8,
     "par": 83,
-    "maxMoves": 92,
+    "maxMoves": 95,
     "snake": [
       {
         "x": 8,
@@ -63202,7 +63202,7 @@ window.LEVELS = [
     "width": 9,
     "height": 8,
     "par": 108,
-    "maxMoves": 117,
+    "maxMoves": 120,
     "snake": [
       {
         "x": 0,
@@ -64118,7 +64118,7 @@ window.LEVELS = [
     "width": 9,
     "height": 9,
     "par": 93,
-    "maxMoves": 102,
+    "maxMoves": 105,
     "snake": [
       {
         "x": 8,
@@ -65119,7 +65119,7 @@ window.LEVELS = [
     "width": 9,
     "height": 9,
     "par": 74,
-    "maxMoves": 83,
+    "maxMoves": 86,
     "snake": [
       {
         "x": 7,
@@ -66373,7 +66373,7 @@ window.LEVELS = [
     "width": 9,
     "height": 9,
     "par": 127,
-    "maxMoves": 136,
+    "maxMoves": 139,
     "snake": [
       {
         "x": 2,
@@ -67550,7 +67550,7 @@ window.LEVELS = [
     "width": 9,
     "height": 9,
     "par": 96,
-    "maxMoves": 105,
+    "maxMoves": 108,
     "snake": [
       {
         "x": 8,
@@ -68730,7 +68730,7 @@ window.LEVELS = [
     "width": 9,
     "height": 8,
     "par": 80,
-    "maxMoves": 89,
+    "maxMoves": 92,
     "snake": [
       {
         "x": 6,
@@ -69653,7 +69653,7 @@ window.LEVELS = [
     "width": 9,
     "height": 8,
     "par": 79,
-    "maxMoves": 88,
+    "maxMoves": 91,
     "snake": [
       {
         "x": 6,
@@ -70786,7 +70786,7 @@ window.LEVELS = [
     "width": 10,
     "height": 9,
     "par": 125,
-    "maxMoves": 134,
+    "maxMoves": 137,
     "snake": [
       {
         "x": 0,
@@ -72088,7 +72088,7 @@ window.LEVELS = [
     "width": 9,
     "height": 9,
     "par": 114,
-    "maxMoves": 123,
+    "maxMoves": 126,
     "snake": [
       {
         "x": 4,
@@ -73143,7 +73143,7 @@ window.LEVELS = [
     "width": 10,
     "height": 8,
     "par": 151,
-    "maxMoves": 160,
+    "maxMoves": 163,
     "snake": [
       {
         "x": 0,
@@ -74272,7 +74272,7 @@ window.LEVELS = [
     "width": 10,
     "height": 8,
     "par": 102,
-    "maxMoves": 111,
+    "maxMoves": 114,
     "snake": [
       {
         "x": 3,
@@ -75283,7 +75283,7 @@ window.LEVELS = [
     "width": 9,
     "height": 9,
     "par": 82,
-    "maxMoves": 91,
+    "maxMoves": 94,
     "snake": [
       {
         "x": 6,
@@ -76508,7 +76508,7 @@ window.LEVELS = [
     "width": 10,
     "height": 8,
     "par": 100,
-    "maxMoves": 109,
+    "maxMoves": 112,
     "snake": [
       {
         "x": 3,
@@ -77687,7 +77687,7 @@ window.LEVELS = [
     "width": 10,
     "height": 9,
     "par": 71,
-    "maxMoves": 80,
+    "maxMoves": 83,
     "snake": [
       {
         "x": 0,
@@ -78932,7 +78932,7 @@ window.LEVELS = [
     "width": 10,
     "height": 9,
     "par": 91,
-    "maxMoves": 100,
+    "maxMoves": 103,
     "snake": [
       {
         "x": 7,
@@ -80190,7 +80190,7 @@ window.LEVELS = [
     "width": 10,
     "height": 9,
     "par": 89,
-    "maxMoves": 98,
+    "maxMoves": 101,
     "snake": [
       {
         "x": 0,
@@ -81272,7 +81272,7 @@ window.LEVELS = [
     "width": 9,
     "height": 8,
     "par": 59,
-    "maxMoves": 68,
+    "maxMoves": 71,
     "snake": [
       {
         "x": 6,
@@ -81943,7 +81943,7 @@ window.LEVELS = [
     "width": 9,
     "height": 8,
     "par": 78,
-    "maxMoves": 87,
+    "maxMoves": 90,
     "snake": [
       {
         "x": 0,
@@ -82837,7 +82837,7 @@ window.LEVELS = [
     "width": 9,
     "height": 8,
     "par": 78,
-    "maxMoves": 87,
+    "maxMoves": 90,
     "snake": [
       {
         "x": 5,
@@ -83515,7 +83515,7 @@ window.LEVELS = [
     "width": 9,
     "height": 9,
     "par": 68,
-    "maxMoves": 77,
+    "maxMoves": 80,
     "snake": [
       {
         "x": 1,
@@ -84286,7 +84286,7 @@ window.LEVELS = [
     "width": 9,
     "height": 9,
     "par": 84,
-    "maxMoves": 93,
+    "maxMoves": 96,
     "snake": [
       {
         "x": 2,
@@ -85066,7 +85066,7 @@ window.LEVELS = [
     "width": 9,
     "height": 8,
     "par": 79,
-    "maxMoves": 88,
+    "maxMoves": 91,
     "snake": [
       {
         "x": 0,
@@ -85750,7 +85750,7 @@ window.LEVELS = [
     "width": 9,
     "height": 9,
     "par": 89,
-    "maxMoves": 98,
+    "maxMoves": 101,
     "snake": [
       {
         "x": 5,
@@ -86497,7 +86497,7 @@ window.LEVELS = [
     "width": 9,
     "height": 8,
     "par": 68,
-    "maxMoves": 77,
+    "maxMoves": 80,
     "snake": [
       {
         "x": 0,
@@ -87402,7 +87402,7 @@ window.LEVELS = [
     "width": 9,
     "height": 9,
     "par": 91,
-    "maxMoves": 100,
+    "maxMoves": 103,
     "snake": [
       {
         "x": 0,
@@ -88167,7 +88167,7 @@ window.LEVELS = [
     "width": 9,
     "height": 9,
     "par": 80,
-    "maxMoves": 89,
+    "maxMoves": 92,
     "snake": [
       {
         "x": 6,
@@ -88943,7 +88943,7 @@ window.LEVELS = [
     "width": 9,
     "height": 9,
     "par": 80,
-    "maxMoves": 89,
+    "maxMoves": 92,
     "snake": [
       {
         "x": 5,
@@ -89855,7 +89855,7 @@ window.LEVELS = [
     "width": 9,
     "height": 8,
     "par": 72,
-    "maxMoves": 81,
+    "maxMoves": 84,
     "snake": [
       {
         "x": 8,
@@ -90567,7 +90567,7 @@ window.LEVELS = [
     "width": 10,
     "height": 8,
     "par": 71,
-    "maxMoves": 80,
+    "maxMoves": 83,
     "snake": [
       {
         "x": 8,
@@ -91467,7 +91467,7 @@ window.LEVELS = [
     "width": 10,
     "height": 8,
     "par": 116,
-    "maxMoves": 125,
+    "maxMoves": 128,
     "snake": [
       {
         "x": 7,
@@ -92208,7 +92208,7 @@ window.LEVELS = [
     "width": 10,
     "height": 9,
     "par": 94,
-    "maxMoves": 103,
+    "maxMoves": 106,
     "snake": [
       {
         "x": 2,
@@ -93009,7 +93009,7 @@ window.LEVELS = [
     "width": 10,
     "height": 9,
     "par": 71,
-    "maxMoves": 80,
+    "maxMoves": 83,
     "snake": [
       {
         "x": 0,
@@ -93913,7 +93913,7 @@ window.LEVELS = [
     "width": 9,
     "height": 8,
     "par": 73,
-    "maxMoves": 82,
+    "maxMoves": 85,
     "snake": [
       {
         "x": 5,
@@ -94815,7 +94815,7 @@ window.LEVELS = [
     "width": 10,
     "height": 9,
     "par": 74,
-    "maxMoves": 83,
+    "maxMoves": 86,
     "snake": [
       {
         "x": 8,
@@ -95785,7 +95785,7 @@ window.LEVELS = [
     "width": 10,
     "height": 8,
     "par": 87,
-    "maxMoves": 96,
+    "maxMoves": 99,
     "snake": [
       {
         "x": 7,
@@ -96767,7 +96767,7 @@ window.LEVELS = [
     "width": 10,
     "height": 9,
     "par": 99,
-    "maxMoves": 108,
+    "maxMoves": 111,
     "snake": [
       {
         "x": 5,
@@ -97610,7 +97610,7 @@ window.LEVELS = [
     "width": 10,
     "height": 9,
     "par": 106,
-    "maxMoves": 115,
+    "maxMoves": 118,
     "snake": [
       {
         "x": 1,
@@ -98655,7 +98655,7 @@ window.LEVELS = [
     "width": 10,
     "height": 10,
     "par": 91,
-    "maxMoves": 100,
+    "maxMoves": 103,
     "snake": [
       {
         "x": 4,
@@ -99707,7 +99707,7 @@ window.LEVELS = [
     "width": 10,
     "height": 9,
     "par": 83,
-    "maxMoves": 92,
+    "maxMoves": 95,
     "snake": [
       {
         "x": 7,
@@ -100618,7 +100618,7 @@ window.LEVELS = [
     "width": 10,
     "height": 10,
     "par": 79,
-    "maxMoves": 88,
+    "maxMoves": 91,
     "snake": [
       {
         "x": 3,
@@ -101660,7 +101660,7 @@ window.LEVELS = [
     "width": 10,
     "height": 9,
     "par": 77,
-    "maxMoves": 86,
+    "maxMoves": 89,
     "snake": [
       {
         "x": 1,
@@ -102726,7 +102726,7 @@ window.LEVELS = [
     "width": 10,
     "height": 9,
     "par": 65,
-    "maxMoves": 74,
+    "maxMoves": 77,
     "snake": [
       {
         "x": 7,
@@ -103726,7 +103726,7 @@ window.LEVELS = [
     "width": 10,
     "height": 9,
     "par": 90,
-    "maxMoves": 99,
+    "maxMoves": 102,
     "snake": [
       {
         "x": 9,
@@ -104825,7 +104825,7 @@ window.LEVELS = [
     "width": 10,
     "height": 9,
     "par": 107,
-    "maxMoves": 116,
+    "maxMoves": 119,
     "snake": [
       {
         "x": 8,
@@ -105888,7 +105888,7 @@ window.LEVELS = [
     "width": 10,
     "height": 9,
     "par": 77,
-    "maxMoves": 86,
+    "maxMoves": 89,
     "snake": [
       {
         "x": 8,
@@ -106931,7 +106931,7 @@ window.LEVELS = [
     "width": 10,
     "height": 10,
     "par": 69,
-    "maxMoves": 78,
+    "maxMoves": 81,
     "snake": [
       {
         "x": 1,
@@ -108015,7 +108015,7 @@ window.LEVELS = [
     "width": 11,
     "height": 9,
     "par": 94,
-    "maxMoves": 103,
+    "maxMoves": 106,
     "snake": [
       {
         "x": 7,
@@ -109072,7 +109072,7 @@ window.LEVELS = [
     "width": 11,
     "height": 9,
     "par": 111,
-    "maxMoves": 120,
+    "maxMoves": 123,
     "snake": [
       {
         "x": 2,
@@ -110133,7 +110133,7 @@ window.LEVELS = [
     "width": 10,
     "height": 10,
     "par": 89,
-    "maxMoves": 98,
+    "maxMoves": 101,
     "snake": [
       {
         "x": 7,
@@ -111152,7 +111152,7 @@ window.LEVELS = [
     "width": 10,
     "height": 10,
     "par": 78,
-    "maxMoves": 87,
+    "maxMoves": 90,
     "snake": [
       {
         "x": 0,
@@ -112213,7 +112213,7 @@ window.LEVELS = [
     "width": 10,
     "height": 10,
     "par": 102,
-    "maxMoves": 111,
+    "maxMoves": 114,
     "snake": [
       {
         "x": 6,
@@ -113231,7 +113231,7 @@ window.LEVELS = [
     "width": 11,
     "height": 10,
     "par": 107,
-    "maxMoves": 116,
+    "maxMoves": 119,
     "snake": [
       {
         "x": 3,
@@ -114327,7 +114327,7 @@ window.LEVELS = [
     "width": 11,
     "height": 10,
     "par": 110,
-    "maxMoves": 119,
+    "maxMoves": 122,
     "snake": [
       {
         "x": 7,
@@ -115438,7 +115438,7 @@ window.LEVELS = [
     "width": 11,
     "height": 10,
     "par": 115,
-    "maxMoves": 124,
+    "maxMoves": 127,
     "snake": [
       {
         "x": 8,
@@ -116523,7 +116523,7 @@ window.LEVELS = [
     "width": 11,
     "height": 9,
     "par": 77,
-    "maxMoves": 86,
+    "maxMoves": 89,
     "snake": [
       {
         "x": 7,
@@ -117652,7 +117652,7 @@ window.LEVELS = [
     "width": 11,
     "height": 10,
     "par": 86,
-    "maxMoves": 95,
+    "maxMoves": 98,
     "snake": [
       {
         "x": 7,
@@ -118795,7 +118795,7 @@ window.LEVELS = [
     "width": 10,
     "height": 9,
     "par": 50,
-    "maxMoves": 59,
+    "maxMoves": 62,
     "snake": [
       {
         "x": 4,
@@ -120056,7 +120056,7 @@ window.LEVELS = [
     "width": 10,
     "height": 9,
     "par": 66,
-    "maxMoves": 75,
+    "maxMoves": 78,
     "snake": [
       {
         "x": 2,
@@ -121209,7 +121209,7 @@ window.LEVELS = [
     "width": 10,
     "height": 9,
     "par": 63,
-    "maxMoves": 72,
+    "maxMoves": 75,
     "snake": [
       {
         "x": 5,
@@ -122430,7 +122430,7 @@ window.LEVELS = [
     "width": 10,
     "height": 9,
     "par": 67,
-    "maxMoves": 76,
+    "maxMoves": 79,
     "snake": [
       {
         "x": 9,
@@ -123684,7 +123684,7 @@ window.LEVELS = [
     "width": 10,
     "height": 10,
     "par": 71,
-    "maxMoves": 80,
+    "maxMoves": 83,
     "snake": [
       {
         "x": 9,
@@ -124975,7 +124975,7 @@ window.LEVELS = [
     "width": 10,
     "height": 9,
     "par": 68,
-    "maxMoves": 77,
+    "maxMoves": 80,
     "snake": [
       {
         "x": 3,
@@ -126195,7 +126195,7 @@ window.LEVELS = [
     "width": 10,
     "height": 9,
     "par": 70,
-    "maxMoves": 79,
+    "maxMoves": 82,
     "snake": [
       {
         "x": 9,
@@ -127420,7 +127420,7 @@ window.LEVELS = [
     "width": 10,
     "height": 10,
     "par": 95,
-    "maxMoves": 104,
+    "maxMoves": 107,
     "snake": [
       {
         "x": 8,
@@ -128628,7 +128628,7 @@ window.LEVELS = [
     "width": 10,
     "height": 10,
     "par": 99,
-    "maxMoves": 108,
+    "maxMoves": 111,
     "snake": [
       {
         "x": 2,
@@ -129826,7 +129826,7 @@ window.LEVELS = [
     "width": 10,
     "height": 9,
     "par": 72,
-    "maxMoves": 81,
+    "maxMoves": 84,
     "snake": [
       {
         "x": 8,
@@ -131102,7 +131102,7 @@ window.LEVELS = [
     "width": 11,
     "height": 9,
     "par": 72,
-    "maxMoves": 81,
+    "maxMoves": 84,
     "snake": [
       {
         "x": 1,
@@ -132398,7 +132398,7 @@ window.LEVELS = [
     "width": 10,
     "height": 10,
     "par": 86,
-    "maxMoves": 95,
+    "maxMoves": 98,
     "snake": [
       {
         "x": 4,
@@ -133600,7 +133600,7 @@ window.LEVELS = [
     "width": 10,
     "height": 10,
     "par": 75,
-    "maxMoves": 84,
+    "maxMoves": 87,
     "snake": [
       {
         "x": 4,
@@ -134894,7 +134894,7 @@ window.LEVELS = [
     "width": 10,
     "height": 10,
     "par": 110,
-    "maxMoves": 119,
+    "maxMoves": 122,
     "snake": [
       {
         "x": 0,
@@ -136109,7 +136109,7 @@ window.LEVELS = [
     "width": 11,
     "height": 9,
     "par": 73,
-    "maxMoves": 82,
+    "maxMoves": 85,
     "snake": [
       {
         "x": 4,
@@ -137417,7 +137417,7 @@ window.LEVELS = [
     "width": 11,
     "height": 9,
     "par": 87,
-    "maxMoves": 96,
+    "maxMoves": 99,
     "snake": [
       {
         "x": 8,
@@ -138698,7 +138698,7 @@ window.LEVELS = [
     "width": 11,
     "height": 10,
     "par": 73,
-    "maxMoves": 82,
+    "maxMoves": 85,
     "snake": [
       {
         "x": 10,
@@ -140063,7 +140063,7 @@ window.LEVELS = [
     "width": 11,
     "height": 10,
     "par": 126,
-    "maxMoves": 135,
+    "maxMoves": 138,
     "snake": [
       {
         "x": 4,
@@ -141434,7 +141434,7 @@ window.LEVELS = [
     "width": 11,
     "height": 10,
     "par": 82,
-    "maxMoves": 91,
+    "maxMoves": 94,
     "snake": [
       {
         "x": 6,
@@ -142818,7 +142818,7 @@ window.LEVELS = [
     "width": 11,
     "height": 10,
     "par": 105,
-    "maxMoves": 114,
+    "maxMoves": 117,
     "snake": [
       {
         "x": 8,
@@ -144165,7 +144165,7 @@ window.LEVELS = [
     "width": 10,
     "height": 9,
     "par": 93,
-    "maxMoves": 102,
+    "maxMoves": 105,
     "snake": [
       {
         "x": 6,
@@ -145211,7 +145211,7 @@ window.LEVELS = [
     "width": 10,
     "height": 10,
     "par": 85,
-    "maxMoves": 94,
+    "maxMoves": 97,
     "snake": [
       {
         "x": 4,
@@ -146335,7 +146335,7 @@ window.LEVELS = [
     "width": 10,
     "height": 9,
     "par": 88,
-    "maxMoves": 97,
+    "maxMoves": 100,
     "snake": [
       {
         "x": 3,
@@ -147402,7 +147402,7 @@ window.LEVELS = [
     "width": 10,
     "height": 10,
     "par": 59,
-    "maxMoves": 68,
+    "maxMoves": 71,
     "snake": [
       {
         "x": 8,
@@ -148247,7 +148247,7 @@ window.LEVELS = [
     "width": 10,
     "height": 9,
     "par": 108,
-    "maxMoves": 117,
+    "maxMoves": 120,
     "snake": [
       {
         "x": 2,
@@ -149396,7 +149396,7 @@ window.LEVELS = [
     "width": 10,
     "height": 9,
     "par": 96,
-    "maxMoves": 105,
+    "maxMoves": 108,
     "snake": [
       {
         "x": 2,
@@ -150500,7 +150500,7 @@ window.LEVELS = [
     "width": 10,
     "height": 9,
     "par": 99,
-    "maxMoves": 108,
+    "maxMoves": 111,
     "snake": [
       {
         "x": 2,
@@ -151619,7 +151619,7 @@ window.LEVELS = [
     "width": 10,
     "height": 10,
     "par": 110,
-    "maxMoves": 119,
+    "maxMoves": 122,
     "snake": [
       {
         "x": 2,
@@ -152608,7 +152608,7 @@ window.LEVELS = [
     "width": 10,
     "height": 10,
     "par": 82,
-    "maxMoves": 91,
+    "maxMoves": 94,
     "snake": [
       {
         "x": 8,
@@ -153704,7 +153704,7 @@ window.LEVELS = [
     "width": 10,
     "height": 10,
     "par": 115,
-    "maxMoves": 124,
+    "maxMoves": 127,
     "snake": [
       {
         "x": 2,
@@ -154708,7 +154708,7 @@ window.LEVELS = [
     "width": 10,
     "height": 10,
     "par": 110,
-    "maxMoves": 119,
+    "maxMoves": 122,
     "snake": [
       {
         "x": 7,
@@ -155816,7 +155816,7 @@ window.LEVELS = [
     "width": 10,
     "height": 9,
     "par": 105,
-    "maxMoves": 114,
+    "maxMoves": 117,
     "snake": [
       {
         "x": 9,
@@ -156932,7 +156932,7 @@ window.LEVELS = [
     "width": 10,
     "height": 9,
     "par": 99,
-    "maxMoves": 108,
+    "maxMoves": 111,
     "snake": [
       {
         "x": 6,
@@ -157859,7 +157859,7 @@ window.LEVELS = [
     "width": 11,
     "height": 10,
     "par": 121,
-    "maxMoves": 130,
+    "maxMoves": 133,
     "snake": [
       {
         "x": 0,
@@ -159030,7 +159030,7 @@ window.LEVELS = [
     "width": 11,
     "height": 9,
     "par": 129,
-    "maxMoves": 138,
+    "maxMoves": 141,
     "snake": [
       {
         "x": 1,
@@ -160289,7 +160289,7 @@ window.LEVELS = [
     "width": 11,
     "height": 10,
     "par": 127,
-    "maxMoves": 136,
+    "maxMoves": 139,
     "snake": [
       {
         "x": 0,
@@ -161462,7 +161462,7 @@ window.LEVELS = [
     "width": 11,
     "height": 9,
     "par": 91,
-    "maxMoves": 100,
+    "maxMoves": 103,
     "snake": [
       {
         "x": 8,
@@ -162331,7 +162331,7 @@ window.LEVELS = [
     "width": 11,
     "height": 10,
     "par": 111,
-    "maxMoves": 120,
+    "maxMoves": 123,
     "snake": [
       {
         "x": 9,
@@ -163394,7 +163394,7 @@ window.LEVELS = [
     "width": 11,
     "height": 10,
     "par": 118,
-    "maxMoves": 127,
+    "maxMoves": 130,
     "snake": [
       {
         "x": 6,
@@ -164460,7 +164460,7 @@ window.LEVELS = [
     "width": 11,
     "height": 9,
     "par": 104,
-    "maxMoves": 113,
+    "maxMoves": 116,
     "snake": [
       {
         "x": 10,
@@ -165602,7 +165602,7 @@ window.LEVELS = [
     "width": 11,
     "height": 10,
     "par": 114,
-    "maxMoves": 123,
+    "maxMoves": 126,
     "snake": [
       {
         "x": 2,
@@ -166997,7 +166997,7 @@ window.LEVELS = [
     "width": 11,
     "height": 10,
     "par": 77,
-    "maxMoves": 86,
+    "maxMoves": 89,
     "snake": [
       {
         "x": 4,
@@ -168299,7 +168299,7 @@ window.LEVELS = [
     "width": 11,
     "height": 10,
     "par": 130,
-    "maxMoves": 139,
+    "maxMoves": 142,
     "snake": [
       {
         "x": 4,
@@ -169758,7 +169758,7 @@ window.LEVELS = [
     "width": 11,
     "height": 10,
     "par": 116,
-    "maxMoves": 125,
+    "maxMoves": 128,
     "snake": [
       {
         "x": 1,
@@ -171145,7 +171145,7 @@ window.LEVELS = [
     "width": 11,
     "height": 10,
     "par": 124,
-    "maxMoves": 133,
+    "maxMoves": 136,
     "snake": [
       {
         "x": 4,
@@ -172627,7 +172627,7 @@ window.LEVELS = [
     "width": 11,
     "height": 10,
     "par": 138,
-    "maxMoves": 147,
+    "maxMoves": 150,
     "snake": [
       {
         "x": 7,
@@ -173965,7 +173965,7 @@ window.LEVELS = [
     "width": 11,
     "height": 10,
     "par": 127,
-    "maxMoves": 136,
+    "maxMoves": 139,
     "snake": [
       {
         "x": 5,
@@ -175340,7 +175340,7 @@ window.LEVELS = [
     "width": 11,
     "height": 10,
     "par": 157,
-    "maxMoves": 166,
+    "maxMoves": 169,
     "snake": [
       {
         "x": 7,
@@ -176815,7 +176815,7 @@ window.LEVELS = [
     "width": 11,
     "height": 10,
     "par": 115,
-    "maxMoves": 124,
+    "maxMoves": 127,
     "snake": [
       {
         "x": 3,
@@ -178307,7 +178307,7 @@ window.LEVELS = [
     "width": 11,
     "height": 10,
     "par": 162,
-    "maxMoves": 171,
+    "maxMoves": 174,
     "snake": [
       {
         "x": 2,
@@ -179720,7 +179720,7 @@ window.LEVELS = [
     "width": 11,
     "height": 10,
     "par": 102,
-    "maxMoves": 111,
+    "maxMoves": 114,
     "snake": [
       {
         "x": 8,
@@ -181191,7 +181191,7 @@ window.LEVELS = [
     "width": 11,
     "height": 10,
     "par": 152,
-    "maxMoves": 161,
+    "maxMoves": 164,
     "snake": [
       {
         "x": 2,
@@ -182622,7 +182622,7 @@ window.LEVELS = [
     "width": 11,
     "height": 10,
     "par": 129,
-    "maxMoves": 138,
+    "maxMoves": 141,
     "snake": [
       {
         "x": 10,
@@ -184083,7 +184083,7 @@ window.LEVELS = [
     "width": 11,
     "height": 10,
     "par": 154,
-    "maxMoves": 163,
+    "maxMoves": 166,
     "snake": [
       {
         "x": 9,
@@ -185554,7 +185554,7 @@ window.LEVELS = [
     "width": 11,
     "height": 10,
     "par": 163,
-    "maxMoves": 172,
+    "maxMoves": 175,
     "snake": [
       {
         "x": 8,
@@ -186972,7 +186972,7 @@ window.LEVELS = [
     "width": 11,
     "height": 10,
     "par": 122,
-    "maxMoves": 131,
+    "maxMoves": 134,
     "snake": [
       {
         "x": 8,
@@ -188486,7 +188486,7 @@ window.LEVELS = [
     "width": 11,
     "height": 10,
     "par": 149,
-    "maxMoves": 158,
+    "maxMoves": 161,
     "snake": [
       {
         "x": 1,
@@ -189987,7 +189987,7 @@ window.LEVELS = [
     "width": 11,
     "height": 10,
     "par": 89,
-    "maxMoves": 98,
+    "maxMoves": 101,
     "snake": [
       {
         "x": 7,
@@ -191237,7 +191237,7 @@ window.LEVELS = [
     "width": 11,
     "height": 10,
     "par": 89,
-    "maxMoves": 98,
+    "maxMoves": 101,
     "snake": [
       {
         "x": 3,
@@ -192510,7 +192510,7 @@ window.LEVELS = [
     "width": 11,
     "height": 10,
     "par": 153,
-    "maxMoves": 162,
+    "maxMoves": 165,
     "snake": [
       {
         "x": 9,
@@ -193996,7 +193996,7 @@ window.LEVELS = [
     "width": 10,
     "height": 9,
     "par": 145,
-    "maxMoves": 154,
+    "maxMoves": 157,
     "snake": [
       {
         "x": 1,
@@ -195037,7 +195037,7 @@ window.LEVELS = [
     "width": 10,
     "height": 9,
     "par": 104,
-    "maxMoves": 113,
+    "maxMoves": 116,
     "snake": [
       {
         "x": 2,
@@ -196092,7 +196092,7 @@ window.LEVELS = [
     "width": 10,
     "height": 9,
     "par": 93,
-    "maxMoves": 102,
+    "maxMoves": 105,
     "snake": [
       {
         "x": 5,
@@ -197179,7 +197179,7 @@ window.LEVELS = [
     "width": 10,
     "height": 9,
     "par": 101,
-    "maxMoves": 110,
+    "maxMoves": 113,
     "snake": [
       {
         "x": 3,
@@ -198506,7 +198506,7 @@ window.LEVELS = [
     "width": 10,
     "height": 9,
     "par": 118,
-    "maxMoves": 127,
+    "maxMoves": 130,
     "snake": [
       {
         "x": 0,
@@ -199550,7 +199550,7 @@ window.LEVELS = [
     "width": 10,
     "height": 9,
     "par": 94,
-    "maxMoves": 103,
+    "maxMoves": 106,
     "snake": [
       {
         "x": 8,
@@ -200627,7 +200627,7 @@ window.LEVELS = [
     "width": 10,
     "height": 9,
     "par": 93,
-    "maxMoves": 102,
+    "maxMoves": 105,
     "snake": [
       {
         "x": 8,
@@ -201521,7 +201521,7 @@ window.LEVELS = [
     "width": 10,
     "height": 9,
     "par": 130,
-    "maxMoves": 139,
+    "maxMoves": 142,
     "snake": [
       {
         "x": 6,
@@ -202807,7 +202807,7 @@ window.LEVELS = [
     "width": 10,
     "height": 9,
     "par": 115,
-    "maxMoves": 124,
+    "maxMoves": 127,
     "snake": [
       {
         "x": 2,
@@ -203889,7 +203889,7 @@ window.LEVELS = [
     "width": 10,
     "height": 9,
     "par": 109,
-    "maxMoves": 118,
+    "maxMoves": 121,
     "snake": [
       {
         "x": 5,
@@ -204806,7 +204806,7 @@ window.LEVELS = [
     "width": 10,
     "height": 9,
     "par": 102,
-    "maxMoves": 111,
+    "maxMoves": 114,
     "snake": [
       {
         "x": 4,
@@ -206131,7 +206131,7 @@ window.LEVELS = [
     "width": 10,
     "height": 9,
     "par": 88,
-    "maxMoves": 97,
+    "maxMoves": 100,
     "snake": [
       {
         "x": 3,
@@ -207286,7 +207286,7 @@ window.LEVELS = [
     "width": 10,
     "height": 9,
     "par": 124,
-    "maxMoves": 133,
+    "maxMoves": 136,
     "snake": [
       {
         "x": 5,
@@ -208404,7 +208404,7 @@ window.LEVELS = [
     "width": 10,
     "height": 9,
     "par": 66,
-    "maxMoves": 75,
+    "maxMoves": 78,
     "snake": [
       {
         "x": 9,
@@ -209412,7 +209412,7 @@ window.LEVELS = [
     "width": 10,
     "height": 9,
     "par": 95,
-    "maxMoves": 104,
+    "maxMoves": 107,
     "snake": [
       {
         "x": 0,
@@ -210365,7 +210365,7 @@ window.LEVELS = [
     "width": 10,
     "height": 9,
     "par": 124,
-    "maxMoves": 133,
+    "maxMoves": 136,
     "snake": [
       {
         "x": 7,
@@ -211751,7 +211751,7 @@ window.LEVELS = [
     "width": 10,
     "height": 9,
     "par": 111,
-    "maxMoves": 120,
+    "maxMoves": 123,
     "snake": [
       {
         "x": 5,
@@ -213132,7 +213132,7 @@ window.LEVELS = [
     "width": 10,
     "height": 9,
     "par": 84,
-    "maxMoves": 93,
+    "maxMoves": 96,
     "snake": [
       {
         "x": 7,
@@ -214465,7 +214465,7 @@ window.LEVELS = [
     "width": 10,
     "height": 9,
     "par": 92,
-    "maxMoves": 101,
+    "maxMoves": 104,
     "snake": [
       {
         "x": 0,
@@ -215811,7 +215811,7 @@ window.LEVELS = [
     "width": 10,
     "height": 9,
     "par": 110,
-    "maxMoves": 119,
+    "maxMoves": 122,
     "snake": [
       {
         "x": 3,
@@ -217195,7 +217195,7 @@ window.LEVELS = [
     "width": 10,
     "height": 9,
     "par": 90,
-    "maxMoves": 99,
+    "maxMoves": 102,
     "snake": [
       {
         "x": 6,
@@ -218028,7 +218028,7 @@ window.LEVELS = [
     "width": 10,
     "height": 9,
     "par": 98,
-    "maxMoves": 107,
+    "maxMoves": 110,
     "snake": [
       {
         "x": 3,
@@ -218894,7 +218894,7 @@ window.LEVELS = [
     "width": 10,
     "height": 9,
     "par": 96,
-    "maxMoves": 105,
+    "maxMoves": 108,
     "snake": [
       {
         "x": 6,
@@ -219797,7 +219797,7 @@ window.LEVELS = [
     "width": 10,
     "height": 9,
     "par": 140,
-    "maxMoves": 149,
+    "maxMoves": 152,
     "snake": [
       {
         "x": 0,
@@ -220871,7 +220871,7 @@ window.LEVELS = [
     "width": 10,
     "height": 9,
     "par": 136,
-    "maxMoves": 145,
+    "maxMoves": 148,
     "snake": [
       {
         "x": 7,
@@ -221972,7 +221972,7 @@ window.LEVELS = [
     "width": 10,
     "height": 9,
     "par": 84,
-    "maxMoves": 93,
+    "maxMoves": 96,
     "snake": [
       {
         "x": 9,
@@ -222913,7 +222913,7 @@ window.LEVELS = [
     "width": 10,
     "height": 9,
     "par": 116,
-    "maxMoves": 125,
+    "maxMoves": 128,
     "snake": [
       {
         "x": 0,
@@ -224064,7 +224064,7 @@ window.LEVELS = [
     "width": 10,
     "height": 9,
     "par": 122,
-    "maxMoves": 131,
+    "maxMoves": 134,
     "snake": [
       {
         "x": 3,
@@ -224948,7 +224948,7 @@ window.LEVELS = [
     "width": 10,
     "height": 9,
     "par": 121,
-    "maxMoves": 130,
+    "maxMoves": 133,
     "snake": [
       {
         "x": 9,
@@ -226178,7 +226178,7 @@ window.LEVELS = [
     "width": 10,
     "height": 9,
     "par": 93,
-    "maxMoves": 102,
+    "maxMoves": 105,
     "snake": [
       {
         "x": 8,
@@ -227559,7 +227559,7 @@ window.LEVELS = [
     "width": 10,
     "height": 9,
     "par": 96,
-    "maxMoves": 105,
+    "maxMoves": 108,
     "snake": [
       {
         "x": 1,
@@ -228528,7 +228528,7 @@ window.LEVELS = [
     "width": 10,
     "height": 9,
     "par": 95,
-    "maxMoves": 104,
+    "maxMoves": 107,
     "snake": [
       {
         "x": 4,
@@ -229681,7 +229681,7 @@ window.LEVELS = [
     "width": 10,
     "height": 9,
     "par": 121,
-    "maxMoves": 130,
+    "maxMoves": 133,
     "snake": [
       {
         "x": 9,
@@ -230664,7 +230664,7 @@ window.LEVELS = [
     "width": 10,
     "height": 9,
     "par": 102,
-    "maxMoves": 111,
+    "maxMoves": 114,
     "snake": [
       {
         "x": 9,
@@ -231587,7 +231587,7 @@ window.LEVELS = [
     "width": 10,
     "height": 9,
     "par": 87,
-    "maxMoves": 96,
+    "maxMoves": 99,
     "snake": [
       {
         "x": 5,
@@ -232529,7 +232529,7 @@ window.LEVELS = [
     "width": 10,
     "height": 9,
     "par": 71,
-    "maxMoves": 80,
+    "maxMoves": 83,
     "snake": [
       {
         "x": 6,
@@ -233426,7 +233426,7 @@ window.LEVELS = [
     "width": 10,
     "height": 9,
     "par": 72,
-    "maxMoves": 81,
+    "maxMoves": 84,
     "snake": [
       {
         "x": 5,
@@ -234448,7 +234448,7 @@ window.LEVELS = [
     "width": 10,
     "height": 9,
     "par": 101,
-    "maxMoves": 110,
+    "maxMoves": 113,
     "snake": [
       {
         "x": 0,
@@ -235410,7 +235410,7 @@ window.LEVELS = [
     "width": 10,
     "height": 9,
     "par": 62,
-    "maxMoves": 71,
+    "maxMoves": 74,
     "snake": [
       {
         "x": 7,
@@ -236315,7 +236315,7 @@ window.LEVELS = [
     "width": 10,
     "height": 9,
     "par": 94,
-    "maxMoves": 103,
+    "maxMoves": 106,
     "snake": [
       {
         "x": 8,
@@ -237329,7 +237329,7 @@ window.LEVELS = [
     "width": 10,
     "height": 9,
     "par": 128,
-    "maxMoves": 137,
+    "maxMoves": 140,
     "snake": [
       {
         "x": 8,
@@ -238571,7 +238571,7 @@ window.LEVELS = [
     "width": 10,
     "height": 9,
     "par": 95,
-    "maxMoves": 104,
+    "maxMoves": 107,
     "snake": [
       {
         "x": 4,
@@ -239841,7 +239841,7 @@ window.LEVELS = [
     "width": 10,
     "height": 9,
     "par": 131,
-    "maxMoves": 140,
+    "maxMoves": 143,
     "snake": [
       {
         "x": 1,
@@ -241025,7 +241025,7 @@ window.LEVELS = [
     "width": 10,
     "height": 9,
     "par": 110,
-    "maxMoves": 119,
+    "maxMoves": 122,
     "snake": [
       {
         "x": 6,
@@ -242441,7 +242441,7 @@ window.LEVELS = [
     "width": 11,
     "height": 10,
     "par": 138,
-    "maxMoves": 147,
+    "maxMoves": 150,
     "snake": [
       {
         "x": 7,
@@ -244010,7 +244010,7 @@ window.LEVELS = [
     "width": 11,
     "height": 10,
     "par": 96,
-    "maxMoves": 105,
+    "maxMoves": 108,
     "snake": [
       {
         "x": 3,
@@ -245528,7 +245528,7 @@ window.LEVELS = [
     "width": 11,
     "height": 10,
     "par": 105,
-    "maxMoves": 114,
+    "maxMoves": 117,
     "snake": [
       {
         "x": 10,
@@ -246846,7 +246846,7 @@ window.LEVELS = [
     "width": 10,
     "height": 9,
     "par": 103,
-    "maxMoves": 112,
+    "maxMoves": 115,
     "snake": [
       {
         "x": 0,
@@ -248313,7 +248313,7 @@ window.LEVELS = [
     "width": 11,
     "height": 10,
     "par": 108,
-    "maxMoves": 117,
+    "maxMoves": 120,
     "snake": [
       {
         "x": 3,
@@ -249647,7 +249647,7 @@ window.LEVELS = [
     "width": 10,
     "height": 9,
     "par": 95,
-    "maxMoves": 104,
+    "maxMoves": 107,
     "snake": [
       {
         "x": 0,
@@ -250916,7 +250916,7 @@ window.LEVELS = [
     "width": 11,
     "height": 10,
     "par": 113,
-    "maxMoves": 122,
+    "maxMoves": 125,
     "snake": [
       {
         "x": 10,
@@ -252452,7 +252452,7 @@ window.LEVELS = [
     "width": 11,
     "height": 10,
     "par": 124,
-    "maxMoves": 133,
+    "maxMoves": 136,
     "snake": [
       {
         "x": 6,
@@ -253952,7 +253952,7 @@ window.LEVELS = [
     "width": 11,
     "height": 10,
     "par": 104,
-    "maxMoves": 113,
+    "maxMoves": 116,
     "snake": [
       {
         "x": 0,
@@ -255225,7 +255225,7 @@ window.LEVELS = [
     "width": 10,
     "height": 9,
     "par": 139,
-    "maxMoves": 148,
+    "maxMoves": 151,
     "snake": [
       {
         "x": 1,
@@ -256684,7 +256684,7 @@ window.LEVELS = [
     "width": 11,
     "height": 10,
     "par": 104,
-    "maxMoves": 113,
+    "maxMoves": 116,
     "snake": [
       {
         "x": 10,
@@ -258251,7 +258251,7 @@ window.LEVELS = [
     "width": 10,
     "height": 9,
     "par": 105,
-    "maxMoves": 114,
+    "maxMoves": 117,
     "snake": [
       {
         "x": 6,
@@ -259718,7 +259718,7 @@ window.LEVELS = [
     "width": 10,
     "height": 9,
     "par": 118,
-    "maxMoves": 127,
+    "maxMoves": 130,
     "snake": [
       {
         "x": 6,
@@ -261241,7 +261241,7 @@ window.LEVELS = [
     "width": 10,
     "height": 9,
     "par": 98,
-    "maxMoves": 107,
+    "maxMoves": 110,
     "snake": [
       {
         "x": 7,
@@ -262722,7 +262722,7 @@ window.LEVELS = [
     "width": 11,
     "height": 10,
     "par": 148,
-    "maxMoves": 157,
+    "maxMoves": 160,
     "snake": [
       {
         "x": 1,
@@ -264270,7 +264270,7 @@ window.LEVELS = [
     "width": 11,
     "height": 10,
     "par": 100,
-    "maxMoves": 109,
+    "maxMoves": 112,
     "snake": [
       {
         "x": 1,
@@ -265854,7 +265854,7 @@ window.LEVELS = [
     "width": 11,
     "height": 10,
     "par": 107,
-    "maxMoves": 116,
+    "maxMoves": 119,
     "snake": [
       {
         "x": 1,
@@ -266944,7 +266944,7 @@ window.LEVELS = [
     "width": 11,
     "height": 10,
     "par": 103,
-    "maxMoves": 112,
+    "maxMoves": 115,
     "snake": [
       {
         "x": 9,
@@ -267954,7 +267954,7 @@ window.LEVELS = [
     "width": 11,
     "height": 10,
     "par": 118,
-    "maxMoves": 127,
+    "maxMoves": 130,
     "snake": [
       {
         "x": 9,
@@ -269059,7 +269059,7 @@ window.LEVELS = [
     "width": 11,
     "height": 10,
     "par": 112,
-    "maxMoves": 121,
+    "maxMoves": 124,
     "snake": [
       {
         "x": 6,
@@ -270242,7 +270242,7 @@ window.LEVELS = [
     "width": 11,
     "height": 10,
     "par": 83,
-    "maxMoves": 92,
+    "maxMoves": 95,
     "snake": [
       {
         "x": 5,
@@ -271233,7 +271233,7 @@ window.LEVELS = [
     "width": 11,
     "height": 10,
     "par": 101,
-    "maxMoves": 110,
+    "maxMoves": 113,
     "snake": [
       {
         "x": 10,
@@ -272574,7 +272574,7 @@ window.LEVELS = [
     "width": 11,
     "height": 10,
     "par": 71,
-    "maxMoves": 80,
+    "maxMoves": 83,
     "snake": [
       {
         "x": 4,
@@ -273578,7 +273578,7 @@ window.LEVELS = [
     "width": 11,
     "height": 10,
     "par": 80,
-    "maxMoves": 89,
+    "maxMoves": 92,
     "snake": [
       {
         "x": 0,
@@ -275208,7 +275208,7 @@ window.LEVELS = [
     "width": 11,
     "height": 10,
     "par": 145,
-    "maxMoves": 154,
+    "maxMoves": 157,
     "snake": [
       {
         "x": 9,
@@ -276553,7 +276553,7 @@ window.LEVELS = [
     "width": 11,
     "height": 10,
     "par": 168,
-    "maxMoves": 177,
+    "maxMoves": 180,
     "snake": [
       {
         "x": 10,
@@ -278130,7 +278130,7 @@ window.LEVELS = [
     "width": 11,
     "height": 10,
     "par": 102,
-    "maxMoves": 111,
+    "maxMoves": 114,
     "snake": [
       {
         "x": 8,
@@ -279726,7 +279726,7 @@ window.LEVELS = [
     "width": 11,
     "height": 10,
     "par": 98,
-    "maxMoves": 107,
+    "maxMoves": 110,
     "snake": [
       {
         "x": 8,
@@ -281038,7 +281038,7 @@ window.LEVELS = [
     "width": 11,
     "height": 10,
     "par": 125,
-    "maxMoves": 134,
+    "maxMoves": 137,
     "snake": [
       {
         "x": 9,
@@ -282556,7 +282556,7 @@ window.LEVELS = [
     "width": 11,
     "height": 10,
     "par": 106,
-    "maxMoves": 115,
+    "maxMoves": 118,
     "snake": [
       {
         "x": 9,
@@ -284102,7 +284102,7 @@ window.LEVELS = [
     "width": 11,
     "height": 10,
     "par": 85,
-    "maxMoves": 94,
+    "maxMoves": 97,
     "snake": [
       {
         "x": 8,
@@ -285352,7 +285352,7 @@ window.LEVELS = [
     "width": 11,
     "height": 10,
     "par": 90,
-    "maxMoves": 99,
+    "maxMoves": 102,
     "snake": [
       {
         "x": 0,
@@ -286875,7 +286875,7 @@ window.LEVELS = [
     "width": 11,
     "height": 10,
     "par": 169,
-    "maxMoves": 178,
+    "maxMoves": 181,
     "snake": [
       {
         "x": 0,
@@ -288201,7 +288201,7 @@ window.LEVELS = [
     "width": 11,
     "height": 10,
     "par": 96,
-    "maxMoves": 105,
+    "maxMoves": 108,
     "snake": [
       {
         "x": 7,
@@ -289776,7 +289776,7 @@ window.LEVELS = [
     "width": 11,
     "height": 10,
     "par": 93,
-    "maxMoves": 102,
+    "maxMoves": 105,
     "snake": [
       {
         "x": 5,
@@ -291337,7 +291337,7 @@ window.LEVELS = [
     "width": 11,
     "height": 10,
     "par": 180,
-    "maxMoves": 189,
+    "maxMoves": 192,
     "snake": [
       {
         "x": 5,
@@ -292714,7 +292714,7 @@ window.LEVELS = [
     "width": 11,
     "height": 10,
     "par": 113,
-    "maxMoves": 122,
+    "maxMoves": 125,
     "snake": [
       {
         "x": 5,
@@ -294061,7 +294061,7 @@ window.LEVELS = [
     "width": 11,
     "height": 10,
     "par": 113,
-    "maxMoves": 122,
+    "maxMoves": 125,
     "snake": [
       {
         "x": 8,
@@ -295364,7 +295364,7 @@ window.LEVELS = [
     "width": 11,
     "height": 10,
     "par": 139,
-    "maxMoves": 148,
+    "maxMoves": 151,
     "snake": [
       {
         "x": 9,
@@ -296521,7 +296521,7 @@ window.LEVELS = [
     "width": 11,
     "height": 10,
     "par": 152,
-    "maxMoves": 161,
+    "maxMoves": 164,
     "snake": [
       {
         "x": 8,
@@ -297930,7 +297930,7 @@ window.LEVELS = [
     "width": 11,
     "height": 10,
     "par": 136,
-    "maxMoves": 145,
+    "maxMoves": 148,
     "snake": [
       {
         "x": 4,
@@ -299320,7 +299320,7 @@ window.LEVELS = [
     "width": 11,
     "height": 10,
     "par": 122,
-    "maxMoves": 131,
+    "maxMoves": 134,
     "snake": [
       {
         "x": 5,
@@ -300968,7 +300968,7 @@ window.LEVELS = [
     "width": 11,
     "height": 10,
     "par": 152,
-    "maxMoves": 161,
+    "maxMoves": 164,
     "snake": [
       {
         "x": 10,
@@ -302379,7 +302379,7 @@ window.LEVELS = [
     "width": 11,
     "height": 10,
     "par": 137,
-    "maxMoves": 146,
+    "maxMoves": 149,
     "snake": [
       {
         "x": 5,
@@ -303706,7 +303706,7 @@ window.LEVELS = [
     "width": 11,
     "height": 10,
     "par": 145,
-    "maxMoves": 154,
+    "maxMoves": 157,
     "snake": [
       {
         "x": 6,
@@ -305064,7 +305064,7 @@ window.LEVELS = [
     "width": 11,
     "height": 10,
     "par": 121,
-    "maxMoves": 130,
+    "maxMoves": 133,
     "snake": [
       {
         "x": 7,
@@ -306347,7 +306347,7 @@ window.LEVELS = [
     "width": 11,
     "height": 10,
     "par": 115,
-    "maxMoves": 124,
+    "maxMoves": 127,
     "snake": [
       {
         "x": 9,
@@ -307896,7 +307896,7 @@ window.LEVELS = [
     "width": 11,
     "height": 10,
     "par": 154,
-    "maxMoves": 163,
+    "maxMoves": 166,
     "snake": [
       {
         "x": 8,
@@ -309471,7 +309471,7 @@ window.LEVELS = [
     "width": 11,
     "height": 10,
     "par": 150,
-    "maxMoves": 159,
+    "maxMoves": 162,
     "snake": [
       {
         "x": 0,
@@ -310791,7 +310791,7 @@ window.LEVELS = [
     "width": 11,
     "height": 10,
     "par": 114,
-    "maxMoves": 123,
+    "maxMoves": 126,
     "snake": [
       {
         "x": 8,
@@ -312378,7 +312378,7 @@ window.LEVELS = [
     "width": 11,
     "height": 10,
     "par": 146,
-    "maxMoves": 155,
+    "maxMoves": 158,
     "snake": [
       {
         "x": 6,
@@ -313675,7 +313675,7 @@ window.LEVELS = [
     "width": 11,
     "height": 10,
     "par": 136,
-    "maxMoves": 145,
+    "maxMoves": 148,
     "snake": [
       {
         "x": 8,
@@ -314920,7 +314920,7 @@ window.LEVELS = [
     "width": 11,
     "height": 10,
     "par": 127,
-    "maxMoves": 136,
+    "maxMoves": 139,
     "snake": [
       {
         "x": 3,
@@ -316105,7 +316105,7 @@ window.LEVELS = [
     "width": 11,
     "height": 10,
     "par": 125,
-    "maxMoves": 134,
+    "maxMoves": 137,
     "snake": [
       {
         "x": 2,
@@ -317460,7 +317460,7 @@ window.LEVELS = [
     "width": 11,
     "height": 10,
     "par": 129,
-    "maxMoves": 138,
+    "maxMoves": 141,
     "snake": [
       {
         "x": 3,
@@ -319015,7 +319015,7 @@ window.LEVELS = [
     "width": 11,
     "height": 10,
     "par": 130,
-    "maxMoves": 139,
+    "maxMoves": 142,
     "snake": [
       {
         "x": 5,

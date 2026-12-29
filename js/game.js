@@ -1435,10 +1435,7 @@ class SnakePuzzleGame {
             return 1;
         }
         if (this.moves <= par) return 3;
-        const midPar = isFinite(maxMoves)
-            ? par + Math.max(1, Math.floor((maxMoves - par) / 2))
-            : par + 4;
-        if (this.moves <= midPar) return 2;
+        if (this.moves <= par + 6) return 2;
         return 1; // Al superar el nivel siempre obtienes al menos 1 estrella de victoria
     }
 
